@@ -3,6 +3,11 @@
   "link": "https://milvus.io/blog/journey-to-35k-github-stars-story-of-building-milvus-from-scratch.md",
   "headlines": [
     {
+      "tag": "Blog",
+      "label": "Vector Lakebase Is Now Generally Available on Zilliz Cloud",
+      "link": "https://zilliz.com/blog/zilliz-vector-lakebase-generally-available"
+    },
+    {
       "tag": "Event",
       "label": "Meet Zilliz at AWS re:Invent 2026 | Nov 30–Dec 4 | Book a meeting →",
       "link": "https://zilliz.com/event/aws-reinvent-2026-book-meeting"
