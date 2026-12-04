@@ -6,7 +6,7 @@ date: 2025-03-24T00:00:00.000Z
 desc: 向量資料庫會儲存、索引並搜尋由機器學習模型所生成的向量嵌入，以實現快速的資訊檢索與相似度搜尋。
 cover: assets.zilliz.com/What_s_a_Vector_Database_and_How_Does_It_Work_cac0875415.png
 tag: Engineering
-canonicalUrl: 'https://milvus.io/blog/what-is-a-vector-database.md'
+canonicalUrl: 'https://zilliz.com/learn/what-is-vector-database'
 ---
 <p>向量資料庫會為快速檢索和相似性搜尋建立索引並儲存向量嵌入，具備 CRUD 操作、元資料篩選和水平擴充等功能，專為 AI 應用程式所設計。</p>
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/4yQjsY5iD9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

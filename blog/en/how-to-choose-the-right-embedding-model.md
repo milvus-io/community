@@ -73,7 +73,7 @@ After selecting a model, now it is time to plan your integration approach.
 
 - **Weights Selection:** Decide between using pre-trained weights for quick deployment or fine-tuning on domain-specific data for improved performance. Remember fine-tuning can improve performance but is resource heavy. Consider whether performance gains justify the additional complexity.
 - **Self-Hosting vs. Third-party Inference Service:** Choose your deployment approach based on your infrastructure capabilities and requirements. Self-hosting gives you complete control over the model and data flow, potentially reducing per-request costs at scale and ensuring data privacy. However, it requires infrastructure expertise and ongoing maintenance. Third-party inference services offer rapid deployment with minimal setup but introduce network latency, potential usage caps, and continuous costs that can become significant at scale.
-- **Integration Design:** Plan your API design, caching strategies, batch processing approach, and [vector database](https://milvus.io/blog/what-is-a-vector-database.md) selection for storing and querying embeddings efficiently.
+- **Integration Design:** Plan your API design, caching strategies, batch processing approach, and [vector database](https://zilliz.com/learn/what-is-vector-database) selection for storing and querying embeddings efficiently.
 
 ![](https://assets.zilliz.com/model_integration_8c8f0410c7.png)
 

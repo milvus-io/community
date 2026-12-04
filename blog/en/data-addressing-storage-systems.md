@@ -27,7 +27,7 @@ Storage performance can be reduced to a simple model:
 
 Nearly every storage optimization — from hash tables to lakehouse metadata layers — targets this equation. The techniques vary, but the goal is always the same: locate data with as few high-latency operations as possible.
 
-This article traces that idea across systems of increasing scale — from in-memory data structures like HashMap, to distributed systems like HDFS and Apache Kafka, and finally to modern engines like [Milvus](https://milvus.io/) (a [vector database](https://zilliz.com/learn/what-is-a-vector-database)) and Apache Iceberg that operate on object storage. Despite their differences, they all optimize the same equation.
+This article traces that idea across systems of increasing scale — from in-memory data structures like HashMap, to distributed systems like HDFS and Apache Kafka, and finally to modern engines like [Milvus](https://milvus.io/) (a [vector database](https://zilliz.com/learn/what-is-vector-database)) and Apache Iceberg that operate on object storage. Despite their differences, they all optimize the same equation.
 
 ## Three Core Addressing Techniques
 
@@ -299,7 +299,7 @@ From HashMap to HDFS and Kafka, we've seen addressing in memory and in classic d
 
 At this point, latency — not bandwidth — is the bottleneck. A single S3 GET request costs ~50 ms regardless of how much data it returns. If a query triggers thousands of such requests, total latency balloons. Minimizing API fan-out becomes the central design constraint.
 
-We'll look at two modern systems — [Milvus](https://milvus.io/), a [vector database](https://zilliz.com/learn/what-is-a-vector-database), and Apache Iceberg, a lakehouse table format — to see how they address these challenges. Despite their differences, both apply the same core ideas: minimize high-latency accesses, reduce fan-out early, and favor computation over traversal.
+We'll look at two modern systems — [Milvus](https://milvus.io/), a [vector database](https://zilliz.com/learn/what-is-vector-database), and Apache Iceberg, a lakehouse table format — to see how they address these challenges. Despite their differences, both apply the same core ideas: minimize high-latency accesses, reduce fan-out early, and favor computation over traversal.
 
 ## Milvus V1: When Field-Level Storage Creates Too Many Files
 
