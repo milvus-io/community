@@ -6,7 +6,7 @@ date: 2025-03-24T00:00:00.000Z
 desc: ベクターデータベースは、機械学習モデルによって生成されたベクトル埋め込みを保存・インデックス化・検索し、高速な情報検索と類似性検索を可能にします。
 cover: assets.zilliz.com/What_s_a_Vector_Database_and_How_Does_It_Work_cac0875415.png
 tag: Engineering
-canonicalUrl: 'https://milvus.io/blog/what-is-a-vector-database.md'
+canonicalUrl: 'https://zilliz.com/learn/what-is-vector-database'
 ---
 <p>ベクターデータベースは、ベクター埋め込みをインデックス化して保存し、高速な検索と類似性検索を実現します。CRUD操作、メタデータフィルタリング、水平スケーリングなどの機能を備え、AIアプリケーション向けに特別に設計されています。</p>
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/4yQjsY5iD9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

@@ -28,7 +28,7 @@ origin: 'https://milvus.io/blog/data-addressing-storage-systems.md'
 <p><strong>Total addressing cost = metadata accesses + data accesses</strong></p>
 </blockquote>
 <p>Nearly every storage optimization — from hash tables to lakehouse metadata layers — targets this equation. The techniques vary, but the goal is always the same: locate data with as few high-latency operations as possible.</p>
-<p>This article traces that idea across systems of increasing scale — from in-memory data structures like HashMap, to distributed systems like HDFS and Apache Kafka, and finally to modern engines like <a href="https://milvus.io/">Milvus</a> (a <a href="https://zilliz.com/learn/what-is-a-vector-database">vector database</a>) and Apache Iceberg that operate on object storage. Despite their differences, they all optimize the same equation.</p>
+<p>This article traces that idea across systems of increasing scale — from in-memory data structures like HashMap, to distributed systems like HDFS and Apache Kafka, and finally to modern engines like <a href="https://milvus.io/">Milvus</a> (a <a href="https://zilliz.com/learn/what-is-vector-database">vector database</a>) and Apache Iceberg that operate on object storage. Despite their differences, they all optimize the same equation.</p>
 <h2 id="Three-Core-Addressing-Techniques" class="common-anchor-header">Three Core Addressing Techniques<button data-href="#Three-Core-Addressing-Techniques" class="anchor-icon" translate="no">
       <svg translate="no"
         aria-hidden="true"
@@ -371,7 +371,7 @@ origin: 'https://milvus.io/blog/data-addressing-storage-systems.md'
 <li><strong>Object storage as the default.</strong> Data increasingly lives in S3-compatible stores. Files are spread across buckets, and each access is an API call with fixed latency on the order of tens of milliseconds — even for a few kilobytes.</li>
 </ul>
 <p>At this point, latency — not bandwidth — is the bottleneck. A single S3 GET request costs ~50 ms regardless of how much data it returns. If a query triggers thousands of such requests, total latency balloons. Minimizing API fan-out becomes the central design constraint.</p>
-<p>We’ll look at two modern systems — <a href="https://milvus.io/">Milvus</a>, a <a href="https://zilliz.com/learn/what-is-a-vector-database">vector database</a>, and Apache Iceberg, a lakehouse table format — to see how they address these challenges. Despite their differences, both apply the same core ideas: minimize high-latency accesses, reduce fan-out early, and favor computation over traversal.</p>
+<p>We’ll look at two modern systems — <a href="https://milvus.io/">Milvus</a>, a <a href="https://zilliz.com/learn/what-is-vector-database">vector database</a>, and Apache Iceberg, a lakehouse table format — to see how they address these challenges. Despite their differences, both apply the same core ideas: minimize high-latency accesses, reduce fan-out early, and favor computation over traversal.</p>
 <h2 id="Milvus-V1-When-Field-Level-Storage-Creates-Too-Many-Files" class="common-anchor-header">Milvus V1: When Field-Level Storage Creates Too Many Files<button data-href="#Milvus-V1-When-Field-Level-Storage-Creates-Too-Many-Files" class="anchor-icon" translate="no">
       <svg translate="no"
         aria-hidden="true"

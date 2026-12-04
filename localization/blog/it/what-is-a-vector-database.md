@@ -9,7 +9,7 @@ desc: >-
   informazioni e la ricerca di similarità.
 cover: assets.zilliz.com/What_s_a_Vector_Database_and_How_Does_It_Work_cac0875415.png
 tag: Engineering
-canonicalUrl: 'https://milvus.io/blog/what-is-a-vector-database.md'
+canonicalUrl: 'https://zilliz.com/learn/what-is-vector-database'
 ---
 <p>Un database vettoriale indicizza e archivia gli embedding vettoriali per un recupero rapido e una ricerca di similarità, con funzionalità come operazioni CRUD, filtraggio dei metadati e scalabilità orizzontale progettate specificamente per applicazioni di intelligenza artificiale.</p>
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/4yQjsY5iD9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
