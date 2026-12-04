@@ -67,7 +67,7 @@ Before a planned drain, verify that at least one complete, loaded collection rep
 
 Test three events under the same search workload: **a container restart in the same pod, a replacement pod on the same node, and a replacement pod on a different node**. The third case also loses the original host’s OS page cache, even when the PVC can reattach. For each event, compare **object storage bytes read, segment load time, and time for p99 latency to recover**. A healthy replica can keep application p99 steady while the replacement still downloads data. [QueryNode local storage](https://milvus.io/docs/configure-querynode-localdisk.md)
 
-**If you use Tiered Storage**, cluster-level warmup is available from Milvus 2.6.4, with collection, field, and index overrides from 2.6.11. Vector indexes, scalar indexes, and scalar fields default to `sync`. Raw vector fields default to `disable`. Consider `sync` for a raw vector field when queries frequently return those vectors and first-query latency matters. It moves the first read ahead of segment readiness, adding load time and cache pressure and potentially fetching data no query uses. [Tiered Storage warmup](https://milvus.io/docs/warm-up.md)
+**If you use Tiered Storage**, warmup at different levels is available from Milvus 2.6. Vector indexes, scalar indexes, and scalar fields default to `sync`. Raw vector fields default to `disable`. Consider `sync` for a raw vector field when queries frequently return those vectors and first-query latency matters. It moves the first read ahead of segment readiness, adding load time and cache pressure and potentially fetching data no query uses. [Tiered Storage warmup](https://milvus.io/docs/warm-up.md)
 
 ## Dependency Support & Security
 
