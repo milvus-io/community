@@ -142,7 +142,7 @@ origin: >-
     </button></h2><p>The use cases for Milvus have grown beyond what we initially imagined. We’re powering AI infrastructure for some of the world’s most demanding enterprises across every industry.</p>
 <p>
   <span class="img-wrapper">
-    <img translate="no" src="https://assets.zilliz.com/zilliz_customers_e7340d5dd4.png" alt="zilliz customers.png" class="doc-image" id="zilliz-customers.png" />
+    <img translate="no" src="https://raw.githubusercontent.com/milvus-io/community/master/blog/assets/milvus-35k-github-stars/customers-filevine-v2.png" alt="zilliz customers.png" class="doc-image" id="zilliz-customers.png" />
     <span>zilliz customers.png</span>
   </span>
 </p>
