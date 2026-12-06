@@ -23,7 +23,7 @@ origin: https://milvus.io/blog/choose-embedding-model-rag-2026.md
 
 Most [RAG](https://zilliz.com/learn/Retrieval-Augmented-Generation) prototypes start with OpenAI's text-embedding-3-small. It's cheap, easy to integrate, and for English text retrieval it works well enough. But production RAG outgrows it fast. Your pipeline picks up images, PDFs, multilingual documents — and a text-only [embedding model](https://zilliz.com/ai-models) stops being enough.
 
-The [MTEB leaderboard](https://huggingface.co/spaces/mteb/leaderboard) tells you there are better options. The problem? MTEB only tests single-language text retrieval. It doesn't cover cross-modal retrieval (text queries against image collections), cross-lingual search (a Chinese query finding an English document), long-document accuracy, or how much quality you lose when you truncate [embedding dimensions](https://zilliz.com/glossary/dimension) to save storage in your [vector database](https://zilliz.com/learn/what-is-a-vector-database).
+The [MTEB leaderboard](https://huggingface.co/spaces/mteb/leaderboard) tells you there are better options. The problem? MTEB only tests single-language text retrieval. It doesn't cover cross-modal retrieval (text queries against image collections), cross-lingual search (a Chinese query finding an English document), long-document accuracy, or how much quality you lose when you truncate [embedding dimensions](https://zilliz.com/glossary/dimension) to save storage in your [vector database](https://zilliz.com/learn/what-is-vector-database).
 
 So which embedding model should you use? It depends on your data types, your languages, your document lengths, and whether you need dimension compression. We built a benchmark called **CCKM** and tested 10 models released between 2025 and 2026 across exactly those dimensions.
 
@@ -99,7 +99,7 @@ Qwen3-VL-2B, an open-source 2B parameter model from Alibaba's Qwen team, came in
 | Jina CLIP v2 | 0.873 | 0.87 | ~1B |
 | CLIP ViT-L-14 | 0.768 | 0.83 | 428M |
 
-Qwen's modality gap is 0.25 — roughly a third of Gemini's 0.73. In a [vector database](https://zilliz.com/learn/what-is-a-vector-database) like [Milvus](https://milvus.io/), a small modality gap means you can store text and image embeddings in the same [collection](https://milvus.io/docs/manage-collections.md) and [search](https://milvus.io/docs/single-vector-search.md) across both directly. A large gap can make cross-modal [similarity search](https://zilliz.com/glossary/similarity-search) less reliable, and you may need a re-ranking step to compensate.
+Qwen's modality gap is 0.25 — roughly a third of Gemini's 0.73. In a [vector database](https://zilliz.com/learn/what-is-vector-database) like [Milvus](https://milvus.io/), a small modality gap means you can store text and image embeddings in the same [collection](https://milvus.io/docs/manage-collections.md) and [search](https://milvus.io/docs/single-vector-search.md) across both directly. A large gap can make cross-modal [similarity search](https://zilliz.com/glossary/similarity-search) less reliable, and you may need a re-ranking step to compensate.
 
 ## Cross-Lingual Retrieval: Which Models Align Meaning Across Languages?
 
@@ -185,7 +185,7 @@ The top 7 models score perfectly within their context windows. BGE-M3 starts to 
 
 ## MRL Dimension Compression: How Much Quality Do You Lose at 256 Dimensions?
 
-**Matryoshka Representation Learning (MRL)** is a training technique that makes the first N dimensions of a vector meaningful on their own. Take a 3072-dimension vector, truncate it to 256, and it still holds most of its semantic quality. Fewer dimensions mean lower storage and memory costs in your [vector database](https://zilliz.com/learn/what-is-a-vector-database) — going from 3072 to 256 dimensions is a 12x storage reduction.
+**Matryoshka Representation Learning (MRL)** is a training technique that makes the first N dimensions of a vector meaningful on their own. Take a 3072-dimension vector, truncate it to 256, and it still holds most of its semantic quality. Fewer dimensions mean lower storage and memory costs in your [vector database](https://zilliz.com/learn/what-is-vector-database) — going from 3072 to 256 dimensions is a 12x storage reduction.
 
 ![Illustration showing MRL dimension truncation: 3072 dimensions at full quality, 1024 at 95%, 512 at 90%, 256 at 85% — with 12x storage savings at 256 dimensions](https://assets.zilliz.com/choose_embedding_model_rag_2026_10_aef8755877.png)
 

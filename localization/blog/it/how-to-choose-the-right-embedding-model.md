@@ -153,7 +153,7 @@ canonicalUrl: 'https://milvus.io/blog/how-to-choose-the-right-embedding-model.md
 <ul>
 <li><strong>Weights Selection:</strong> Decide between using pre-trained weights for quick deployment or fine-tuning on domain-specific data for improved performance. Remember fine-tuning can improve performance but is resource heavy. Consider whether performance gains justify the additional complexity.</li>
 <li><strong>Self-Hosting vs. Third-party Inference Service:</strong> Choose your deployment approach based on your infrastructure capabilities and requirements. Self-hosting gives you complete control over the model and data flow, potentially reducing per-request costs at scale and ensuring data privacy. However, it requires infrastructure expertise and ongoing maintenance. Third-party inference services offer rapid deployment with minimal setup but introduce network latency, potential usage caps, and continuous costs that can become significant at scale.</li>
-<li><strong>Integration Design:</strong> Plan your API design, caching strategies, batch processing approach, and <a href="https://milvus.io/blog/what-is-a-vector-database.md">vector database</a> selection for storing and querying embeddings efficiently.</li>
+<li><strong>Integration Design:</strong> Plan your API design, caching strategies, batch processing approach, and <a href="https://zilliz.com/learn/what-is-vector-database">vector database</a> selection for storing and querying embeddings efficiently.</li>
 </ul>
 <p>
   <span class="img-wrapper">

@@ -16,7 +16,7 @@ origin: https://milvus.io/blog/how-to-set-up-opentelemetry-with-milvus-for-end-t
 
 ## Introduction
 
-When building AI-powered applications with [vector databases](https://milvus.io/blog/what-is-a-vector-database.md), understanding system performance becomes critical as your application scales. A single search request might trigger multiple internal operations—vector indexing, similarity calculations, and data retrieval—across different components. Without proper observability, diagnosing slowdowns or failures becomes like finding a needle in a haystack.
+When building AI-powered applications with [vector databases](https://zilliz.com/learn/what-is-vector-database), understanding system performance becomes critical as your application scales. A single search request might trigger multiple internal operations—vector indexing, similarity calculations, and data retrieval—across different components. Without proper observability, diagnosing slowdowns or failures becomes like finding a needle in a haystack.
 
 **Distributed tracing** solves this problem by tracking requests as they flow through your system, giving you a complete picture of what's happening under the hood.
 

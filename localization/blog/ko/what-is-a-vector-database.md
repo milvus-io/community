@@ -6,7 +6,7 @@ date: 2025-03-24T00:00:00.000Z
 desc: '벡터 데이터베이스는 머신러닝 모델이 생성한 벡터 임베딩을 저장, 인덱싱, 검색하여 빠른 정보 검색과 유사성 검색을 지원합니다.'
 cover: assets.zilliz.com/What_s_a_Vector_Database_and_How_Does_It_Work_cac0875415.png
 tag: Engineering
-canonicalUrl: 'https://milvus.io/blog/what-is-a-vector-database.md'
+canonicalUrl: 'https://zilliz.com/learn/what-is-vector-database'
 ---
 <p>벡터 데이터베이스는 빠른 검색과 유사도 검색을 위해 벡터 임베딩을 인덱싱하고 저장하며, AI 애플리케이션을 위해 특별히 설계된 CRUD 연산, 메타데이터 필터링, 수평적 확장과 같은 기능을 제공합니다.</p>
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/4yQjsY5iD9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

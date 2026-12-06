@@ -20,7 +20,7 @@ origin: https://milvus.io/blog/benchmarks-lie-vector-dbs-deserve-a-real-test.md
 ## The Vector Database You Chose Based on Benchmarks Might Fail in Production
 
 
-When selecting a [vector database](https://milvus.io/blog/what-is-a-vector-database.md) for your AI application, conventional benchmarks are like test-driving a sports car on an empty track, only to find it stalls in rush hour traffic. The uncomfortable truth? Most benchmarks only evaluate performance in artificial conditions that never exist in production environments.
+When selecting a [vector database](https://zilliz.com/learn/what-is-vector-database) for your AI application, conventional benchmarks are like test-driving a sports car on an empty track, only to find it stalls in rush hour traffic. The uncomfortable truth? Most benchmarks only evaluate performance in artificial conditions that never exist in production environments.
 
 ![](https://assets.zilliz.com/Benchmarks_Lie_Vector_D_Bs_Deserve_a_Real_Test_9280c66efc.png)
 

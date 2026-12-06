@@ -9,7 +9,7 @@ desc: >-
   cepat dan pencarian kemiripan.
 cover: assets.zilliz.com/What_s_a_Vector_Database_and_How_Does_It_Work_cac0875415.png
 tag: Engineering
-canonicalUrl: 'https://milvus.io/blog/what-is-a-vector-database.md'
+canonicalUrl: 'https://zilliz.com/learn/what-is-vector-database'
 ---
 <p>Basis data vektor mengindeks dan menyimpan embedding vektor untuk pengambilan cepat dan pencarian kemiripan, dengan kemampuan seperti operasi CRUD, pemfilteran metadata, dan penskalaan horizontal yang dirancang khusus untuk aplikasi AI.</p>
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/4yQjsY5iD9Q" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>

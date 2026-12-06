@@ -17,7 +17,7 @@ desc: >
 origin: https://milvus.io/blog/milvus-cdc-standby-cluster-high-availability.md
 ---
 
-Every production database needs a plan for when things go wrong. Relational databases have had WAL shipping, binlog replication, and automated failover for decades. But [vector databases](https://zilliz.com/learn/what-is-a-vector-database) — despite becoming core infrastructure for AI applications — are still catching up on this front. Most offer node-level redundancy at best. If a full cluster goes down, you're restoring from backups and rebuilding [vector indexes](https://zilliz.com/learn/vector-index) from scratch — a process that can take hours and cost thousands in compute, because regenerating [embeddings](https://zilliz.com/glossary/vector-embeddings) through your ML pipeline is not cheap.
+Every production database needs a plan for when things go wrong. Relational databases have had WAL shipping, binlog replication, and automated failover for decades. But [vector databases](https://zilliz.com/learn/what-is-vector-database) — despite becoming core infrastructure for AI applications — are still catching up on this front. Most offer node-level redundancy at best. If a full cluster goes down, you're restoring from backups and rebuilding [vector indexes](https://zilliz.com/learn/vector-index) from scratch — a process that can take hours and cost thousands in compute, because regenerating [embeddings](https://zilliz.com/glossary/vector-embeddings) through your ML pipeline is not cheap.
 
 [Milvus](https://milvus.io/) takes a different approach. It offers layered high availability: node-level replicas for fast failover within a cluster, CDC-based replication for cluster-level and cross-region protection, and backup for safety-net recovery. This layered model is standard practice in traditional databases — Milvus is the first major vector database to bring it to vector workloads.
 
@@ -65,7 +65,7 @@ When evaluating vector databases, ask: which of these three layers does the prod
 
 **Milvus CDC (Change Data Capture)** is a built-in replication feature that reads the primary cluster's [Write-Ahead Log (WAL)](https://milvus.io/docs/four_layers.md) and streams each entry to a separate standby cluster. The standby replays the entries and ends up with the same data, typically seconds behind.
 
-The pattern is well-established in the database world. MySQL has binlog replication. PostgreSQL has WAL shipping. MongoDB has oplog-based replication. These are proven techniques that have kept relational and document databases running in production for decades. Milvus brings the same approach to vector workloads — it's the first major [vector database](https://zilliz.com/learn/what-is-a-vector-database) to offer WAL-based replication as a built-in feature.
+The pattern is well-established in the database world. MySQL has binlog replication. PostgreSQL has WAL shipping. MongoDB has oplog-based replication. These are proven techniques that have kept relational and document databases running in production for decades. Milvus brings the same approach to vector workloads — it's the first major [vector database](https://zilliz.com/learn/what-is-vector-database) to offer WAL-based replication as a built-in feature.
 
 Three properties make CDC a good fit for disaster recovery:
 

@@ -6,7 +6,7 @@ date: 2025-03-24T00:00:00.000Z
 desc: 向量数据库存储、索引和搜索由机器学习模型生成的向量 Embeddings，以实现快速信息检索和相似性搜索。
 cover: assets.zilliz.com/What_s_a_Vector_Database_and_How_Does_It_Work_cac0875415.png
 tag: Engineering
-canonicalUrl: 'https://milvus.io/blog/what-is-a-vector-database.md'
+canonicalUrl: 'https://zilliz.com/learn/what-is-vector-database'
 ---
 好的，这是翻译后的HTML内容，保持不变结构及标签，仅对文本进行了英译中处理。
 
