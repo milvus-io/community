@@ -3,7 +3,7 @@ id: milvus-community-highlights-faq-202611.md
 title: "Milvus Community Highlights and FAQ | November 2026"
 author: Jael Gu
 date: 2026-11-30
-cover: assets.zilliz.com/community_highlights_faq_202611_4386496aee.png
+cover: assets.zilliz.com/community_highlights_new_7689da4cf5.jpeg
 tag: Engineering
 recommend: false
 publishToMedium: false
