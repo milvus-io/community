@@ -4,7 +4,7 @@ title: >
  Agent Memory After Anthropic's "Dreaming" Essay: What Changes for Retrieval
 author: James Luan
 date: 2026-11-26
-cover: ''
+cover: 'assets.zilliz.com/agent_memory_after_c5533aa574.png'
 tag: Tutorials
 recommend: false
 publishToMedium: true
