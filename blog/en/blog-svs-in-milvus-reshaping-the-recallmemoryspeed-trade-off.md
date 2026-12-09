@@ -16,6 +16,8 @@ desc: >
  SVS Vamana with LeanVec compression beats HNSW SQ8 on QPS and latency at 95% recall, keeps climbing to 98% and 99% recall where HNSW SQ8 falls over, and gets there faster than HNSW FP16 — with a memory footprint that keeps your bill under control at scale.
 origin: https://milvus.io/blog/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md
 ---
+> **Update (December 2026):** SVS now ships enabled by default in the Milvus v3.0.7+ images for x86-64. See "Enabling SVS" below.
+
 Every production vector index forces the same trade-off at search time: **high recall, a small memory footprint, and fast queries** — you rarely get all three at once. Push recall up, and you usually pay for it, in memory (you drop the compression) or in latency (you widen the search window until throughput collapses). And that's just at search time — building the index is a cost of its own, especially for graph indexes. Milvus's [cost-optimization guide](https://milvus.io/blog/how-to-cut-vector-database-costs-by-up-to-80-a-practical-milvus-optimization-guide.md) lays the trade-off out plainly: for cost-sensitive workloads it recommends `IVF_SQ8` for its ~4× memory savings, and flags HNSW as the memory-hungry choice you reach for "only when latency matters more than cost."
 
 But plenty of production workloads _do_ need HNSW-class speed and recall — RAG pipelines, agentic retrieval, and recommendation systems are all sensitive to what's missing from the top-k, and increasingly want to push recall past the ~95% that quantized HNSW comfortably delivers. The usual way to take the edge off HNSW's memory cost is scalar quantization: `HNSW_SQ` (backed by [Faiss](https://github.com/facebookresearch/faiss)) with `SQ8` quantizes each dimension to 8 bits, which gets you fast, ~95% recall search at a fraction of full-precision memory. That's the pragmatic high-performance baseline most teams settle on — and it's the one that starts to crack the moment you need more than 95% recall.
@@ -103,7 +105,7 @@ res = MilvusClient.search(
 
 See the [SVS Vamana index docs](https://milvus.io/docs/search_with_svs_vamana.md) for the full parameter reference — graph construction tuning, OOD, and the other storage kinds (FP32, FP16, SQ8 for uncompressed SVS Vamana; LVQ4x0/LVQ4x4/LVQ4x8 for LVQ quantization without dimensionality reduction).
 
-**Enabling SVS.** SVS support is not enabled in the default Milvus images, so build Milvus from source with `make` `milvus USE_SVS=ON` to try it.
+**Enabling SVS.** Starting with Milvus v3.0.7, SVS is enabled by default in the official Milvus images for Linux x86-64 (e.g. `milvusdb/milvus:v3.0.7`). Just pull the image and create the index as shown above. SVS is not included in the ARM64 images. On earlier versions, build Milvus from source with `make milvus USE_SVS=ON`.
 
 **Picking a storage kind.** `LeanVec4x8` is a good default — dimensionality reduction plus 4-bit/8-bit LVQ — and it's what we benchmark here. From there:
 
