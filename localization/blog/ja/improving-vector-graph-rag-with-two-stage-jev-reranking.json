@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "2段階Jev再ランク付けで変わること",
+      "href": "What-changes-with-two-stage-Jev-reranking",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "2つのJevステージがVector Graph RAGにどう組み込まれるか",
+      "href": "How-the-two-Jev-stages-fit-into-Vector-Graph-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "元のパイプラインから2段階Jevまでの評価",
+      "href": "Evaluation-from-the-original-pipeline-to-two-stage-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ツーステージの決定スコアリングによるVector Graph RAGの拡張",
+      "href": "Extending-Vector-Graph-RAG-with-two-stage-decision-scoring",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ツーステージのJevリランキングでVector Graph RAGを試す",
+      "href": "Try-Vector-Graph-RAG-with-two-stage-Jev-reranking",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

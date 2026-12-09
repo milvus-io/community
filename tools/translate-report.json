@@ -1,0 +1,1086 @@
+{
+  "generatedAt": "2026-12-09T09:35:24.786Z",
+  "succeeded": [
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:44:34.025Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:45:15.507Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:46:11.685Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:46:18.318Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:47:41.739Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:47:45.161Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:48:25.992Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:48:34.245Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:49:38.896Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T06:50:57.154Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:51:10.991Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:51:33.410Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:51:44.640Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:51:52.782Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:52:56.358Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:52:58.819Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:54:03.856Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:54:10.267Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T06:54:47.783Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T06:56:53.352Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T06:58:11.362Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T06:58:26.702Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:00:13.846Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:01:49.846Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:03:49.894Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:04:06.848Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:04:36.292Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:06:06.233Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T07:09:39.109Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T07:10:33.657Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T07:11:17.262Z"
+    },
+    {
+      "file": "blog/en/milvus-community-highlights-faq-202611.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/milvus-community-highlights-faq-202611.md",
+      "translatedAt": "2026-12-09T07:11:35.235Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:11:36.902Z"
+    },
+    {
+      "file": "blog/en/milvus-patch-roundup-307.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/milvus-patch-roundup-307.md",
+      "translatedAt": "2026-12-09T07:12:13.855Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:13:37.712Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:17:42.654Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:18:40.326Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:18:47.967Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:19:30.118Z"
+    },
+    {
+      "file": "blog/en/agent-memory-dreaming-retrieval.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/agent-memory-dreaming-retrieval.md",
+      "translatedAt": "2026-12-09T07:22:19.757Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:26:24.523Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:27:36.549Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:28:13.310Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:29:27.009Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:30:32.760Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:32:10.929Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:36:00.072Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:36:01.379Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:36:56.536Z"
+    },
+    {
+      "file": "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md",
+      "translatedAt": "2026-12-09T07:37:51.712Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:40:26.886Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:41:52.535Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:43:31.118Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:43:45.536Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:44:43.442Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:45:46.514Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:46:17.700Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:46:23.369Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:50:38.152Z"
+    },
+    {
+      "file": "blog/en/choosing-the-right-hnsw-index-in-milvus.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/choosing-the-right-hnsw-index-in-milvus.md",
+      "translatedAt": "2026-12-09T07:52:30.169Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T07:57:36.072Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T07:57:46.965Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:10:01.292Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:11:20.422Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:12:42.005Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:14:32.339Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:15:43.640Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:15:58.930Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:16:01.514Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:16:29.108Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:18:09.808Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:18:32.293Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:21:51.337Z"
+    },
+    {
+      "file": "blog/en/your-vector-database-already-speaks-hyperbolic.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/your-vector-database-already-speaks-hyperbolic.md",
+      "translatedAt": "2026-12-09T08:22:27.870Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:04:38.880Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:05:11.213Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:07:51.587Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:12:21.723Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:18:41.020Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:19:58.335Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:22:43.390Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:27:27.332Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:28:24.788Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:30:12.525Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:30:46.956Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T08:32:21.983Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:37:05.559Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:38:07.811Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:39:23.697Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:40:26.944Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:44:01.729Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:46:42.794Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:46:47.567Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:47:12.830Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:47:26.616Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:50:41.065Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:51:05.167Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:51:57.581Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:51:58.981Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-embeddings-in-milvus.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/hyperbolic-embeddings-in-milvus.md",
+      "translatedAt": "2026-12-09T08:53:13.208Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:54:15.314Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:54:38.341Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:55:52.536Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:56:10.506Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:57:22.390Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:57:24.065Z"
+    },
+    {
+      "file": "blog/en/milvus-3-0-embedding-model-migration.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/milvus-3-0-embedding-model-migration.md",
+      "translatedAt": "2026-12-09T08:58:33.711Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:03:35.926Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:05:54.928Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:06:10.107Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:09:00.359Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:10:21.764Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:11:59.837Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:12:33.376Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:13:34.195Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:16:11.410Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:17:30.469Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:19:04.423Z"
+    },
+    {
+      "file": "blog/en/what-hyperbolic-geometry-does-to-ranking.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/what-hyperbolic-geometry-does-to-ranking.md",
+      "translatedAt": "2026-12-09T09:20:55.987Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:03:25.207Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:04:04.291Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:06:39.195Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:08:33.391Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:08:40.420Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:09:34.173Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:09:41.225Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:11:12.126Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:11:20.646Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:11:42.616Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:13:52.445Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:15:57.379Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:17:04.786Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:17:34.112Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:18:37.364Z"
+    },
+    {
+      "file": "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md",
+      "translatedAt": "2026-12-09T08:18:51.500Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:20:04.250Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:22:55.768Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:23:20.214Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:27:18.121Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:27:40.645Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:30:34.974Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:31:43.442Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:33:27.613Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:34:14.376Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:34:17.852Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:34:43.864Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:35:18.476Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:35:31.734Z"
+    },
+    {
+      "file": "blog/en/hyperbolic-search-on-zilliz-cloud.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/hyperbolic-search-on-zilliz-cloud.md",
+      "translatedAt": "2026-12-09T08:36:07.716Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:37:38.185Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:37:56.133Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:38:19.675Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:38:42.617Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:39:41.598Z"
+    },
+    {
+      "file": "blog/en/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/improving-vector-graph-rag-with-two-stage-jev-reranking.md",
+      "translatedAt": "2026-12-09T08:40:41.890Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:43:04.067Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:43:20.603Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:43:54.016Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:44:25.073Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:44:45.955Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:47:16.739Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:47:59.116Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:48:20.484Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:48:55.688Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:48:58.715Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "zh",
+      "targetPath": "localization/blog/zh/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:50:01.919Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:50:28.167Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "ko",
+      "targetPath": "localization/blog/ko/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:50:58.453Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "fr",
+      "targetPath": "localization/blog/fr/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:51:16.273Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "zh-hant",
+      "targetPath": "localization/blog/zh-hant/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:51:18.342Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:51:51.208Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "es",
+      "targetPath": "localization/blog/es/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:52:40.519Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "ja",
+      "targetPath": "localization/blog/ja/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:52:41.194Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "pt",
+      "targetPath": "localization/blog/pt/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:53:26.143Z"
+    },
+    {
+      "file": "blog/en/jev-vs-llms-in-agentic-search.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/jev-vs-llms-in-agentic-search.md",
+      "translatedAt": "2026-12-09T08:53:28.754Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "id",
+      "targetPath": "localization/blog/id/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:53:32.112Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "ru",
+      "targetPath": "localization/blog/ru/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:55:55.240Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "it",
+      "targetPath": "localization/blog/it/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T08:57:18.404Z"
+    },
+    {
+      "file": "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "lang": "ar",
+      "targetPath": "localization/blog/ar/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md",
+      "translatedAt": "2026-12-09T09:03:55.375Z"
+    },
+    {
+      "file": "blog/en/context-engineering-guide.md",
+      "lang": "de",
+      "targetPath": "localization/blog/de/context-engineering-guide.md",
+      "translatedAt": "2026-12-09T09:35:24.783Z"
+    }
+  ],
+  "failed": []
+}

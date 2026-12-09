@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "helm upgrade -i my-release zilliztech/milvus \\\n  --set image.all.tag=v3.0.3 \\\n  --set streaming.enabled=true \\\n  --set streaming.woodpecker.embedded=false \\\n  --set woodpecker.enabled=true \\\n  --set woodpecker.image.tag=v0.1.46\n"
+  ],
+  "headingContent": "Try Woodpecker on your write workload",
+  "anchorList": [
+    {
+      "label": "Embedded 模式直接写入对象存储",
+      "href": "Embedded-mode-writes-directly-to-object-storage",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Service 模式在复制的 LogStore 上完成写入",
+      "href": "Service-mode-completes-writes-on-replicated-LogStores",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "毫秒级写入与更低的网络和保留成本",
+      "href": "Millisecond-writes-with-lower-network-and-retention-costs",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "使用 Milvus Helm Chart 部署 Service 模式",
+      "href": "Deploy-Service-mode-with-the-Milvus-Helm-chart",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

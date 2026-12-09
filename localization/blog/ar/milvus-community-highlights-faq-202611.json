@@ -1,0 +1,24 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "الترقيات والترحيل",
+      "href": "Upgrades--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "عمليات العنقود",
+      "href": "Cluster-Operations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "دعم التبعيات والأمان",
+      "href": "Dependency-Support--Security",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

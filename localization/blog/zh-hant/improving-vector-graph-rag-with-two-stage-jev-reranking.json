@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "兩階段 Jev 重新排序帶來了什麼改變",
+      "href": "What-changes-with-two-stage-Jev-reranking",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "兩個 Jev 階段如何融入 Vector Graph RAG",
+      "href": "How-the-two-Jev-stages-fit-into-Vector-Graph-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "從原始流程到兩階段 Jev 的評估",
+      "href": "Evaluation-from-the-original-pipeline-to-two-stage-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "使用兩階段決策計分擴展 Vector Graph RAG",
+      "href": "Extending-Vector-Graph-RAG-with-two-stage-decision-scoring",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "嘗試使用兩階段 Jev 重新排序的 Vector Graph RAG",
+      "href": "Try-Vector-Graph-RAG-with-two-stage-Jev-reranking",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

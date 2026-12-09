@@ -1,0 +1,24 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "升级 & 迁移",
+      "href": "Upgrades--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "集群操作",
+      "href": "Cluster-Operations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "依赖支持 & 安全",
+      "href": "Dependency-Support--Security",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

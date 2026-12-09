@@ -1,0 +1,24 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "업그레이드 및 마이그레이션",
+      "href": "Upgrades--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "클러스터 운영",
+      "href": "Cluster-Operations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "종속성 지원 및 보안",
+      "href": "Dependency-Support--Security",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

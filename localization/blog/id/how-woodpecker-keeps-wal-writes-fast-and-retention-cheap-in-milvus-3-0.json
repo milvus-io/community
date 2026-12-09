@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "helm upgrade -i my-release zilliztech/milvus \\\n  --set image.all.tag=v3.0.3 \\\n  --set streaming.enabled=true \\\n  --set streaming.woodpecker.embedded=false \\\n  --set woodpecker.enabled=true \\\n  --set woodpecker.image.tag=v0.1.46\n"
+  ],
+  "headingContent": "Try Woodpecker on your write workload",
+  "anchorList": [
+    {
+      "label": "Mode tertanam menulis langsung ke penyimpanan objek",
+      "href": "Embedded-mode-writes-directly-to-object-storage",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Mode layanan menyelesaikan penulisan pada LogStore yang direplikasi",
+      "href": "Service-mode-completes-writes-on-replicated-LogStores",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Penulisan milidetik dengan biaya jaringan dan retensi yang lebih rendah",
+      "href": "Millisecond-writes-with-lower-network-and-retention-costs",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Terapkan Mode Layanan dengan bagan Helm Milvus",
+      "href": "Deploy-Service-mode-with-the-Milvus-Helm-chart",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

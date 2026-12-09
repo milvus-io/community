@@ -1,0 +1,39 @@
+{
+  "codeList": [
+    "m = float(corpus[:, 0].mean())         # once, at ingest\ndocs = corpus.copy(); docs[:, 0] -= m  # center documents only\n\nq = np.array(emb, dtype=np.float32, copy=True)   # the query vector from the model\nq[:, 0] *= -1.0                                  # flip the sign of the height\nclient.search(name, data=q.tolist(), anns_field=\"vec\", limit=10,\n              search_params={\"metric_type\": \"IP\"})\n",
+    "from pymilvus.function_chain import FunctionChain, FunctionChainStage, col, fn\n\ndef lorentz_rerank(x0_q, r_q, k=10):\n    return (FunctionChain(FunctionChainStage.L2_RERANK)\n            .map(\"radius_cos\", fn.num_combine(col(\"h_radius\"), col(\"$score\"), mode=\"multiply\"))\n            .map(\"$score\", fn.num_combine(col(\"h_time\"), col(\"radius_cos\"), mode=\"weighted\",\n                                          weights=[-x0_q, r_q]))\n            .sort(\"$score\", desc=True)\n            .limit(k))\n\nclient.search(name, data=[direction], anns_field=\"vec\", limit=200,\n              output_fields=[\"h_time\", \"h_radius\"],\n              search_params={\"metric_type\": \"COSINE\"},\n              function_chains=lorentz_rerank(x0_q, r_q))\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "배포하는 두 가지 방법",
+      "href": "Two-ways-to-deploy",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "재현율, 인덱스별 비교",
+      "href": "Recall-index-by-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "중심화가 도움이 되지 않는 경우",
+      "href": "Where-centering-does-not-help",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "우리가 주장하지 않는 것",
+      "href": "What-we-are-not-claiming",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "핵심 요약",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

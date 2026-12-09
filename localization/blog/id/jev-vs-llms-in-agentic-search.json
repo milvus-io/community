@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Jev vs. LLM dalam Agentic Search: Recall Sama, Jev Membuat Keputusan 4x Lebih Cepat",
+      "href": "Jev-vs-LLMs-in-Agentic-Search-Same-Recall-Jev-Makes-4x-Faster-Decisions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev vs. LLM dalam Reranking Memori Agen: Jev Membantu, tetapi Reranker Khusus Masih Menang",
+      "href": "Jev-vs-LLMs-in-Agent-Memory-Reranking-Jev-Helps-but-a-Dedicated-Reranker-Still-Wins",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev vs. LLM dalam Retrieval Graf Multi-Hop: Jev Lebih Baik daripada GPT-4o-mini, tetapi Tidak Lebih Baik daripada GPT-5-mini",
+      "href": "Jev-vs-LLMs-in-Multi-Hop-Graph-Retrieval-Jev-Is-Better-Than-GPT-4o-mini-but-Not-GPT-5-mini",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Apa yang Eksperimen-Eksperimen Ini Ceritakan kepada Saya tentang Jev",
+      "href": "What-These-Experiments-Tell-Me-About-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Kode, Benchmark, dan Bacaan Lebih Lanjut",
+      "href": "Code-Benchmarks-and-Further-Reading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

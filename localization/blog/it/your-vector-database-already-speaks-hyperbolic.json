@@ -1,0 +1,39 @@
+{
+  "codeList": [
+    "q = np.array(emb, dtype=np.float32, copy=True)   # the query vector from the model\nq[:, 0] *= -1.0                                  # flip the sign of the height\nscores = docs @ q.T                              # = Lorentz inner product\n",
+    "m = float(corpus[:, 0].mean())         # once, at ingest\ndocs = corpus.copy(); docs[:, 0] -= m  # documents only, never queries\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Perché iperbolico?",
+      "href": "Why-hyperbolic",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "La ricerca iperbolica è ricerca per prodotto interno",
+      "href": "Hyperbolic-search-is-inner-product-search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Centrare l'altezza",
+      "href": "Center-the-height",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cosa non stiamo affermando",
+      "href": "What-we-are-not-claiming",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "In sintesi",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
