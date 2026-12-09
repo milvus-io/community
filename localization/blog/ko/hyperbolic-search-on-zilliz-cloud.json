@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "관리형 인덱스",
+      "href": "A-managed-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "용량",
+      "href": "Capacity",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "지연 시간",
+      "href": "Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "일반 코사인 인덱스와의 비교",
+      "href": "Against-a-plain-cosine-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "핵심 정리",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Управляемый индекс",
+      "href": "A-managed-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ёмкость",
+      "href": "Capacity",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Задержка",
+      "href": "Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Сравнение с обычным косинусным индексом",
+      "href": "Against-a-plain-cosine-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Вывод",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

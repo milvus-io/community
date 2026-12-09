@@ -1,0 +1,24 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Upgrades & Migration",
+      "href": "Upgrades--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cluster-Betrieb",
+      "href": "Cluster-Operations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Abhängigkeits-Support & Sicherheit",
+      "href": "Dependency-Support--Security",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

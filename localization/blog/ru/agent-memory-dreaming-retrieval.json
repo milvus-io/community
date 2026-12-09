@@ -1,0 +1,60 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Основные выводы",
+      "href": "Key-takeaways",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Что именно опубликовала Anthropic?",
+      "href": "What-did-Anthropic-actually-publish",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Каковы четыре уровня памяти агента?",
+      "href": "What-are-the-four-layers-of-agent-memory",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Превосходит ли курируемая память поиск?",
+      "href": "Does-curated-memory-beat-search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Тождественна ли память агента RAG?",
+      "href": "Is-agent-memory-the-same-as-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Как построить память агента на Milvus?",
+      "href": "How-do-you-build-agent-memory-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Использовать управляемое сновидение Anthropic или строить своё?",
+      "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Попробуйте",
+      "href": "Try-it",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "FAQ",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

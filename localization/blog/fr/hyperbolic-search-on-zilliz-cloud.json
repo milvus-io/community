@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Un index géré",
+      "href": "A-managed-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Capacité",
+      "href": "Capacity",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Latence",
+      "href": "Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Comparaison avec un index cosinus simple",
+      "href": "Against-a-plain-cosine-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "À retenir",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

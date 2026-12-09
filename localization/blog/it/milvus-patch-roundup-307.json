@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Aggiorna i valori all'interno di uno StructArray nativo",
+      "href": "Update-values-inside-a-native-StructArray",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cerca più dati già presenti nei tuoi file esterni",
+      "href": "Search-more-of-the-data-already-in-your-external-files",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Traccia un risultato ibrido dalla candidatura alla classifica finale",
+      "href": "Trace-a-hybrid-result-from-candidate-to-final-rank",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Correzioni di produzione che possono modificare i risultati delle query",
+      "href": "Production-fixes-that-can-change-query-results",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Filtri più veloci, failover più rapido e migliore costruzione degli indici",
+      "href": "Faster-filters-quicker-failover-and-better-index-building",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Prima dell'aggiornamento",
+      "href": "Before-upgrading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

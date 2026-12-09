@@ -1,0 +1,60 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "الخلاصات الرئيسية",
+      "href": "Key-takeaways",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ما الذي نشرته Anthropic فعليًا؟",
+      "href": "What-did-Anthropic-actually-publish",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ما هي الطبقات الأربع لذاكرة الوكيل؟",
+      "href": "What-are-the-four-layers-of-agent-memory",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "هل تتفوق الذاكرة المنظمة على البحث؟",
+      "href": "Does-curated-memory-beat-search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "هل ذاكرة الوكيل هي نفسها RAG؟",
+      "href": "Is-agent-memory-the-same-as-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "كيف تبني ذاكرة وكيل على Milvus؟",
+      "href": "How-do-you-build-agent-memory-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "هل ينبغي استخدام الحلم المُدار من Anthropic أم بناء نظامك الخاص؟",
+      "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "جرّبها",
+      "href": "Try-it",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "الأسئلة الشائعة",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

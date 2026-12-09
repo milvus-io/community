@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Perbarui nilai di dalam StructArray asli",
+      "href": "Update-values-inside-a-native-StructArray",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cari lebih banyak data yang sudah ada di file eksternal Anda",
+      "href": "Search-more-of-the-data-already-in-your-external-files",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Telusuri hasil hibrida dari kandidat hingga peringkat akhir",
+      "href": "Trace-a-hybrid-result-from-candidate-to-final-rank",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Perbaikan produksi yang dapat mengubah hasil kueri",
+      "href": "Production-fixes-that-can-change-query-results",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Filter yang lebih cepat, failover yang lebih cepat, dan pembangunan indeks yang lebih baik",
+      "href": "Faster-filters-quicker-failover-and-better-index-building",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Sebelum melakukan upgrade",
+      "href": "Before-upgrading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

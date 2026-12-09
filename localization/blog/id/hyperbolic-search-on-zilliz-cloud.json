@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Indeks terkelola",
+      "href": "A-managed-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Kapasitas",
+      "href": "Capacity",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Latensi",
+      "href": "Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Dibandingkan dengan indeks kosinus biasa",
+      "href": "Against-a-plain-cosine-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Kesimpulan",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

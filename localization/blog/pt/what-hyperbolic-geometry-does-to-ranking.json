@@ -1,0 +1,30 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Contra um modelo plano",
+      "href": "Against-a-flat-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "O que a geometria em si muda",
+      "href": "What-the-geometry-itself-changes",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Quando considerar um modelo hiperbólico",
+      "href": "When-to-consider-a-hyperbolic-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Limitações",
+      "href": "Limits",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

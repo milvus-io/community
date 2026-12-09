@@ -1,0 +1,60 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "主な要点",
+      "href": "Key-takeaways",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Anthropic は実際に何を公開したのか?",
+      "href": "What-did-Anthropic-actually-publish",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "エージェントメモリの4つのレイヤーとは?",
+      "href": "What-are-the-four-layers-of-agent-memory",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "キュレーション済みメモリは検索に勝るのか?",
+      "href": "Does-curated-memory-beat-search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "エージェントメモリは RAG と同じか?",
+      "href": "Is-agent-memory-the-same-as-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Milvus でエージェントメモリを構築する方法?",
+      "href": "How-do-you-build-agent-memory-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Anthropicのマネージドdreamingを使うべきか、それとも自前で構築するべきか？",
+      "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "試してみる",
+      "href": "Try-it",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "FAQ",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

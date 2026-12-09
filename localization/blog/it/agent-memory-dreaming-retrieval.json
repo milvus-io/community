@@ -1,0 +1,60 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Punti chiave",
+      "href": "Key-takeaways",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cosa ha pubblicato realmente Anthropic?",
+      "href": "What-did-Anthropic-actually-publish",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Quali sono i quattro livelli della memoria dell'agente?",
+      "href": "What-are-the-four-layers-of-agent-memory",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "La memoria curata supera la ricerca?",
+      "href": "Does-curated-memory-beat-search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "La memoria dell'agente è la stessa cosa della RAG?",
+      "href": "Is-agent-memory-the-same-as-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Come si costruisce la memoria dell'agente su Milvus?",
+      "href": "How-do-you-build-agent-memory-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Dovresti usare il dreaming gestito di Anthropic o costruire il tuo?",
+      "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Provalo",
+      "href": "Try-it",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "FAQ",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

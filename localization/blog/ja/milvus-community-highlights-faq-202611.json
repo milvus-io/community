@@ -1,0 +1,24 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "アップグレードと移行",
+      "href": "Upgrades--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "クラスター運用",
+      "href": "Cluster-Operations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "依存関係のサポートとセキュリティ",
+      "href": "Dependency-Support--Security",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "4つのHNSWインデックスタイプの違い",
+      "href": "How-the-four-HNSW-index-types-differ",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "選択肢におけるリファインメントの位置づけ",
+      "href": "Where-refinement-fits-into-the-choice",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ベンチマークの内容",
+      "href": "What-we-benchmarked",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "インデックス比較が示すもの",
+      "href": "What-the-index-comparison-shows",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "どの調整が再現率を回復したか",
+      "href": "Which-adjustments-recovered-recall",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "インデックスをワークロードに合わせる",
+      "href": "Matching-an-index-to-your-workload",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

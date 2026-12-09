@@ -1,0 +1,30 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "与平面模型对比",
+      "href": "Against-a-flat-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "几何结构本身改变了什么",
+      "href": "What-the-geometry-itself-changes",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "何时考虑使用双曲模型",
+      "href": "When-to-consider-a-hyperbolic-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "局限",
+      "href": "Limits",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

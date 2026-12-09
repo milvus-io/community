@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Wie sich die vier HNSW-Indextypen unterscheiden",
+      "href": "How-the-four-HNSW-index-types-differ",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Wo Verfeinerung in die Wahl hineinspielt",
+      "href": "Where-refinement-fits-into-the-choice",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Was wir benchmarkt haben",
+      "href": "What-we-benchmarked",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Was der Indexvergleich zeigt",
+      "href": "What-the-index-comparison-shows",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Welche Anpassungen den Recall wiederherstellten",
+      "href": "Which-adjustments-recovered-recall",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Einen Index an Ihre Arbeitslast anpassen",
+      "href": "Matching-an-index-to-your-workload",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

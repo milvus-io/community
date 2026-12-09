@@ -95,9 +95,11 @@ export function mkdir(filePath) {
 
 // Translate a single string via the ChatGPT API. The content is HTML (produced
 // by md2html), so the model is told to preserve tags and only translate text.
-async function translateText(text, sourceLang, targetLang) {
+export async function translateText(text, sourceLang, targetLang, options = {}) {
   // Nothing to translate for empty / whitespace-only strings.
   if (!text || !text.trim()) return text;
+
+  const maxTokens = options.maxTokens || 8192;
 
   const sourceName = LANG_NAMES[sourceLang.toUpperCase()] || sourceLang;
   const targetName = LANG_NAMES[targetLang.toUpperCase()] || targetLang;
@@ -121,6 +123,7 @@ async function translateText(text, sourceLang, targetLang) {
     {
       model: CHATGPT_MODEL,
       temperature: 0,
+      max_tokens: maxTokens,
       messages: [
         { role: "system", content: systemPrompt },
         { role: "user", content: text },
@@ -129,7 +132,14 @@ async function translateText(text, sourceLang, targetLang) {
     { headers: CHATGPT_HEADERS }
   );
 
-  const content = res.data?.choices?.[0]?.message?.content ?? "";
+  const choice = res.data?.choices?.[0];
+  if (choice?.finish_reason === "length" && options.throwOnTruncate) {
+    throw new Error(
+      `Translation truncated: hit max_tokens (${maxTokens}). Reduce chunk size.`
+    );
+  }
+
+  const content = choice?.message?.content ?? "";
   return stripCodeFence(content);
 }
 
