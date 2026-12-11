@@ -4,7 +4,7 @@ title: >
  Context Engineering for AI Agents: A Practical Guide
 author: James Luan
 date: 2026-11-27
-cover: ''
+cover: 'assets.zilliz.com/context_engineering_for_AI_agents_c32dd78f2e.png'
 tag: Tutorials
 recommend: false
 publishToMedium: false
