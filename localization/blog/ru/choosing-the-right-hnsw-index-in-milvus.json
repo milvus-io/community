@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Чем различаются четыре типа индексов HNSW",
+      "href": "How-the-four-HNSW-index-types-differ",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Какую роль играет уточнение при выборе",
+      "href": "Where-refinement-fits-into-the-choice",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Что мы тестировали",
+      "href": "What-we-benchmarked",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Что показывает сравнение индексов",
+      "href": "What-the-index-comparison-shows",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Какие настройки восстановили полноту",
+      "href": "Which-adjustments-recovered-recall",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Подбор индекса под вашу рабочую нагрузку",
+      "href": "Matching-an-index-to-your-workload",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

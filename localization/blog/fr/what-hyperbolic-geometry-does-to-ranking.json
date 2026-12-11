@@ -1,0 +1,30 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Face à un modèle plat",
+      "href": "Against-a-flat-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ce que la géométrie elle-même change",
+      "href": "What-the-geometry-itself-changes",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Quand envisager un modèle hyperbolique",
+      "href": "When-to-consider-a-hyperbolic-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Limites",
+      "href": "Limits",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

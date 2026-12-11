@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Обновление значений внутри нативного StructArray",
+      "href": "Update-values-inside-a-native-StructArray",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Поиск большего объема данных, уже содержащихся во внешних файлах",
+      "href": "Search-more-of-the-data-already-in-your-external-files",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Проследите гибридный результат от кандидата до финального ранга",
+      "href": "Trace-a-hybrid-result-from-candidate-to-final-rank",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Исправления для продакшена, которые могут изменить результаты запросов",
+      "href": "Production-fixes-that-can-change-query-results",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Более быстрая фильтрация, ускоренное переключение при сбоях и улучшенное построение индексов",
+      "href": "Faster-filters-quicker-failover-and-better-index-building",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Перед обновлением",
+      "href": "Before-upgrading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

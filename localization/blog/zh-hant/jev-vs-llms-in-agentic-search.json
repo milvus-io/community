@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Jev 與 LLM 的代理式搜尋：召回率相同，Jev 決策快 4 倍",
+      "href": "Jev-vs-LLMs-in-Agentic-Search-Same-Recall-Jev-Makes-4x-Faster-Decisions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev 與 LLM 的代理記憶重新排序：Jev 有幫助，但專門的重新排序器仍然勝出",
+      "href": "Jev-vs-LLMs-in-Agent-Memory-Reranking-Jev-Helps-but-a-Dedicated-Reranker-Still-Wins",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev 與 LLM 的多跳圖形檢索：Jev 優於 GPT-4o-mini，但不如 GPT-5-mini",
+      "href": "Jev-vs-LLMs-in-Multi-Hop-Graph-Retrieval-Jev-Is-Better-Than-GPT-4o-mini-but-Not-GPT-5-mini",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "這些實驗讓我對 Jev 有了更多認識",
+      "href": "What-These-Experiments-Tell-Me-About-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "程式碼、基準測試與延伸閱讀",
+      "href": "Code-Benchmarks-and-Further-Reading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "ما هي هندسة السياق؟",
+      "href": "What-is-context-engineering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "هندسة السياق مقابل هندسة التلقين: ما الفرق؟",
+      "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ما الذي يدخل في نافذة سياق الوكيل؟",
+      "href": "What-goes-into-an-agents-context-window",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "لماذا تفشل السياقات الطويلة؟",
+      "href": "Why-do-long-contexts-fail",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "تقنيات هندسة السياق الفعّالة",
+      "href": "Context-engineering-techniques-that-work",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "كيف تخصص ميزانية للرموز عبر نافذة السياق",
+      "href": "How-to-budget-tokens-across-the-context-window",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "أين يتناسب البحث المتجهي مع هندسة السياق؟",
+      "href": "Where-does-vector-search-fit-in-context-engineering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "كيفية بناء خطوة التحديد على Milvus",
+      "href": "How-to-build-the-select-step-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "قائمة مراجعة لهندسة السياق في الإنتاج",
+      "href": "A-checklist-for-context-engineering-in-production",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "الأسئلة الشائعة",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

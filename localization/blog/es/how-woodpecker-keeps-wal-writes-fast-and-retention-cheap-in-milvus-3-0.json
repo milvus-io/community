@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "helm upgrade -i my-release zilliztech/milvus \\\n  --set image.all.tag=v3.0.3 \\\n  --set streaming.enabled=true \\\n  --set streaming.woodpecker.embedded=false \\\n  --set woodpecker.enabled=true \\\n  --set woodpecker.image.tag=v0.1.46\n"
+  ],
+  "headingContent": "Try Woodpecker on your write workload",
+  "anchorList": [
+    {
+      "label": "El modo integrado escribe directamente en el almacenamiento de objetos",
+      "href": "Embedded-mode-writes-directly-to-object-storage",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "El modo servicio completa las escrituras en LogStores replicados",
+      "href": "Service-mode-completes-writes-on-replicated-LogStores",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Escrituras en milisegundos con menores costos de red y retención",
+      "href": "Millisecond-writes-with-lower-network-and-retention-costs",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Implementar el modo de servicio con el gráfico Helm de Milvus",
+      "href": "Deploy-Service-mode-with-the-Milvus-Helm-chart",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "O que muda com a reordenação em dois estágios do Jev",
+      "href": "What-changes-with-two-stage-Jev-reranking",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Como os dois estágios do Jev se encaixam no Vector Graph RAG",
+      "href": "How-the-two-Jev-stages-fit-into-Vector-Graph-RAG",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Avaliação do pipeline original ao Jev em dois estágios",
+      "href": "Evaluation-from-the-original-pipeline-to-two-stage-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Estendendo o Vector Graph RAG com pontuação de decisão em dois estágios",
+      "href": "Extending-Vector-Graph-RAG-with-two-stage-decision-scoring",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Experimente o Vector Graph RAG com reranking Jev em dois estágios",
+      "href": "Try-Vector-Graph-RAG-with-two-stage-Jev-reranking",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

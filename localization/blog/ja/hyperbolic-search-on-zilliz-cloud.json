@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "マネージドインデックス",
+      "href": "A-managed-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "容量",
+      "href": "Capacity",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "レイテンシ",
+      "href": "Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "通常のコサインインデックスとの比較",
+      "href": "Against-a-plain-cosine-index",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "まとめ",
+      "href": "Takeaway",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

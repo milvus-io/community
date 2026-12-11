@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Jev vs. LLM nella ricerca agentica: stesso Recall, Jev prende decisioni 4 volte più veloci",
+      "href": "Jev-vs-LLMs-in-Agentic-Search-Same-Recall-Jev-Makes-4x-Faster-Decisions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev vs. LLM nel riordinamento della memoria degli agenti: Jev aiuta, ma un reranker dedicato vince ancora",
+      "href": "Jev-vs-LLMs-in-Agent-Memory-Reranking-Jev-Helps-but-a-Dedicated-Reranker-Still-Wins",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev vs. LLM nel recupero su grafi multi-hop: Jev è migliore di GPT-4o-mini, ma non di GPT-5-mini",
+      "href": "Jev-vs-LLMs-in-Multi-Hop-Graph-Retrieval-Jev-Is-Better-Than-GPT-4o-mini-but-Not-GPT-5-mini",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cosa mi dicono questi esperimenti su Jev",
+      "href": "What-These-Experiments-Tell-Me-About-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Codice, Benchmark e Ulteriori Letture",
+      "href": "Code-Benchmarks-and-Further-Reading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

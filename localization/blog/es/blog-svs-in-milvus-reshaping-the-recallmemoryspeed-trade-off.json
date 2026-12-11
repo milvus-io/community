@@ -1,0 +1,70 @@
+{
+  "codeList": [
+    "Hardware note: LVQ and LeanVec compression run on any Intel CPU, and are much faster with AVX-512 — recommended for best performance, which currently requires a 2nd-gen Xeon or newer (we used Xeon 6). SVS Vamana itself isn't Intel-only: its FP32, FP16, and SQ8 storage kinds run anywhere (SQ8 here is plain 8-bit scalar quantization), so you can build the Vamana graph on any platform and add LVQ/LeanVec on Intel. All results here use SVS LeanVec.\n",
+    "from pymilvus import MilvusClient\n\nindex_params = MilvusClient.prepare_index_params()\n\nindex_params.add_index(\n    field_name=\"your_vector_field_name\",\n    index_type=\"FAISS\",\n    index_name=\"vector_index\",\n    metric_type=\"L2\",\n    params={\n        # SVSVamana64 -> Vamana graph degree 64\n        # LeanVec4x8  -> 4-bit primary, 8-bit secondary\n        # _128        -> LeanVec dim 128 (omit the suffix for dim / 2)\n        \"faiss_index_name\": \"SVSVamana64,LeanVec4x8_128\",\n        \"construction_window_size\": 200,  # build-time search width\n        \"ood_training\": True,             # OOD on (default); set False for faster builds\n    }\n)\n",
+    "search_params = {\n    \"params\": {\n        \"search_window_size\": 100,      # wider = higher recall, lower QPS\n        \"search_buffer_capacity\": 100,  # must be at least search_window_size\n    }\n}\n\nres = MilvusClient.search(\n    collection_name=\"your_collection_name\",\n    anns_field=\"vector_field\",\n    data=[[0.1, 0.2, 0.3, 0.4, 0.5]],\n    limit=10,\n    search_params=search_params,\n)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Por qué esta disyuntiva es en realidad un problema de costos",
+      "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "¿Qué es SVS Vamana?",
+      "href": "What-Is-SVS-Vamana",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Probarlo en Milvus",
+      "href": "Trying-It-in-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "La configuración",
+      "href": "The-Setup",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "El panorama completo de recall–QPS",
+      "href": "The-Full-Recall–QPS-Picture",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "El panorama del TCO: memoria y rendimiento por GiB",
+      "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Tiempo de Carga",
+      "href": "Load-Time",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "¿Qué índice debería usar realmente?",
+      "href": "Which-Index-Should-You-Actually-Use",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Conclusión",
+      "href": "Wrapping-Up",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Agradecimientos",
+      "href": "Acknowledgements",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

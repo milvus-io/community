@@ -1,0 +1,66 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "¿Qué es la ingeniería de contexto?",
+      "href": "What-is-context-engineering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ingeniería de contexto frente a ingeniería de prompts: ¿cuál es la diferencia?",
+      "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "¿Qué entra en la ventana de contexto de un agente?",
+      "href": "What-goes-into-an-agents-context-window",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "¿Por qué fallan los contextos largos?",
+      "href": "Why-do-long-contexts-fail",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Técnicas de ingeniería de contexto que funcionan",
+      "href": "Context-engineering-techniques-that-work",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cómo presupuestar los tokens en la ventana de contexto",
+      "href": "How-to-budget-tokens-across-the-context-window",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "¿Dónde encaja la búsqueda vectorial en la ingeniería de contexto?",
+      "href": "Where-does-vector-search-fit-in-context-engineering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cómo construir el paso de selección en Milvus",
+      "href": "How-to-build-the-select-step-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Una lista de verificación para la ingeniería de contexto en producción",
+      "href": "A-checklist-for-context-engineering-in-production",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Preguntas frecuentes",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

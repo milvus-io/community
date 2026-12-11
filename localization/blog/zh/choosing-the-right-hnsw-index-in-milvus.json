@@ -1,0 +1,42 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "四种 HNSW 索引类型的区别",
+      "href": "How-the-four-HNSW-index-types-differ",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "精排在选择中的位置",
+      "href": "Where-refinement-fits-into-the-choice",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "我们基准测试的内容",
+      "href": "What-we-benchmarked",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "索引比较说明了什么",
+      "href": "What-the-index-comparison-shows",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "哪些调整恢复了召回率",
+      "href": "Which-adjustments-recovered-recall",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "将索引匹配到您的工作负载",
+      "href": "Matching-an-index-to-your-workload",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

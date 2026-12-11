@@ -1,0 +1,75 @@
+{
+  "codeList": [
+    "git clone https://github.com/JackLCL/milvus-embedding-model-migration.git\ncd milvus-embedding-model-migration\nuv venv --python 3.12 .venv\n\nuv pip install --python .venv/bin/python \"torch==2.14.1+cpu\" \\\n  --index-url https://download.pytorch.org/whl/cpu\n\nuv pip install --python .venv/bin/python -r requirements.lock.txt\n\nHF_HUB_DISABLE_XET=1 .venv/bin/python run_public.py \\\n  --uri http://localhost:19530 --model-cache ./models\n",
+    "import torch\nfrom pymilvus import DataType, MilvusClient\nfrom pymilvus.model.dense import SentenceTransformerEmbeddingFunction\nfrom run_public import MODEL_REVISIONS\n\ntorch.set_num_threads(2)\n\nclient = MilvusClient(uri=\"http://localhost:19530\")\nname = \"scifact_model_upgrade\"\nprefix = \"Represent this sentence for searching relevant passages: \"\n\noptions = dict(\n    device=\"cpu\",\n    batch_size=8,\n    normalize_embeddings=True,\n    query_instruction=prefix,\n    doc_instruction=\"\",\n    cache_folder=\"./models\",\n)\n\nmodel_a = SentenceTransformerEmbeddingFunction(\n    model_name=\"BAAI/bge-small-en-v1.5\",\n    revision=MODEL_REVISIONS[\"A\"],\n    **options,\n)\n\nmodel_b = SentenceTransformerEmbeddingFunction(\n    model_name=\"BAAI/bge-base-en-v1.5\",\n    revision=MODEL_REVISIONS[\"B\"],\n    **options,\n)\n\nmodel_a.model.max_seq_length = 512\nmodel_b.model.max_seq_length = 512\n",
+    "schema = client.create_schema(auto_id=False, enable_dynamic_field=False)\nschema.add_field(\"id\", DataType.VARCHAR, max_length=64, is_primary=True)\nschema.add_field(\"title\", DataType.VARCHAR, max_length=2048)\nschema.add_field(\"text\", DataType.VARCHAR, max_length=65535)\nschema.add_field(\"vector_a\", DataType.FLOAT_VECTOR, dim=384)\n\nclient.create_collection(name, schema=schema, consistency_level=\"Strong\")\n",
+    "from run_public import load_data\n\ndocs, queries, qrels = load_data()\n\nrows = [\n    {\n        \"id\": d[\"_id\"],\n        \"title\": d[\"title\"],\n        \"text\": d[\"title\"] + \"\\n\" + d[\"text\"],\n    }\n    for d in docs\n]\n\nfor start in range(0, len(rows), 32):\n    batch = rows[start:start + 32]\n    vectors = model_a.encode_documents([r[\"text\"] for r in batch])\n    client.insert(\n        name,\n        data=[\n            {**r, \"vector_a\": v.tolist()}\n            for r, v in zip(batch, vectors)\n        ],\n    )\n",
+    "def create_vector_index(field):\n    params = client.prepare_index_params()\n    params.add_index(\n        field_name=field,\n        index_name=field + \"_hnsw\",\n        index_type=\"HNSW\",\n        metric_type=\"COSINE\",\n        params={\"M\": 16, \"efConstruction\": 100},\n    )\n    client.create_index(name, index_params=params)\n\nclient.flush(name)\ncreate_vector_index(\"vector_a\")\nclient.load_collection(name)\n",
+    "client.add_collection_field(\n    name,\n    field_name=\"vector_b\",\n    data_type=DataType.FLOAT_VECTOR,\n    dim=768,\n    nullable=True,\n)\ncreate_vector_index(\"vector_b\")\n",
+    "iterator = client.query_iterator(\n    name,\n    filter=\"\",\n    output_fields=[\"id\", \"text\"],\n    batch_size=32,\n    consistency_level=\"Strong\",\n)\n\nfirst_batch = True\n\ntry:\n    while True:\n        batch = iterator.next()\n        if not batch:\n            break\n\n        vectors = model_b.encode_documents([r[\"text\"] for r in batch])\n        client.upsert(\n            name,\n            data=[\n                {\"id\": r[\"id\"], \"vector_b\": v.tolist()}\n                for r, v in zip(batch, vectors)\n            ],\n            partial_update=True,\n        )\n\n        if first_batch:\n            client.flush(name)\n            client.load_collection(\n                name,\n                load_fields=[\"id\", \"title\", \"text\", \"vector_a\", \"vector_b\"],\n            )\n            client.refresh_load(name)\n            first_batch = False\nfinally:\n    iterator.close()\n",
+    "import time\n\nclient.flush(name)\nclient.refresh_load(name)\n\ndeadline = time.monotonic() + 180\nwhile True:\n    state = client.describe_index(name, \"vector_b_hnsw\")\n    if (\n        state.get(\"state\") == \"Finished\"\n        and state.get(\"pending_index_rows\", 0) == 0\n    ):\n        break\n    if time.monotonic() > deadline:\n        raise TimeoutError(str(state))\n    time.sleep(1)\n",
+    "query_ids = sorted(qrels, key=int)\nquery_vectors_b = model_b.encode_queries([\n    queries[qid] for qid in query_ids\n])\nresults_b = client.search(\n    name,\n    anns_field=\"vector_b\",\n    data=[v.tolist() for v in query_vectors_b],\n    limit=10,\n    search_params={\"metric_type\": \"COSINE\", \"params\": {\"ef\": 128}},\n    consistency_level=\"Strong\",\n)\n",
+    "routes = {\n    \"A\": (model_a, \"vector_a\"),\n    \"B\": (model_b, \"vector_b\"),\n}\n\ndef search(question, version):\n    model, field = routes[version]  # Fix the model-field pair at request start.\n    vector = model.encode_queries([question])[0].tolist()\n    return client.search(\n        name,\n        data=[vector],\n        anns_field=field,\n        limit=10,\n        output_fields=[\"title\"],\n        search_params={\"metric_type\": \"COSINE\", \"params\": {\"ef\": 128}},\n        consistency_level=\"Strong\",\n    )\n",
+    "curl http://localhost:8080/search \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"query\":\"0-dimensional biomaterials show inductive properties.\",\"version\":\"B\"}'\n",
+    "curl http://localhost:8080/route \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"version\":\"B\"}'\n",
+    "curl http://localhost:8080/route \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"version\":\"A\"}'\n",
+    "client.drop_collection_field(name, field_name=\"vector_a\")\nprint(client.describe_collection(name))\nprint(client.list_indexes(name))\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "设置实验",
+      "href": "Set-up-the-experiment",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "第 1 步 使用当前模型构建检索",
+      "href": "Step-1-Build-retrieval-with-the-current-model",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "第 2 步 添加替代向量字段",
+      "href": "Step-2-Add-the-replacement-vector-field",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "第 3 步 回填替代向量",
+      "href": "Step-3-Backfill-the-replacement-vectors",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "第 4 步：验证回填并比较检索结果",
+      "href": "Step-4-Validate-the-backfill-and-compare-retrieval",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "第 5 步：切换流量并保留回滚能力",
+      "href": "Step-5-Shift-traffic-and-retain-rollback",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "第 6 步：删除旧的向量字段",
+      "href": "Step-6-Remove-the-old-vector-field",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "完成迁移",
+      "href": "Complete-the-migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "参考文献",
+      "href": "References",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

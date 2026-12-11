@@ -1,0 +1,66 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "コンテキストエンジニアリングとは？",
+      "href": "What-is-context-engineering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "コンテキストエンジニアリングとプロンプトエンジニアリングの違い",
+      "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "エージェントのコンテキストウィンドウには何が含まれるのか？",
+      "href": "What-goes-into-an-agents-context-window",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "なぜ長いコンテキストは失敗するのか？",
+      "href": "Why-do-long-contexts-fail",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "有効なコンテキストエンジニアリング手法",
+      "href": "Context-engineering-techniques-that-work",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "コンテキストウィンドウ全体のトークン予算の立て方",
+      "href": "How-to-budget-tokens-across-the-context-window",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "コンテキストエンジニアリングにおけるベクトル検索の位置づけ",
+      "href": "Where-does-vector-search-fit-in-context-engineering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Milvus でセレクトステップを構築する方法",
+      "href": "How-to-build-the-select-step-on-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "本番環境におけるコンテキストエンジニアリングのチェックリスト",
+      "href": "A-checklist-for-context-engineering-in-production",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "FAQ",
+      "href": "FAQ",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

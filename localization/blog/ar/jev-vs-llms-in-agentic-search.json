@@ -1,0 +1,36 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Jev مقابل نماذج اللغة الكبيرة في البحث الوكيل: نفس معدل الاسترجاع، وقرارات أسرع 4 مرات",
+      "href": "Jev-vs-LLMs-in-Agentic-Search-Same-Recall-Jev-Makes-4x-Faster-Decisions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev مقابل نماذج اللغة الكبيرة في إعادة ترتيب ذاكرة الوكيل: Jev يساعد، لكن أداة إعادة الترتيب المخصصة ما زالت تتفوق",
+      "href": "Jev-vs-LLMs-in-Agent-Memory-Reranking-Jev-Helps-but-a-Dedicated-Reranker-Still-Wins",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Jev مقابل نماذج اللغة الكبيرة في الاسترجاع الرسومي متعدد القفزات: Jev أفضل من GPT-4o-mini، لكنه ليس أفضل من GPT-5-mini",
+      "href": "Jev-vs-LLMs-in-Multi-Hop-Graph-Retrieval-Jev-Is-Better-Than-GPT-4o-mini-but-Not-GPT-5-mini",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ما الذي تخبرني به هذه التجارب عن Jev",
+      "href": "What-These-Experiments-Tell-Me-About-Jev",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "الكود، والمعايير، ومزيد من القراءة",
+      "href": "Code-Benchmarks-and-Further-Reading",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
