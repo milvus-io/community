@@ -35,7 +35,7 @@ A CLIP-style model maps text and images into a shared vector space, so shoppers 
 
 In our example, we encode the product photos when we load the catalog and the shopper's text at search time. Milvus compares the query vector with the photo embeddings and uses BM25 to search product titles.
 
-![Product photo and title retrieval for a compact dark walnut desk](./ecommerce-example.PNG)
+![Product photo and title retrieval for a compact dark walnut desk](https://assets.zilliz.com/ecommerce_example_3eef614c4f.PNG)
 
 BM25 and cosine similarity use different scoring scales. Reciprocal rank fusion (RRF) combines the results based on where each product ranks in the two lists.
 
@@ -76,7 +76,7 @@ Material is a little trickier. Some sellers specify it in a dedicated field, whi
 
 For a shopper looking for a *solid wood desk*, a keyword filter might return a *laminate desk with solid wood legs*. The description contains all three words, but *solid wood* describes only the legs. A phrase filter also checks word order and spacing, so it rules out that listing in this example.
 
-![Keyword and phrase matching for solid wood desks](./ecommerce-phrase-match.png)
+![Keyword and phrase matching for solid wood desks](https://assets.zilliz.com/ecommerce_phrase_match_46a03a5dff.png)
 
 The `slop` parameter limits how far words can shift from their positions in an exact match. Setting it to 2 also allows descriptions such as *solid wood home office desk*.
 
@@ -94,7 +94,7 @@ Suppose the retailer has trained an XGBoost model to make that trade-off. With F
 
 The model uses five inputs, including the semantic similarity score and customer rating. Function Chain computes the remaining three from catalog data.
 
-![Five inputs to the XGBoost reranking model](./ecommerce-rerank.png)
+![Five inputs to the XGBoost reranking model](https://assets.zilliz.com/ecommerce_rerank_15e1daf235.png)
 
 - **Popularity** combines clicks and sales over the past 30 days, with a separate weight for each.
 - **Price affinity** favors lower prices. In the demo, this feature drops linearly to 0.5 at $500 and stays flat above that price.
@@ -118,7 +118,7 @@ business_results = client.search(**search_args, function_chains=business_chain)[
 
 When ranked by semantic similarity alone, the $7,999 desk (SKU 101) comes first.
 
-![Desk rankings by semantic similarity and after XGBoost reranking](./ecommerce-desk-reranking.gif)
+![Desk rankings by semantic similarity and after XGBoost reranking](https://assets.zilliz.com/ecommerce_desk_reranking_14a7c358fc.gif)
 
 Once XGBoost factors in price, customer ratings, and other business signals, that desk drops to sixth, and the $155.90 desk (SKU 102) moves from second to first.
 
@@ -148,13 +148,13 @@ agg_resp = client.search("ecommerce_products", [query_text_vec], anns_field="ima
 
 For Timbermark, the lower of the two prices becomes the starting price shoppers see in the sidebar.
 
-![Brand filters with matching product counts and starting prices](./ecommerce-brand-filter.png)
+![Brand filters with matching product counts and starting prices](https://assets.zilliz.com/ecommerce_brand_filter_dd423b2cb2.png)
 
 ## How Milvus Reduces End-to-End Search Latency
 
 In a traditional e-commerce search architecture, the application often fetches far more products than it displays. It needs data on each candidate to calculate facet counts and prepare inputs for a separate scoring service. As the candidate pool grows, moving that data between services takes up more of the latency budget.
 
-![Data flow in e-commerce search with and without server-side reranking and aggregation](./ecommerce-dataflow.png)
+![Data flow in e-commerce search with and without server-side reranking and aggregation](https://assets.zilliz.com/ecommerce_dataflow_2999ed0c4e.png)
 
 Running retrieval, filtering, reranking, and aggregation inside Milvus keeps intermediate results on the server and eliminates the round trip to a separate scoring service.
 
