@@ -4,7 +4,7 @@ title: >
  Milvus Backup 0.6: Faster Restores, No Index Rebuild
 author: Cal Huang
 date: 2026-12-23
-cover: assets.zilliz.com/Milvus_Backup_0_6_Cover_Light_9e6d0ed936.png
+cover: assets.zilliz.com/cover_d8a6aeb3c4.png
 tag: Engineering
 recommend: false
 publishToMedium: true
@@ -35,7 +35,7 @@ Milvus Backup 0.6 is easier to set up, too, with a clearer configuration file an
 
 Until now, Milvus Backup saved your data and each index definition\. To restore a collection, Milvus had to import the data row by row and rebuild the indexes\. Milvus Backup 0.6 adds a snapshot format that includes the index files, so restoring only requires copying files back\.
 
-![fig1\-restore\-steps\.png](./milvus-backup-06-faster-restores-no-index-rebuild-2.png)
+![fig1\-restore\-steps\.png](https://assets.zilliz.com/1_8eaba29224.png)
 
 We restored the same three collections in both formats\. Each one had 10 million vectors with 768 dimensions\.
 
@@ -65,7 +65,7 @@ On Milvus 2.5 and 2.6, backups stay in the binlog format, but restores can still
 
 **Progress bars\.** From Milvus Backup 0.6.1, `create`, `restore`, `delete`, and `migrate` show their progress in the terminal\.
 
-![test\.jpg](./milvus-backup-06-faster-restores-no-index-rebuild-1.jpg)
+![test\.jpg](https://assets.zilliz.com/2_c6681e1624.png)
 
 ## How to use Milvus Backup 0.6
 
