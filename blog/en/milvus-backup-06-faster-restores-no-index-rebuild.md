@@ -3,7 +3,7 @@ id: milvus-backup-06-faster-restores-no-index-rebuild.md
 title: >
  Milvus Backup 0.6: Faster Restores, No Index Rebuild
 author: Cal Huang
-date: 2026-12-23
+date: 2026-12-18
 cover: assets.zilliz.com/cover_d8a6aeb3c4.png
 tag: Engineering
 recommend: false

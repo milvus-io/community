@@ -3,7 +3,7 @@ id: gpu-vs-cpu-vector-search-dgx-spark.md
 title: >
  Is a GPU Always Faster Than a CPU for Vector Search? A Milvus Benchmark on DGX Spark
 author: Jack Li
-date: 2026-12-23
+date: 2026-12-16
 cover: assets.zilliz.com/search_cover_e2e386c16f.png
 tag: Engineering
 recommend: false
