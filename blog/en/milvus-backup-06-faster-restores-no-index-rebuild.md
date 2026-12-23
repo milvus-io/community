@@ -35,7 +35,7 @@ Milvus Backup 0.6 is easier to set up, too, with a clearer configuration file an
 
 Until now, Milvus Backup saved your data and each index definition\. To restore a collection, Milvus had to import the data row by row and rebuild the indexes\. Milvus Backup 0.6 adds a snapshot format that includes the index files, so restoring only requires copying files back\.
 
-![fig1\-restore\-steps\.png](https://assets.zilliz.com/1_8eaba29224.png)
+![Restoring a binlog backup vs. a snapshot backup](https://assets.zilliz.com/1_8eaba29224.png)
 
 We restored the same three collections in both formats\. Each one had 10 million vectors with 768 dimensions\.
 
@@ -65,7 +65,7 @@ On Milvus 2.5 and 2.6, backups stay in the binlog format, but restores can still
 
 **Progress bars\.** From Milvus Backup 0.6.1, `create`, `restore`, `delete`, and `migrate` show their progress in the terminal\.
 
-![test\.jpg](https://assets.zilliz.com/2_c6681e1624.png)
+![](https://assets.zilliz.com/2_c6681e1624.png)
 
 ## How to use Milvus Backup 0.6
 
