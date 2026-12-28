@@ -4,7 +4,7 @@ title: >
  Milvus Function Chain: Search and Rerank with Your Business Logic in a Single Request
 author: Cheney Zhang
 date: 2026-12-28
-cover:  https://assets.zilliz.com/Milvus_Function_Chain_Cover_1600_42e7247765.png
+cover: assets.zilliz.com/Milvus_Function_Chain_Cover_1600_42e7247765.png
 tag: Engineering
 recommend: false
 publishToMedium: true
@@ -33,7 +33,7 @@ Developers have often handled that ranking in the application. They retrieve can
 ![Figure 3: With Function Chain, Milvus retrieves candidates, computes business features, scores them with XGBoost, and returns reranked results, all in one request.](https://assets.zilliz.com/Milvus_Function_Chain_image2_b619a424c7.png)
 
 
-**Moving Reranking into the Database**
+## Moving Reranking into the Database
 
 When you ask for the top three results, the first three might be A, B, and C by semantic similarity alone. Once you factor in product attributes, the top three might be E, C, and A. If the application receives only A, B, and C, it never gets a chance to score E.
 
@@ -83,7 +83,7 @@ The second `.map()` reads the original `$score` and the newly computed `freshn
 
 Before setting weights, check the score range and ranking direction of your vector search results, especially when using different [distance metrics](https://milvus.io/docs/metric.md).
 
-**What Function Chain Can Compute**
+## What Function Chain Can Compute
 
 Beyond `decay` and `num_combine`, Function Chain also supports rounding and model-based scoring:
 
@@ -103,7 +103,7 @@ Decay is useful when a preference changes gradually. In news search, for example
 
 The same pattern applies to other numeric fields such as distance and price. Tuning the reference point, decay scale, and weight shapes different ranking policies. A search over historical records can center on a date the user cares about, while a search for recent news can give freshness more weight.
 
-**From Hand-Written Rules to Model-Based Reranking**
+## From Hand-Written Rules to Model-Based Reranking
 
 Hand-written rules are often enough when you have a few signals with clear relationships. Once ranking involves many features that interact in nonlinear ways, fixed weights struggle to capture the actual business objective.
 
@@ -119,7 +119,7 @@ Beyond XGBoost, you can use `rerank_model` to call a supported text reranking m
 
 The two model types address different needs. XGBoost is better suited to combining structured business features, while text rerankers focus on how well the content matches the query. Choose the functions and models that match your ranking goal.
 
-**Choosing When Reranking Runs: L0, L1, or L2**
+## Choosing When Reranking Runs: L0, L1, or L2
 
 Along with choosing how to score a candidate, Function Chain lets you choose when to score it. A Milvus search runs in stages: each QueryNode searches its segments and combines their results, then the Proxy combines results from all QueryNodes. Function Chain can attach to three points in that flow:
 
@@ -139,7 +139,7 @@ L2 runs after Milvus has combined the results. It refines the ranking over the c
 
 
 
-**Function Chain or a Built-in Ranker?**
+## Function Chain or a Built-in Ranker?
 
 If you already use a Milvus rerank function, such as the Weighted, RRF, Decay, Boost, or Model Ranker, it keeps working. A built-in ranker is the simpler choice when one standard strategy covers your needs. Function Chain is for when ranking outgrows a single step:
 
@@ -151,7 +151,7 @@ If you already use a Milvus rerank function, such as the Weighted, RRF, Decay, B
 
 A few rules apply. Function Chain requires Milvus 3.0 or later. In an ordinary search request, it can't be combined with a built-in ranker, a search iterator, or `order_by`. And unlike the Decay Ranker, `fn.decay` returns only the decay factor, so you combine it with `$score` yourself through `num_combine`. [Choose Between Function Chain and Rerank Functions](https://milvus.io/docs/choose-between-function-chain-and-rerank-functions.md) shows how to convert an existing ranker.
 
-**Beyond E-Commerce Search**
+## Beyond E-Commerce Search
 
 Function Chain applies whenever signals beyond semantic similarity should help order results. In news and community search, publication time, content quality, and popularity help rank posts.
 
@@ -171,11 +171,11 @@ You can compare semantic-only ranking with signal-based reranking directly in th
 
 ![](https://assets.zilliz.com/2026_12_2515_41_06_ezgif_com_video_to_gif_converter_1_5bc26d9f6a.gif)
 
-**Conclusion**
+## Conclusion
 
 Semantic search finds what's relevant. Function Chain lets you decide what comes first, using the signals your business already tracks, inside the same search request. Start with a simple rule such as freshness, move to XGBoost when the signals multiply, and pick the stage based on whether a signal should decide which candidates survive or only how the final results are ordered.
 
-**Try Function Chain on Your Own Search**
+## Try Function Chain on Your Own Search
 
 -   [Try the Function Chain demo](https://demos.milvus.io/function-chain-rerank/) to see how business signals change the ranking.
 
