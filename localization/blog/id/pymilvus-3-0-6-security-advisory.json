@@ -1,0 +1,45 @@
+{
+  "codeList": [
+    "python -m pip show pymilvus\n",
+    "python -m pip install --no-cache-dir --index-url https://pypi.org/simple \"pymilvus==3.0.7\"\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Dampak",
+      "href": "Impact",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Tindakan yang disarankan",
+      "href": "Recommended-actions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Respons kami",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Verifikasi PyMilvus 3.0.7",
+      "href": "Verification-of-PyMilvus-307",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Detail teknis",
+      "href": "Technical-details",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Kontak",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

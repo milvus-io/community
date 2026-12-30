@@ -1,5 +1,5 @@
 {
-  "homepage/index.json": "498f4b2b75bb5c46fc21734e8cc00f63490e13541edd5d0ee9e260923ab9a22d",
+  "homepage/index.json": "9aafddbbd4857ac7e1dc5ba06c274852af1ba22df20cc04327414eb109afdc87",
   "blog/en/milvus-cdc-standby-cluster-high-availability.md": "6e9510f274268522ed388afa632cbb38e1732f99ea82b512e1b697cf218dd635",
   "blog/en/milvus-access-control-rbac-guide.md": "fa96f3afc1f415593663c012f83c9a21602ef60a3bb998950a4ddbbaa2a1ef1d",
   "blog/en/choose-embedding-model-rag-2026.md": "aaea827bcfff8034cc8662a1b2cb47ecbd0f155451aca8123a46876f3619bfb1",
@@ -311,5 +311,10 @@
   "blog/en/jevs-cheap-decisions-make-semantic-caching-worth-another-try.md": "0890bc91fad0d71f59b5e70e6a0add585c97667a913cdeb3753b68f19730e8de",
   "blog/en/milvus-3-0-embedding-model-migration.md": "88b1a9b15cc06afafce3514afc5d66519a4c95abc376343e4c4bf285932b099a",
   "blog/en/what-hyperbolic-geometry-does-to-ranking.md": "30d6bb2374b739fa403130c09ee0eefad25d567bcf7fb6e57c76c798d58a91e4",
-  "blog/en/your-vector-database-already-speaks-hyperbolic.md": "f8c4f35d44ff3995791853dacf611d3a24229f57d23fca2afa477a923e5f5947"
+  "blog/en/your-vector-database-already-speaks-hyperbolic.md": "f8c4f35d44ff3995791853dacf611d3a24229f57d23fca2afa477a923e5f5947",
+  "blog/en/gpu-vs-cpu-embedding-benchmark-dgx-spark.md": "1ea3e11f11f7f08a2cc98457f8ffb5cffb1c00646d22715201195d2775f8520c",
+  "blog/en/milvus-backup-06-faster-restores-no-index-rebuild.md": "d8e4625710ab18702694c4d45f6cc41c2f6ff789cc8166814018a6d76ee019fc",
+  "blog/en/milvus-community-highlights-faq-202612.md": "b7116427e6408fe7994d86bfb600cef71beea6dadb300a5f54111d6c2c355f02",
+  "blog/en/milvus-function-chain.md": "016f3a50bd7282ca552c587edf8f7e5f948b1176fe93c7b79ffb4fcefa21fb42",
+  "blog/en/pymilvus-3-0-6-security-advisory.md": "69b4a9077cf70670c62e6b0e2e67d1069f6feda8e413cfc7999a250307c24bbe"
 }

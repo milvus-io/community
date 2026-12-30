@@ -1,0 +1,54 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "我们如何运行基准测试",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "离线摄取：GPU 能节省多少时间",
+      "href": "Offline-Ingestion-How-Much-Time-a-GPU-Saves",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "在线服务：延迟预算内能容纳多少个请求",
+      "href": "Online-Serving-How-Many-Requests-Fit-in-a-Latency-Budget",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "BF16 会降低检索质量吗？",
+      "href": "Does-BF16-Lower-Retrieval-Quality",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "如何为 Embedding 选择 CPU 或 GPU",
+      "href": "How-to-Choose-CPU-or-GPU-for-Embedding",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "如果 GPU Embedding 没有快很多，该检查什么",
+      "href": "What-to-Check-If-GPU-Embedding-Is-Not-Much-Faster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "结论",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "在您自己的数据上对 Embedding 进行基准测试",
+      "href": "Benchmark-Embedding-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

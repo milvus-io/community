@@ -1,0 +1,44 @@
+{
+  "codeList": [
+    "client.alter_collection_properties(\n    collection_name=\"products\",\n    properties={\n        \"collection.replica.number\": \"2\",\n        \"collection.resource_groups\": \"rg_a,rg_b\",\n    },\n)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "검색 및 필터링",
+      "href": "Search--Filtering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "쓰기 및 일관성",
+      "href": "Writes--Consistency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "부하 상태에서의 확장",
+      "href": "Scaling-Under-Load",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "백업 및 마이그레이션",
+      "href": "Backup--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Milvus 빌드하기",
+      "href": "Building-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "2027년에 만나요",
+      "href": "See-you-in-2027",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "codeList": [
+    "client.alter_collection_properties(\n    collection_name=\"products\",\n    properties={\n        \"collection.replica.number\": \"2\",\n        \"collection.resource_groups\": \"rg_a,rg_b\",\n    },\n)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "搜索与过滤",
+      "href": "Search--Filtering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "写入与一致性",
+      "href": "Writes--Consistency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "负载下的扩展",
+      "href": "Scaling-Under-Load",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "备份 & 迁移",
+      "href": "Backup--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "构建 Milvus",
+      "href": "Building-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "2027 年再见",
+      "href": "See-you-in-2027",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

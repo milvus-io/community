@@ -1,0 +1,45 @@
+{
+  "codeList": [
+    "python -m pip show pymilvus\n",
+    "python -m pip install --no-cache-dir --index-url https://pypi.org/simple \"pymilvus==3.0.7\"\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "影响",
+      "href": "Impact",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "建议操作",
+      "href": "Recommended-actions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "我们的响应",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "PyMilvus 3.0.7 的验证",
+      "href": "Verification-of-PyMilvus-307",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "技术细节",
+      "href": "Technical-details",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "联系我们",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
