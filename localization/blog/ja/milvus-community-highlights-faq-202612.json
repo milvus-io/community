@@ -1,0 +1,44 @@
+{
+  "codeList": [
+    "client.alter_collection_properties(\n    collection_name=\"products\",\n    properties={\n        \"collection.replica.number\": \"2\",\n        \"collection.resource_groups\": \"rg_a,rg_b\",\n    },\n)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "検索 & フィルタリング",
+      "href": "Search--Filtering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "書き込み & 一貫性",
+      "href": "Writes--Consistency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "負荷時のスケーリング",
+      "href": "Scaling-Under-Load",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "バックアップと移行",
+      "href": "Backup--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Milvus のビルド",
+      "href": "Building-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "2027年にまたお会いしましょう",
+      "href": "See-you-in-2027",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Como Executamos o Benchmark",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ingestão Offline: Quanto Tempo uma GPU Economiza",
+      "href": "Offline-Ingestion-How-Much-Time-a-GPU-Saves",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Serviço Online: Quantas Requisições Cabem em um Orçamento de Latência",
+      "href": "Online-Serving-How-Many-Requests-Fit-in-a-Latency-Budget",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "O BF16 Reduz a Qualidade da Recuperação?",
+      "href": "Does-BF16-Lower-Retrieval-Quality",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Como Escolher CPU ou GPU para Embeddings",
+      "href": "How-to-Choose-CPU-or-GPU-for-Embedding",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "O Que Verificar Se o Embedding na GPU Não For Muito Mais Rápido",
+      "href": "What-to-Check-If-GPU-Embedding-Is-Not-Much-Faster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Conclusão",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Avalie Embeddings em Seus Próprios Dados",
+      "href": "Benchmark-Embedding-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

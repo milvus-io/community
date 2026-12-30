@@ -1,0 +1,54 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "ベンチマークの実行方法",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "オフライン取り込み：GPUが節約できる時間",
+      "href": "Offline-Ingestion-How-Much-Time-a-GPU-Saves",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "オンラインサービング：レイテンシ予算内に収まるリクエスト数",
+      "href": "Online-Serving-How-Many-Requests-Fit-in-a-Latency-Budget",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "BF16 は検索品質を低下させるのか？",
+      "href": "Does-BF16-Lower-Retrieval-Quality",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "CPU と GPU のどちらを埋め込みに選ぶか",
+      "href": "How-to-Choose-CPU-or-GPU-for-Embedding",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "GPU 埋め込みがあまり高速でない場合に確認すべきこと",
+      "href": "What-to-Check-If-GPU-Embedding-Is-Not-Much-Faster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "まとめ",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "自社データでの埋め込みベンチマーク",
+      "href": "Benchmark-Embedding-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

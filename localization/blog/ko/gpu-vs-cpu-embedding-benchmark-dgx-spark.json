@@ -1,0 +1,54 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "벤치마크 실행 방법",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "오프라인 수집: GPU가 절약하는 시간",
+      "href": "Offline-Ingestion-How-Much-Time-a-GPU-Saves",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "온라인 서빙: 대기 시간 예산 내에 얼마나 많은 요청을 처리할 수 있는가",
+      "href": "Online-Serving-How-Many-Requests-Fit-in-a-Latency-Budget",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "BF16은 검색 품질을 낮추나요?",
+      "href": "Does-BF16-Lower-Retrieval-Quality",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "임베딩에 CPU 또는 GPU를 선택하는 방법",
+      "href": "How-to-Choose-CPU-or-GPU-for-Embedding",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "GPU 임베딩이 크게 빠르지 않을 때 확인할 사항",
+      "href": "What-to-Check-If-GPU-Embedding-Is-Not-Much-Faster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "결론",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "자체 데이터로 임베딩 벤치마킹",
+      "href": "Benchmark-Embedding-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

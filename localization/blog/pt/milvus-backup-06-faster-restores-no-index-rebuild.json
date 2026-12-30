@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "brew install zilliztech/tap/milvus-backup\n",
+    "milvus-backup check --config backup-v2.yaml\n",
+    "milvus-backup create \\\n  --config backup-v2.yaml \\\n  -n tutorial_backup \\\n  --filter demo_vectors\n",
+    "milvus-backup restore \\\n  --config backup-v2.yaml \\\n  -n tutorial_backup \\\n  -s _recover\n",
+    "milvus-backup config migrate --config backup.yaml -o backup-v2.yaml\n",
+    "milvus-backup config show --config backup-v2.yaml\n",
+    "HTTP request > --set > environment variables > configuration file > default values\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "O que há de novo no Milvus Backup 0.6",
+      "href": "Whats-new-in-Milvus-Backup-06",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Como usar o Milvus Backup 0.6",
+      "href": "How-to-use-Milvus-Backup-06",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Como atualizar para o Milvus Backup 0.6",
+      "href": "How-to-upgrade-to-Milvus-Backup-06",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
