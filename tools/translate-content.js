@@ -5,7 +5,7 @@ import { JSDOM } from "jsdom";
 import { mkdir, translateText, remarkableToHtml, extractText } from "./utils.js";
 
 const sourceLang = "en";
-const CHUNK_CHARS = Number(process.env.CHUNK_CHARS || 16000);
+const CHUNK_CHARS = Number(process.env.CHUNK_CHARS || 6000);
 export const ALL_TARGET_LANGS = [
   "zh",
   "zh-hant",
@@ -30,7 +30,11 @@ function chunkHtml(html, maxChars) {
     const piece =
       node.nodeType === 1 ? node.outerHTML : node.textContent || "";
     if (!piece) continue;
-    if (current && current.length + piece.length > maxChars) {
+    if (
+      current.length + piece.length > maxChars &&
+      current.trim() &&
+      piece.trim()
+    ) {
       chunks.push(current);
       current = "";
     }
@@ -40,34 +44,51 @@ function chunkHtml(html, maxChars) {
   return chunks.length > 0 ? chunks : [html];
 }
 
-export async function translateWithRetry(text, lang) {
-  for (let attempt = 0; ; attempt++) {
-    try {
-      return await translateText(text, sourceLang, lang.toUpperCase());
-    } catch (error) {
-      const status = error.response?.status;
-      const retryable =
-        status === 408 ||
-        status === 429 ||
-        status >= 500 ||
-        ["ECONNABORTED", "ETIMEDOUT", "ECONNRESET", "EAI_AGAIN"].includes(error.code);
-      if (!retryable || attempt === 3) throw error;
-      await sleep(2000 * (attempt + 1));
+export async function translateWithRetry(
+  text,
+  lang,
+  { html = false, attempt = 0 } = {}
+) {
+  try {
+    return await translateText(text, sourceLang, lang.toUpperCase());
+  } catch (error) {
+    if (attempt >= 3) throw error;
+    const status = error.response?.status;
+    const timeout =
+      status === 408 ||
+      status === 504 ||
+      error.code === "ECONNABORTED" ||
+      error.code === "ETIMEDOUT";
+    const next = { html, attempt: attempt + 1 };
+
+    // Split only the failed chunk. Children inherit the remaining retry budget.
+    if (html && text.length > 800 && (timeout || /truncated/i.test(error.message))) {
+      const parts = chunkHtml(text, Math.max(800, Math.floor(text.length / 2)));
+      if (parts.length > 1) {
+        const out = [];
+        for (const part of parts) {
+          out.push(await translateWithRetry(part, lang, next));
+        }
+        return out.join("");
+      }
     }
+
+    const retryable =
+      timeout ||
+      status === 429 ||
+      status >= 500 ||
+      error.code === "ECONNRESET" ||
+      error.code === "EAI_AGAIN";
+    if (!retryable) throw error;
+    await sleep(2000 * (attempt + 1));
+    return translateWithRetry(text, lang, next);
   }
 }
 
-async function translateHtml(html, lang, maxChars = CHUNK_CHARS) {
+async function translateHtml(html, lang) {
   const out = [];
-  for (const chunk of chunkHtml(html, maxChars)) {
-    try {
-      out.push(await translateWithRetry(chunk, lang));
-    } catch (error) {
-      if (!/truncated/i.test(error.message) || chunk.length <= 800) throw error;
-      const limit = Math.max(800, Math.floor(chunk.length / 2));
-      if (chunkHtml(chunk, limit).length < 2) throw error;
-      out.push(await translateHtml(chunk, lang, limit));
-    }
+  for (const chunk of chunkHtml(html, CHUNK_CHARS)) {
+    out.push(await translateWithRetry(chunk, lang, { html: true }));
   }
   return out.join("");
 }

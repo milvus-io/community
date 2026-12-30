@@ -14,7 +14,7 @@ import { ALL_TARGET_LANGS, renderBlog, writeBlog } from "./translate-content.js"
 // Env:
 //   CONCURRENCY=6     parallel (file, language) tasks
 //   LANGS=zh,ja       restrict target languages (default: all 12)
-//   CHUNK_CHARS=16000 max chars per translated HTML chunk
+//   CHUNK_CHARS=6000  target chars per translated HTML chunk
 //   NO_CACHE=1        do not write tools/cache.json
 //   REPORT_FILE=...   where to record per-file/per-language success & failure
 //

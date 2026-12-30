@@ -99,3 +99,50 @@ test("translate only changed sources and commit complete language sets", async (
   await assert.rejects(import("./translate.js?legacy"), /Invalid translation cache/);
   assert.equal(calls, after);
 });
+
+test("split timed-out HTML at block boundaries without repeating completed chunks", async (t) => {
+  const { renderBlog } = await import("./translate-content.js");
+  const adapter = axios.defaults.adapter;
+  t.after(() => { axios.defaults.adapter = adapter; });
+
+  const paragraphs = Array.from({ length: 8 }, (_, i) => `part-${i} ${"x".repeat(1300)}`);
+  const entry = { file: "blog/en/long.md", data: {}, content: paragraphs.join("\n\n") };
+  const calls = [];
+  axios.defaults.adapter = async (request) => {
+    const html = JSON.parse(request.data).messages[1].content;
+    calls.push(html);
+    if (calls.length === 1) {
+      throw Object.assign(new Error("timeout"), { code: "ECONNABORTED" });
+    }
+    if (html.includes("part-4") && html.length > 3000) {
+      throw Object.assign(new Error("gateway timeout"), { response: { status: 504 } });
+    }
+    return { data: { choices: [{ message: { content: html } }] } };
+  };
+
+  const result = await renderBlog(entry, "de");
+  assert.ok(calls.every((html) => html.length <= 6000));
+  assert.ok(calls[1].length < calls[0].length);
+  assert.equal(calls.filter((html) => html.includes("part-0")).length, 2);
+  assert.equal(new Set(calls).size, calls.length);
+  assert.deepEqual(
+    result.wholeContent.match(/<p>.*?<\/p>/g),
+    paragraphs.map((text) => `<p>${text}</p>`)
+  );
+});
+
+test("smaller chunks inherit the retry limit on persistent timeouts", async (t) => {
+  const { translateWithRetry } = await import("./translate-content.js");
+  const adapter = axios.defaults.adapter;
+  t.after(() => { axios.defaults.adapter = adapter; });
+
+  const sizes = [];
+  axios.defaults.adapter = async (request) => {
+    sizes.push(JSON.parse(request.data).messages[1].content.length);
+    throw Object.assign(new Error("timeout"), { response: { status: 408 } });
+  };
+
+  const html = `<p>${"a".repeat(300)}</p>`.repeat(16);
+  await assert.rejects(translateWithRetry(html, "zh", { html: true }), /timeout/);
+  assert.deepEqual(sizes, [16, 8, 4, 2].map((blocks) => blocks * 307));
+});
