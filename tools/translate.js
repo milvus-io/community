@@ -3,80 +3,30 @@ import fs from "fs";
 import matter from "gray-matter";
 
 import {
-  mkdir,
-  translate,
-  traverseDirectory,
   getTitleFromMarkdown,
-  remarkableToHtml,
-  getFileUpdatedTime,
-  extractText,
+  mkdir,
+  sourceHash,
+  traverseDirectory,
 } from "./utils.js";
+import {
+  ALL_TARGET_LANGS as targetLangs,
+  renderBlog,
+  translateWithRetry,
+  writeBlog,
+} from "./translate-content.js";
 
 const BLOG_DIR = "blog/en";
 const HOMEPAGE_FILE_PATH = "homepage/index.json";
 const CACHE_FILE = "./tools/cache.json";
 
 const sourceLang = "en";
-const targetLangs = [
-  "zh",
-  "zh-hant",
-  "ja",
-  "ko",
-  "fr",
-  "de",
-  "it",
-  "pt",
-  "es",
-  "ru",
-  "id",
-  "ar",
-];
-let total = 0;
-
-const translateHomepage = async () => {
-  const dataString = fs.readFileSync(HOMEPAGE_FILE_PATH, "utf-8");
-  const data = JSON.parse(dataString);
-  const cache = fs.existsSync(CACHE_FILE)
-    ? JSON.parse(fs.readFileSync(CACHE_FILE, "utf8") || "{}")
-    : {};
-  const modifiedTime = await getFileUpdatedTime(HOMEPAGE_FILE_PATH);
-  const cacheOutdated =
-    !cache ||
-    !cache[HOMEPAGE_FILE_PATH] ||
-    new Date(cache[HOMEPAGE_FILE_PATH]) < new Date(modifiedTime);
-
-  if (!cacheOutdated) {
-    console.log("-> Homepage cache is up-to-date!");
-    return;
-  }
-
-  for (let lang of targetLangs) {
-    const label = data.label;
-    const targetPath = `localization/homepage/${lang}/index.json`;
-
-    const newLabel = await translate({
-      text: label,
-      sourceLang,
-      targetLang: lang.toUpperCase(),
-    });
-    const newData = { ...data, label: newLabel };
-    mkdir(targetPath);
-    fs.writeFileSync(targetPath, JSON.stringify(newData, null, 2), "utf-8");
-
-    console.info(`-> Translate homepage: ${lang}`);
-    cache[HOMEPAGE_FILE_PATH] = new Date().toISOString();
-  }
-
-  fs.writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2), "utf8");
-  console.log("--> Cache updated successfully");
-};
 
 const cleanupDeletedBlogs = (mdFiles, cache) => {
   const localizedBlogDir = "localization/blog";
   if (!fs.existsSync(localizedBlogDir)) return;
 
   // Build the set of localized .md paths expected from the current source files,
-  // mirroring exactly how translateBlogs derives each targetFilePath below.
+  // matching the target paths produced by renderBlog.
   const expectedFiles = new Set();
   for (let path of mdFiles) {
     for (let targetLang of targetLangs) {
@@ -107,123 +57,82 @@ const cleanupDeletedBlogs = (mdFiles, cache) => {
   console.log(`--> Cleanup done: removed ${removed} orphaned localization files`);
 };
 
-const translateBlogs = async () => {
-  const cache = fs.existsSync(CACHE_FILE)
-    ? JSON.parse(fs.readFileSync(CACHE_FILE, "utf8") || "{}")
-    : {};
-  const sourceDirectory = BLOG_DIR;
-  const mdFiles = traverseDirectory(sourceDirectory);
-  console.log(`--> Found ${mdFiles.length} files...`);
+// Finish all languages before replacing any translation for this source.
+async function renderAll(render) {
+  const results = [];
+  for (let i = 0; i < targetLangs.length; i += 4) {
+    const batch = await Promise.allSettled(targetLangs.slice(i, i + 4).map(render));
+    const failed = batch.find((result) => result.status === "rejected");
+    if (failed) throw failed.reason;
+    results.push(...batch.map((result) => result.value));
+  }
+  return results;
+}
+
+async function renderFile(file, source) {
+  if (file === HOMEPAGE_FILE_PATH) {
+    const data = JSON.parse(source);
+    const labels = await renderAll((lang) => translateWithRetry(data.label, lang));
+    return () => labels.forEach((label, i) => {
+      const path = `localization/homepage/${targetLangs[i]}/index.json`;
+      mkdir(path);
+      fs.writeFileSync(path, JSON.stringify({ ...data, label }, null, 2));
+    });
+  }
+
+  const { data, content } = matter(source);
+  const isSameTitle = getTitleFromMarkdown(content) === data.title;
+  const entry = { file, data, content, isSameTitle };
+  const results = await renderAll((lang) => renderBlog(entry, lang));
+  return () => results.forEach(writeBlog);
+}
+
+async function main() {
+  // A missing or legacy cache must not start a full paid translation run.
+  const cache = JSON.parse(fs.readFileSync(CACHE_FILE, "utf8"));
+  if (
+    !cache[HOMEPAGE_FILE_PATH] ||
+    Object.values(cache).some((hash) => !/^[a-f0-9]{64}$/.test(hash))
+  ) {
+    throw new Error("Invalid translation cache. Expected SHA-256 hashes.");
+  }
+
+  const mdFiles = traverseDirectory(BLOG_DIR);
+  const pending = [];
+  for (const file of [HOMEPAGE_FILE_PATH, ...mdFiles]) {
+    const source = fs.readFileSync(file, "utf8");
+    const hash = sourceHash(source);
+    if (cache[file] === hash) continue;
+    if (file !== HOMEPAGE_FILE_PATH && matter(source).data.deprecate) continue;
+    pending.push({ file, source, hash });
+    console.info("Needs translation:", file);
+  }
+  if (process.argv.includes("--dry-run")) return;
+  if (pending.length && !process.env.CHATGPT_API_KEY) {
+    throw new Error("CHATGPT_API_KEY is required for translation");
+  }
 
   cleanupDeletedBlogs(mdFiles, cache);
-
-  let updatedFiles = [];
-  for (let index = 0; index < mdFiles.length; index++) {
-    const path = mdFiles[index];
-    const modifiedTime = await getFileUpdatedTime(path);
-
-    console.info(`--> cache check: ${index + 1}/${mdFiles.length}`);
-
-    const markdown = fs.readFileSync(path, "utf8");
-    const { data = {} } = matter(markdown);
-    const deprecated = data.deprecate;
-    const cacheOutdated =
-      !cache || !cache[path] || new Date(cache[path]) < new Date(modifiedTime);
-    if (!deprecated && cacheOutdated) {
-      updatedFiles.push(path);
+  for (const { file, source, hash } of pending) {
+    let save;
+    try {
+      save = await renderFile(file, source);
+    } catch (error) {
+      // Do not print Axios request headers or the source article in CI logs.
+      console.error(`Failed to translate ${file}: ${error.message}`);
+      process.exitCode = 1;
+      if ([401, 403].includes(error.response?.status)) break;
+      continue;
     }
+    // A filesystem failure must stop the run before the PR step.
+    save();
+    cache[file] = hash;
+    console.info("Translated:", file);
   }
-  console.log(`--> ${updatedFiles.length} updated files`);
-
-  for (let path of updatedFiles) {
-    const markdown = fs.readFileSync(path, "utf8");
-    const { data = {}, content } = matter(markdown);
-    // const isMdx = path.endsWith(".mdx");
-    const h1Title = getTitleFromMarkdown(content);
-    const isSameTitle = h1Title === data.title;
-
-    for (let targetLang of targetLangs) {
-      const params = { content, lang: targetLang };
-      const {
-        html: htmlContent,
-        codeList,
-        headingContent,
-        anchorList,
-      } = await remarkableToHtml(params);
-
-      const translateRes = await translate({
-        text: htmlContent,
-        targetLang: targetLang.toUpperCase(),
-      });
-
-      let translateContent =
-        typeof translateRes === "string"
-          ? translateRes
-          : translateRes.reduce((acc, cur, index) => {
-              const match = matches[index - 1];
-              if (match) {
-                return acc + match + cur;
-              }
-              return acc + cur;
-            }, "");
-
-      if (anchorList.length > 0) {
-        const anchorIds = anchorList.map((anchor) => anchor.href);
-        anchorIds.forEach((id, index) => {
-          const text = extractText(id, translateContent);
-          anchorList[index].label = text;
-        });
-      }
-
-      const cloneData = { ...data };
-      if (data.title || data.desc) {
-        const [title, desc] = await translate({
-          text: [data.title || "", data.desc || ""],
-          targetLang: targetLang.toUpperCase(),
-        });
-        if (title) {
-          const translatedMdTitle = anchorList?.[0]?.label || title;
-          cloneData.title = !isSameTitle ? title : translatedMdTitle;
-        }
-        if (desc) {
-          cloneData.desc = desc;
-        }
-      }
-
-      const cleanedHtmlContent = translateContent.replace(/{" "}/g, ""); // Remove {" "}
-      const wholeContent = matter.stringify(cleanedHtmlContent, cloneData);
-
-      const targetFilePath =
-        "localization/" + path.replace(sourceLang, `${targetLang}`);
-      mkdir(targetFilePath);
-      fs.writeFileSync(targetFilePath, wholeContent, "utf8");
-      fs.writeFileSync(
-        targetFilePath.replace(".md", ".json"),
-        JSON.stringify(
-          { codeList, headingContent, anchorList },
-          cache,
-          null,
-          2
-        ),
-        "utf8"
-      );
-      console.info(
-        `-> ${targetLang.toUpperCase()}: file translated successfully:`,
-        targetFilePath
-      );
-    }
-    total++;
-    console.info(`【Progress: ${total}/${updatedFiles.length}】`);
-    cache[path] = new Date().toISOString();
+  fs.writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2));
+  if (process.env.GITHUB_OUTPUT) {
+    fs.appendFileSync(process.env.GITHUB_OUTPUT, "ready=true\n");
   }
+}
 
-  fs.writeFileSync(CACHE_FILE, JSON.stringify(cache, null, 2), "utf8");
-  console.log("--> Cache updated successfully");
-  console.log("--> Total files:", total);
-};
-
-const bootstrap = async () => {
-  await translateHomepage();
-  await translateBlogs();
-};
-bootstrap();
+await main();
