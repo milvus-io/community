@@ -1,0 +1,54 @@
+{
+  "codeList": [],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Cómo ejecutamos el benchmark",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ingesta fuera de línea: cuánto tiempo ahorra una GPU",
+      "href": "Offline-Ingestion-How-Much-Time-a-GPU-Saves",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Servicio en línea: cuántas solicitudes caben en un presupuesto de latencia",
+      "href": "Online-Serving-How-Many-Requests-Fit-in-a-Latency-Budget",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "¿BF16 Reduce la Calidad de Recuperación?",
+      "href": "Does-BF16-Lower-Retrieval-Quality",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cómo Elegir CPU o GPU para Incrustaciones",
+      "href": "How-to-Choose-CPU-or-GPU-for-Embedding",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Qué Revisar si la Incrustación con GPU No Es Mucho Más Rápida",
+      "href": "What-to-Check-If-GPU-Embedding-Is-Not-Much-Faster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Conclusión",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Haga una Prueba de Rendimiento de Incrustación con Sus Propios Datos",
+      "href": "Benchmark-Embedding-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

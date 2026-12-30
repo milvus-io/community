@@ -1,0 +1,44 @@
+{
+  "codeList": [
+    "client.alter_collection_properties(\n    collection_name=\"products\",\n    properties={\n        \"collection.replica.number\": \"2\",\n        \"collection.resource_groups\": \"rg_a,rg_b\",\n    },\n)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Recherche & filtrage",
+      "href": "Search--Filtering",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Écritures & cohérence",
+      "href": "Writes--Consistency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Mise à l'échelle sous charge",
+      "href": "Scaling-Under-Load",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Sauvegarde & Migration",
+      "href": "Backup--Migration",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Construire Milvus",
+      "href": "Building-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Rendez-vous en 2027",
+      "href": "See-you-in-2027",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

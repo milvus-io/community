@@ -1,0 +1,45 @@
+{
+  "codeList": [
+    "python -m pip show pymilvus\n",
+    "python -m pip install --no-cache-dir --index-url https://pypi.org/simple \"pymilvus==3.0.7\"\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "영향",
+      "href": "Impact",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "권장 조치",
+      "href": "Recommended-actions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "당사의 대응",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "PyMilvus 3.0.7 검증",
+      "href": "Verification-of-PyMilvus-307",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "기술 세부 사항",
+      "href": "Technical-details",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "연락처",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

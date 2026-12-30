@@ -1,0 +1,56 @@
+{
+  "codeList": [
+    "import time\nfrom pymilvus import FunctionChain, FunctionChainStage\nfrom pymilvus.function_chain import col, fn\n\n# Convert the timestamp into a freshness feature.\nfreshness_expr = fn.decay(\n    col(\"release_epoch\"),\n    function=\"exp\",\n    origin=int(time.time()),\n    scale=180 * 86400,\n    decay=0.5,\n)\n\n# Combine semantic relevance with freshness.\nranking_expr = fn.num_combine(\n    col(\"$score\"),\n    col(\"freshness\"),\n    mode=\"weighted\",\n    weights=[0.8, 0.2],\n)\n\nchain = (\n    # Apply freshness scoring early so it can influence\n    # which products make it into the final Top-K.\n    FunctionChain(FunctionChainStage.L0_RERANK)\n    .map(\"freshness\", freshness_expr)\n    .map(\"$score\", ranking_expr)\n)\n\n# Run the chain as part of the search request.\nresults = client.search(**search_args, function_chains=chain)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "재랭킹을 데이터베이스로 이동하기",
+      "href": "Moving-Reranking-into-the-Database",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Function Chain이 계산할 수 있는 것",
+      "href": "What-Function-Chain-Can-Compute",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "수작업 규칙에서 모델 기반 재랭킹으로",
+      "href": "From-Hand-Written-Rules-to-Model-Based-Reranking",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "재랭킹이 실행되는 시점 선택: L0, L1 또는 L2",
+      "href": "Choosing-When-Reranking-Runs-L0-L1-or-L2",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Function Chain 또는 내장 랭커(Built-in Ranker)?",
+      "href": "Function-Chain-or-a-Built-in-Ranker",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "이커머스 검색을 넘어",
+      "href": "Beyond-E-Commerce-Search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "결론",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "자신의 검색에 Function Chain 적용해 보기",
+      "href": "Try-Function-Chain-on-Your-Own-Search",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
