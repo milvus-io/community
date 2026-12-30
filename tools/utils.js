@@ -1,4 +1,5 @@
 import fs from "fs";
+import { createHash } from "node:crypto";
 import path from "path";
 import axios from "axios";
 import { Milvus } from "@zilliz/toolkit";
@@ -95,11 +96,11 @@ export function mkdir(filePath) {
 
 // Translate a single string via the ChatGPT API. The content is HTML (produced
 // by md2html), so the model is told to preserve tags and only translate text.
-export async function translateText(text, sourceLang, targetLang, options = {}) {
+export async function translateText(text, sourceLang, targetLang) {
   // Nothing to translate for empty / whitespace-only strings.
   if (!text || !text.trim()) return text;
 
-  const maxTokens = options.maxTokens || 8192;
+  const maxTokens = 8192;
 
   const sourceName = LANG_NAMES[sourceLang.toUpperCase()] || sourceLang;
   const targetName = LANG_NAMES[targetLang.toUpperCase()] || targetLang;
@@ -129,42 +130,25 @@ export async function translateText(text, sourceLang, targetLang, options = {}) 
         { role: "user", content: text },
       ],
     },
-    { headers: CHATGPT_HEADERS }
+    { headers: CHATGPT_HEADERS, timeout: 120000 }
   );
 
   const choice = res.data?.choices?.[0];
-  if (choice?.finish_reason === "length" && options.throwOnTruncate) {
+  if (choice?.finish_reason === "length") {
     throw new Error(
       `Translation truncated: hit max_tokens (${maxTokens}). Reduce chunk size.`
     );
   }
 
-  const content = choice?.message?.content ?? "";
-  return stripCodeFence(content);
+  const content = stripCodeFence(choice?.message?.content ?? "");
+  if (!content || (choice.finish_reason && choice.finish_reason !== "stop")) {
+    throw new Error("Empty or incomplete translation");
+  }
+  return content;
 }
 
-export async function translate(params) {
-  try {
-    const { text, sourceLang = "EN", targetLang } = params;
-    const isArray = Array.isArray(text);
-    const texts = isArray ? text : [text];
-
-    if (targetLang === "EN") {
-      return text;
-    }
-
-    // Translate each item independently so array order and length are preserved
-    // (used for the [title, desc] pair as well as the single HTML body).
-    const translations = [];
-    for (const item of texts) {
-      translations.push(await translateText(item, sourceLang, targetLang));
-    }
-
-    return isArray ? translations : translations.join("\n");
-  } catch (error) {
-    console.error(error);
-    return params.text;
-  }
+export function sourceHash(source) {
+  return createHash("sha256").update(source).digest("hex");
 }
 
 export function traverseDirectory(dirPath, fileList = []) {
@@ -183,22 +167,6 @@ export function traverseDirectory(dirPath, fileList = []) {
 
   return fileList;
 }
-
-export const getFileUpdatedTime = async (path) => {
-  try {
-    const apiUrl = `https://api.github.com/repos/milvus-io/community/commits?path=${path}`;
-    const headers = {
-      Authorization: `token ${process.env.GH_TOKEN}`,
-    };
-    const { data } = await axios.get(apiUrl, { headers });
-    return data.length > 0
-      ? data[0].commit.author.date
-      : new Date().toISOString();
-  } catch (error) {
-    console.error(error);
-    return new Date().toISOString();
-  }
-};
 
 export const getTitleFromMarkdown = (markdown) => {
   const headingRegex = /^#\s+(.*)$/m;

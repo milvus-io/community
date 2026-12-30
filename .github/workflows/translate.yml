@@ -8,37 +8,79 @@ on:
       - master
   workflow_dispatch:
 
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: translate-milvus-blogs
+  cancel-in-progress: false
+
 jobs:
   build:
-    runs-on: "ubuntu-latest"
-
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
 
-      - name: Set Node.js 20.x
-        uses: actions/setup-node@v3
+      - uses: actions/setup-node@v4
         with:
           node-version: 20.x
 
-      - name: Yarn install
-        uses: borales/actions-yarn@v4
-        with:
-          cmd: install
+      - run: yarn install --frozen-lockfile
+
+      - name: Reuse translations from the open bot PR
+        id: branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.email "Milvus-doc-bot@zilliz.com"
+          git config user.name "Milvus-doc-bot"
+          branch=$(gh pr list --base master --state open --app github-actions \
+            --json headRefName,isCrossRepository \
+            --jq '[.[] | select(.isCrossRepository == false) | .headRefName | select(test("^auto-translate-blogs-[0-9]+-[0-9]+$"))][0] // empty')
+          if [[ -n "$branch" ]]; then
+            git merge --no-edit --no-ff "origin/$branch"
+            # Never run code from a translation branch with API credentials.
+            git diff --exit-code --stat origin/master HEAD -- . \
+              ':!localization/blog' ':!localization/homepage' ':!tools/cache.json'
+            if git ls-files -s localization tools/cache.json | grep '^120000 '; then
+              echo "::error::Unexpected symlink in translation output"
+              exit 1
+            fi
+            echo "existing=true" >> "$GITHUB_OUTPUT"
+          else
+            branch="auto-translate-blogs-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          fi
+          echo "name=$branch" >> "$GITHUB_OUTPUT"
 
       - name: Translate Milvus Blogs
-        run: |
-          git config --global user.email "Milvus-doc-bot@zilliz.com"
-          git config --global user.name "Milvus-doc-bot"
-          touch .env
-          echo CHATGPT_API_URL=${{secrets.CHATGPT_API_URL}} >> .env
-          echo CHATGPT_API_KEY=${{secrets.CHATGPT_API_KEY}} >> .env
-          echo CHATGPT_MODEL=${{secrets.CHATGPT_MODEL}} >> .env
-          echo GH_TOKEN=${{secrets.GH_TOKEN}} >> .env
-          yarn translate
+        id: translate
+        env:
+          CHATGPT_API_URL: ${{ secrets.CHATGPT_API_URL }}
+          CHATGPT_API_KEY: ${{ secrets.CHATGPT_API_KEY }}
+          CHATGPT_MODEL: ${{ secrets.CHATGPT_MODEL }}
+        run: yarn translate
 
-      - name: Commit and push
+      - name: Open or update translation PR
+        # Publish completed articles even if other translations failed.
+        if: ${{ !cancelled() && steps.translate.outputs.ready == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ steps.branch.outputs.name }}
+          EXISTING: ${{ steps.branch.outputs.existing }}
         run: |
-          git add .
-          git commit -m "Translate blogs"
-          git push -f origin master
-        continue-on-error: true
+          git add -- localization/blog localization/homepage tools/cache.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Translate Milvus blogs"
+          elif [[ "$EXISTING" != true ]] || git merge-base --is-ancestor origin/master "origin/$BRANCH"; then
+            echo "No translation changes"
+            exit 0
+          fi
+          git push origin "HEAD:refs/heads/$BRANCH"
+          if [[ "$EXISTING" != true ]]; then
+            gh pr create --base master --head "$BRANCH" --title "Translate Milvus blogs" \
+              --body "Review the generated translations and cache. Approve workflows to run validate-json before merging."
+          fi
