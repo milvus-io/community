@@ -15,7 +15,7 @@
       "isActive": false
     },
     {
-      "label": "ما الذي يدخل في نافذة سياق الوكيل؟",
+      "label": "مما تتكون نافذة سياق الوكيل؟",
       "href": "What-goes-into-an-agents-context-window",
       "type": 2,
       "isActive": false
@@ -33,25 +33,25 @@
       "isActive": false
     },
     {
-      "label": "كيف تخصص ميزانية للرموز عبر نافذة السياق",
+      "label": "كيفية توزيع ميزانية الرموز عبر نافذة السياق",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "أين يتناسب البحث المتجهي مع هندسة السياق؟",
+      "label": "أين يتناسب البحث المتجهي في هندسة السياق؟",
       "href": "Where-does-vector-search-fit-in-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "كيفية بناء خطوة التحديد على Milvus",
+      "label": "كيف تبني خطوة الاختيار على Milvus",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "قائمة مراجعة لهندسة السياق في الإنتاج",
+      "label": "قائمة تحقق لهندسة السياق في الإنتاج",
       "href": "A-checklist-for-context-engineering-in-production",
       "type": 2,
       "isActive": false

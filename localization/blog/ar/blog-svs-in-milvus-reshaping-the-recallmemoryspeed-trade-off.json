@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "لماذا هذه المقايضة هي في الحقيقة مشكلة تكلفة",
+      "label": "لماذا تُعد هذه المقايضة في الحقيقة مشكلة تكلفة",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -31,13 +31,13 @@
       "isActive": false
     },
     {
-      "label": "الصورة الكاملة للاستدعاء–QPS",
+      "label": "الصورة الكاملة للاستدعاء وQPS",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "صورة التكلفة الإجمالية للملكية (TCO): الذاكرة والإنتاجية لكل GiB",
+      "label": "صورة TCO: الذاكرة والإنتاجية لكل جيبي بايت",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false
@@ -49,7 +49,7 @@
       "isActive": false
     },
     {
-      "label": "أي فهرس يجب أن تستخدمه فعلًا؟",
+      "label": "ما الفهرس الذي يجب أن تستخدمه فعليًا؟",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false

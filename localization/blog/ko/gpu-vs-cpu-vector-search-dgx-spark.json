@@ -1,0 +1,56 @@
+{
+  "codeList": [
+    "from pymilvus import MilvusClient\n\nclient = MilvusClient(uri=\"http://localhost:19530\")\n\n# NQ = 1: one query vector per request\nclient.search(collection_name=\"docs\", data=[query_vector], limit=100)\n\n# NQ = 256: 256 query vectors in one request, each with its own top 100\nclient.search(collection_name=\"docs\", data=query_vectors[:256], limit=100)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "벡터 검색에서 CPU가 GPU보다 때때로 더 빠른 이유",
+      "href": "Why-CPU-Is-Sometimes-Faster-Than-GPU-for-Vector-Search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "벤치마크 실행 방법",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "벤치마크 결과: CPU 대 GPU 처리량 및 지연 시간",
+      "href": "Benchmark-Results-CPU-vs-GPU-Throughput-and-Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "결과가 의미하는 바",
+      "href": "What-the-Results-Mean",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Milvus에서 CPU와 GPU 인덱스 중 선택하는 방법",
+      "href": "How-to-Choose-Between-CPU-and-GPU-Indexes-in-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "GPU 인덱스가 CPU보다 빠르지 않은 경우 확인할 사항",
+      "href": "What-to-Check-If-a-GPU-Index-Is-No-Faster-Than-CPU",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "결론",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "자체 데이터에서 CPU 및 GPU 인덱스 비교",
+      "href": "Compare-CPU-and-GPU-Indexes-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

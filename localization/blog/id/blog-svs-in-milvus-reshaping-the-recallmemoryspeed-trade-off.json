@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Mengapa Trade-off Ini Sebenarnya adalah Masalah Biaya",
+      "label": "Mengapa Trade-off Ini Sebenarnya Masalah Biaya",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -25,7 +25,7 @@
       "isActive": false
     },
     {
-      "label": "Pengaturannya",
+      "label": "Pengaturan",
       "href": "The-Setup",
       "type": 2,
       "isActive": false
@@ -49,7 +49,7 @@
       "isActive": false
     },
     {
-      "label": "Indeks Mana yang Sebenarnya Harus Anda Gunakan?",
+      "label": "Indeks Mana yang Seharusnya Anda Gunakan?",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false

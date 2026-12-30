@@ -9,13 +9,13 @@
       "isActive": false
     },
     {
-      "label": "上下文工程 vs 提示工程：有什麼不同？",
+      "label": "上下文工程與提示工程：兩者有何不同？",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "代理的上下文視窗包含哪些內容？",
+      "label": "代理的上下文視窗中包含哪些內容？",
       "href": "What-goes-into-an-agents-context-window",
       "type": 2,
       "isActive": false
@@ -33,7 +33,7 @@
       "isActive": false
     },
     {
-      "label": "如何為上下文視窗配置 token 預算",
+      "label": "如何在上下文視窗中分配 token 預算",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
@@ -45,13 +45,13 @@
       "isActive": false
     },
     {
-      "label": "如何在 Milvus 上建置選擇步驟",
+      "label": "如何在 Milvus 上建構選取步驟",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "生產環境中上下文工程的檢查清單",
+      "label": "生產環境中的上下文工程檢查清單",
       "href": "A-checklist-for-context-engineering-in-production",
       "type": 2,
       "isActive": false

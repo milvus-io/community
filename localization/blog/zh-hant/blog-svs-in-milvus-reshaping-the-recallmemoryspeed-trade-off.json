@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "為什麼這個取捨其實是成本問題",
+      "label": "為什麼這個取捨實際上是成本問題",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -31,13 +31,13 @@
       "isActive": false
     },
     {
-      "label": "完整的召回率–QPS 全貌",
+      "label": "完整的召回率–QPS 圖景",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "TCO 全貌：記憶體與每 GiB 吞吐量",
+      "label": "TCO 全貌：每 GiB 的記憶體與吞吐量",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false
@@ -49,13 +49,13 @@
       "isActive": false
     },
     {
-      "label": "您實際上該使用哪種索引？",
+      "label": "你實際上應該使用哪種索引？",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "結語",
+      "label": "總結",
       "href": "Wrapping-Up",
       "type": 2,
       "isActive": false

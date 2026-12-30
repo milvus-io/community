@@ -3,13 +3,13 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "コンテキストエンジニアリングとは？",
+      "label": "コンテキストエンジニアリングとは何か？",
       "href": "What-is-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "コンテキストエンジニアリングとプロンプトエンジニアリングの違い",
+      "label": "コンテキストエンジニアリングとプロンプトエンジニアリングの違いとは？",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
@@ -33,19 +33,19 @@
       "isActive": false
     },
     {
-      "label": "コンテキストウィンドウ全体のトークン予算の立て方",
+      "label": "コンテキストウィンドウ全体でのトークン予算の立て方",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "コンテキストエンジニアリングにおけるベクトル検索の位置づけ",
+      "label": "ベクトル検索はコンテキストエンジニアリングのどこに位置づけられるのか？",
       "href": "Where-does-vector-search-fit-in-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Milvus でセレクトステップを構築する方法",
+      "label": "Milvus で select ステップを構築する方法",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false

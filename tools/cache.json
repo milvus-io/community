@@ -299,10 +299,10 @@
   "blog/en/milvus-3-0-external-collection.md": "d768b98ec076000115e5070cb6062d523c8b7829c321c579b8e60bffdc6e69b9",
   "blog/en/milvus-community-highlights-faq-202611.md": "3e0b826adb42d9f53ffb2806a59d8155d968991f95b3210972580e02c36b9b36",
   "blog/en/milvus-patch-roundup-307.md": "82a90cc68cb3affd6f992cb796b34c4622820162f989d6dc4bc3a93d5b2acd30",
-  "blog/en/agent-memory-dreaming-retrieval.md": "cda239930cd54ec1734ef94f20773e12491ac87631a54d02310cfada51bf5c40",
-  "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md": "041f9f65bf4a365ddf89dfab950fc274cf3299db924f5792e60739111238c6a8",
+  "blog/en/agent-memory-dreaming-retrieval.md": "94ac6c6b289f84f57b3fe0b2843b4ae5db8dc79f286042b4961acb268b37ef17",
+  "blog/en/blog-svs-in-milvus-reshaping-the-recallmemoryspeed-trade-off.md": "465c1db69dff522713000780e4953d91f93a8d5cbc24be40792aca6db1cc505f",
   "blog/en/choosing-the-right-hnsw-index-in-milvus.md": "d3470b1de7e36d7cb3c50ec0f056d69e7cf2a5e3b9977723f732ed6613ac4b0a",
-  "blog/en/context-engineering-guide.md": "a8ee6ed20644197f27021ad6d1d942db9ce931b42400f8891787196b12196563",
+  "blog/en/context-engineering-guide.md": "651bc1cc6d11eae489483b738ebc34630c0e2dd3aa404c03426eb83db9bf1d34",
   "blog/en/how-woodpecker-keeps-wal-writes-fast-and-retention-cheap-in-milvus-3-0.md": "06999dc2c91ea55591a79f495a4839ba3af5abc28988cf9e273ee73cafeb77c9",
   "blog/en/hyperbolic-embeddings-in-milvus.md": "aaa1b8b7c2f17b918be400d0508b6327f7879a533abbba1d9ab3225078b91e02",
   "blog/en/hyperbolic-search-on-zilliz-cloud.md": "1c27b9aed9e77e740c30e76cf98dab5c97fb7a38d2a1f7303a29b8e7cd797861",
@@ -316,5 +316,7 @@
   "blog/en/milvus-backup-06-faster-restores-no-index-rebuild.md": "d8e4625710ab18702694c4d45f6cc41c2f6ff789cc8166814018a6d76ee019fc",
   "blog/en/milvus-community-highlights-faq-202612.md": "b7116427e6408fe7994d86bfb600cef71beea6dadb300a5f54111d6c2c355f02",
   "blog/en/milvus-function-chain.md": "016f3a50bd7282ca552c587edf8f7e5f948b1176fe93c7b79ffb4fcefa21fb42",
-  "blog/en/pymilvus-3-0-6-security-advisory.md": "69b4a9077cf70670c62e6b0e2e67d1069f6feda8e413cfc7999a250307c24bbe"
+  "blog/en/pymilvus-3-0-6-security-advisory.md": "69b4a9077cf70670c62e6b0e2e67d1069f6feda8e413cfc7999a250307c24bbe",
+  "blog/en/ecommerce-search-with-milvus.md": "101c6db281e2de17eca578dfc7bbb0fd5be9a4c07c9151b6df8432db9b612a68",
+  "blog/en/gpu-vs-cpu-vector-search-dgx-spark.md": "cdad01424c7a914b40ce368f00b29eb7c424c88e4f5e8311bcf205dfc03fe24c"
 }

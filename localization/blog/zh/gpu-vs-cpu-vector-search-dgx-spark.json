@@ -1,0 +1,56 @@
+{
+  "codeList": [
+    "from pymilvus import MilvusClient\n\nclient = MilvusClient(uri=\"http://localhost:19530\")\n\n# NQ = 1: one query vector per request\nclient.search(collection_name=\"docs\", data=[query_vector], limit=100)\n\n# NQ = 256: 256 query vectors in one request, each with its own top 100\nclient.search(collection_name=\"docs\", data=query_vectors[:256], limit=100)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "为什么 CPU 有时比 GPU 更适合向量搜索",
+      "href": "Why-CPU-Is-Sometimes-Faster-Than-GPU-for-Vector-Search",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "我们如何运行基准测试",
+      "href": "How-We-Ran-the-Benchmark",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "基准测试结果：CPU 与 GPU 的吞吐量和延迟",
+      "href": "Benchmark-Results-CPU-vs-GPU-Throughput-and-Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "结果的含义",
+      "href": "What-the-Results-Mean",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "如何在 Milvus 中选择 CPU 与 GPU 索引",
+      "href": "How-to-Choose-Between-CPU-and-GPU-Indexes-in-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "如果 GPU 索引并不比 CPU 更快，应该检查什么",
+      "href": "What-to-Check-If-a-GPU-Index-Is-No-Faster-Than-CPU",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "结论",
+      "href": "Conclusion",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "在你自己的数据上比较 CPU 与 GPU 索引",
+      "href": "Compare-CPU-and-GPU-Indexes-on-Your-Own-Data",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
