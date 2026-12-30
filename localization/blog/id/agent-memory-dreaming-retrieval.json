@@ -3,7 +3,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Poin-poin penting",
+      "label": "Poin-poin utama",
       "href": "Key-takeaways",
       "type": 2,
       "isActive": false
@@ -21,7 +21,7 @@
       "isActive": false
     },
     {
-      "label": "Apakah memori terkurasi mengungguli pencarian?",
+      "label": "Apakah memori terkurasi mengalahkan pencarian?",
       "href": "Does-curated-memory-beat-search",
       "type": 2,
       "isActive": false
@@ -39,13 +39,13 @@
       "isActive": false
     },
     {
-      "label": "Haruskah Anda menggunakan managed dreaming Anthropic atau membuat sendiri?",
+      "label": "Haruskah Anda menggunakan managed dreaming dari Anthropic atau membangun sendiri?",
       "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Coba",
+      "label": "Cobalah",
       "href": "Try-it",
       "type": 2,
       "isActive": false

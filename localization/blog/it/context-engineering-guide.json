@@ -3,13 +3,13 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Che cos'è l'ingegneria del contesto?",
+      "label": "Cos'è l'ingegneria del contesto?",
       "href": "What-is-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Ingegneria del contesto vs ingegneria dei prompt: qual è la differenza?",
+      "label": "Context engineering vs prompt engineering: qual è la differenza?",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
@@ -27,13 +27,13 @@
       "isActive": false
     },
     {
-      "label": "Tecniche di ingegneria del contesto che funzionano",
+      "label": "Tecniche di context engineering che funzionano",
       "href": "Context-engineering-techniques-that-work",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Come gestire il budget di token nella finestra di contesto",
+      "label": "Come gestire il budget dei token nella finestra di contesto",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
@@ -45,7 +45,7 @@
       "isActive": false
     },
     {
-      "label": "Come costruire la fase di selezione su Milvus",
+      "label": "Come costruire il passo di selezione su Milvus",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false

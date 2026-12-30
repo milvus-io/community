@@ -15,25 +15,25 @@
       "isActive": false
     },
     {
-      "label": "代理記憶的四個層級是什麼？",
+      "label": "Agent 記憶的四個層次是什麼？",
       "href": "What-are-the-four-layers-of-agent-memory",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "經過整理的記憶能勝過搜尋嗎？",
+      "label": "策展記憶能勝過搜尋嗎？",
       "href": "Does-curated-memory-beat-search",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "代理記憶和 RAG 一樣嗎？",
+      "label": "Agent 記憶等同於 RAG 嗎？",
       "href": "Is-agent-memory-the-same-as-RAG",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "如何在 Milvus 上建置代理記憶？",
+      "label": "如何在 Milvus 上建置 agent 記憶體？",
       "href": "How-do-you-build-agent-memory-on-Milvus",
       "type": 2,
       "isActive": false

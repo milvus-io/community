@@ -25,19 +25,19 @@
       "isActive": false
     },
     {
-      "label": "Le dispositif",
+      "label": "La configuration",
       "href": "The-Setup",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "La vue d’ensemble complète Rappel–QPS",
+      "label": "Le tableau complet rappel–QPS",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "La vue d’ensemble TCO : mémoire et débit par GiB",
+      "label": "Le TCO en résumé : mémoire et débit par GiB",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false

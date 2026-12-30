@@ -13,7 +13,7 @@
       "isActive": false
     },
     {
-      "label": "Cos'è SVS Vamana?",
+      "label": "Che cos'è SVS Vamana?",
       "href": "What-Is-SVS-Vamana",
       "type": 2,
       "isActive": false
@@ -25,13 +25,13 @@
       "isActive": false
     },
     {
-      "label": "Configurazione",
+      "label": "La configurazione",
       "href": "The-Setup",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Il quadro completo Richiamo–QPS",
+      "label": "Il quadro completo Recall–QPS",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
@@ -49,19 +49,19 @@
       "isActive": false
     },
     {
-      "label": "Quale indice dovresti usare davvero?",
+      "label": "Quale indice dovresti davvero usare?",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "In conclusione",
+      "label": "Conclusioni",
       "href": "Wrapping-Up",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Riconoscimenti",
+      "label": "Ringraziamenti",
       "href": "Acknowledgements",
       "type": 2,
       "isActive": false

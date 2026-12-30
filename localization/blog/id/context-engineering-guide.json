@@ -3,19 +3,19 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Apa itu context engineering?",
+      "label": "Apa itu rekayasa konteks?",
       "href": "What-is-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Context engineering vs prompt engineering: apa bedanya?",
+      "label": "Rekayasa konteks vs rekayasa prompt: apa perbedaannya?",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Apa saja yang masuk ke dalam jendela konteks agen?",
+      "label": "Apa yang masuk ke dalam jendela konteks agen?",
       "href": "What-goes-into-an-agents-context-window",
       "type": 2,
       "isActive": false
@@ -27,7 +27,7 @@
       "isActive": false
     },
     {
-      "label": "Teknik context engineering yang berhasil",
+      "label": "Teknik context engineering yang efektif",
       "href": "Context-engineering-techniques-that-work",
       "type": 2,
       "isActive": false
@@ -45,7 +45,7 @@
       "isActive": false
     },
     {
-      "label": "Cara membangun langkah seleksi di Milvus",
+      "label": "Cara membangun langkah pilih di Milvus",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false

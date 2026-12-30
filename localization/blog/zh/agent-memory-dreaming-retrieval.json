@@ -15,19 +15,19 @@
       "isActive": false
     },
     {
-      "label": "Agent 记忆的四个层级是什么？",
+      "label": "智能体记忆的四层是什么？",
       "href": "What-are-the-four-layers-of-agent-memory",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "经过整理的记忆能胜过搜索吗？",
+      "label": "精选记忆能胜过搜索吗？",
       "href": "Does-curated-memory-beat-search",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Agent 记忆和 RAG 是一回事吗？",
+      "label": "agent 记忆与 RAG 相同吗？",
       "href": "Is-agent-memory-the-same-as-RAG",
       "type": 2,
       "isActive": false
@@ -45,7 +45,7 @@
       "isActive": false
     },
     {
-      "label": "试试看",
+      "label": "试一试",
       "href": "Try-it",
       "type": 2,
       "isActive": false

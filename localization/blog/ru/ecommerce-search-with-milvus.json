@@ -1,0 +1,47 @@
+{
+  "codeList": [
+    "schema = client.create_schema(auto_id=False)\n# ... primary key, title, category, tags, specs (JSON attributes), price, sales columns omitted\nschema.add_field(\"description\", DataType.VARCHAR, max_length=1024, enable_analyzer=True, enable_match=True, analyzer_params={\"type\": \"english\"})  # Enables keyword and phrase filtering\nschema.add_field(\"image_vec\", DataType.FLOAT_VECTOR, dim=512)\nschema.add_field(\"title_sparse\", DataType.SPARSE_FLOAT_VECTOR)\nschema.add_function(Function(\"title_bm25\", FunctionType.BM25, [\"title\"], [\"title_sparse\"]))\n\n# Run text-to-image, BM25 text recall, and basic attribute filtering together\nbase_filter = 'category == \"desk\" and style_tag == \"small_space\"'\nhits = client.hybrid_search(\n    \"ecommerce_products\",\n    reqs=[\n        AnnSearchRequest([query_text_vec], \"image_vec\", {\"metric_type\": \"COSINE\"}, limit=20, expr=base_filter),\n        AnnSearchRequest([\"compact dark walnut desk\"], \"title_sparse\", {\"metric_type\": \"BM25\"}, limit=20, expr=base_filter),\n    ],\n    ranker=RRFRanker(), limit=6, output_fields=[\"sku_id\", \"title\", \"display_price_usd\"],\n)[0]\n",
+    "# Allow up to two token-position shifts when matching the phrase.\nf_slop = \"PHRASE_MATCH(description, 'solid wood desk', 2)\"\nmatched = client.query(\"ecommerce_products\", filter=f_slop, output_fields=[\"sku_id\", \"title\"])\n",
+    "# Chain initialization, model registration, and search setup are omitted.\n# Feature weights and decay parameters follow the model's training configuration.\nbusiness_chain = (\n    chain\n    .map(\"popularity\", fn.num_combine(col(\"clicks_30d\"), col(\"sales_30d\"), mode=\"weighted\", weights=popularity_weights))\n    .map(\"price_affinity\", fn.decay(col(\"display_price_usd\"), function=\"linear\", **price_decay_params))\n    .map(\"freshness\", fn.decay(col(\"release_epoch\"), function=\"exp\", **freshness_decay_params))\n    .map(\"$score\", fn.xgboost(col(\"$score\"), col(\"rating\"), col(\"popularity\"), col(\"price_affinity\"), col(\"freshness\"), model_resource=\"ecom_xgb_rerank\"))\n)\n\nbusiness_results = client.search(**search_args, function_chains=business_chain)[0]\n",
+    "brand_agg = SearchAggregation(\n    fields=[\"brand\"], size=4,\n    metrics={\"sku_count\": {\"count\": \"*\"}, \"min_price\": {\"min\": \"display_price_usd\"}, \"avg_price\": {\"avg\": \"display_price_usd\"}},\n    order=[{\"sku_count\": \"desc\"}, {\"min_price\": \"asc\"}],\n    top_hits=TopHits(size=2, sort=[{\"rating_stars\": \"desc\"}, {\"_score\": \"desc\"}]),\n)\nagg_resp = client.search(\"ecommerce_products\", [query_text_vec], anns_field=\"image_vec\", filter=base_filter, limit=20, search_aggregation=brand_agg)\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "1. Поиск по фотографиям и названиям товаров",
+      "href": "1-Searching-Product-Photos-and-Titles",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "2. Фильтрация по категории, атрибутам товара и тексту",
+      "href": "2-Filtering-by-Category-Product-Attributes-and-Text",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "3. Ранжирование товаров с помощью бизнес-сигналов",
+      "href": "3-Reranking-Products-with-Business-Signals",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "4. Создание фильтров по бренду с помощью агрегации поиска",
+      "href": "4-Building-Brand-Filters-with-Search-Aggregation",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Как Milvus снижает сквозную задержку поиска",
+      "href": "How-Milvus-Reduces-End-to-End-Search-Latency",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ссылки",
+      "href": "References",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

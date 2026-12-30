@@ -45,19 +45,19 @@
       "isActive": false
     },
     {
-      "label": "Como criar a etapa de seleção no Milvus",
+      "label": "Como construir a etapa de seleção no Milvus",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Uma lista de verificação para engenharia de contexto em produção",
+      "label": "Um checklist para engenharia de contexto em produção",
       "href": "A-checklist-for-context-engineering-in-production",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Perguntas frequentes",
+      "label": "FAQ",
       "href": "FAQ",
       "type": 2,
       "isActive": false

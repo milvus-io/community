@@ -3,19 +3,19 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Wichtigste Erkenntnisse",
+      "label": "Die wichtigsten Erkenntnisse",
       "href": "Key-takeaways",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Was hat Anthropic eigentlich veröffentlicht?",
+      "label": "Was hat Anthropic tatsächlich veröffentlicht?",
       "href": "What-did-Anthropic-actually-publish",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Was sind die vier Ebenen des Agentengedächtnisses?",
+      "label": "Was sind die vier Ebenen des Agentenspeichers?",
       "href": "What-are-the-four-layers-of-agent-memory",
       "type": 2,
       "isActive": false
@@ -33,19 +33,19 @@
       "isActive": false
     },
     {
-      "label": "Wie baut man Agentengedächtnis auf Milvus?",
+      "label": "Wie baut man ein Agenten-Gedächtnis auf Milvus auf?",
       "href": "How-do-you-build-agent-memory-on-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Sollten Sie Anthropics verwaltetes Dreaming nutzen oder Ihr eigenes bauen?",
+      "label": "Sollten Sie das verwaltete Dreaming von Anthropic nutzen oder Ihr eigenes aufbauen?",
       "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Probieren Sie es aus",
+      "label": "Ausprobieren",
       "href": "Try-it",
       "type": 2,
       "isActive": false

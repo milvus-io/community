@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Warum dieser Kompromiss eigentlich ein Kostenproblem ist",
+      "label": "Warum dieser Zielkonflikt eigentlich ein Kostenproblem ist",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -19,7 +19,7 @@
       "isActive": false
     },
     {
-      "label": "SVS Vamana in Milvus ausprobieren",
+      "label": "Ausprobieren in Milvus",
       "href": "Trying-It-in-Milvus",
       "type": 2,
       "isActive": false
@@ -37,7 +37,7 @@
       "isActive": false
     },
     {
-      "label": "Das TCO-Gesamtbild: Speicher und Durchsatz pro GiB",
+      "label": "Das TCO-Bild: Speicher und Durchsatz pro GiB",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false
@@ -55,7 +55,7 @@
       "isActive": false
     },
     {
-      "label": "Zusammenfassung",
+      "label": "Fazit",
       "href": "Wrapping-Up",
       "type": 2,
       "isActive": false

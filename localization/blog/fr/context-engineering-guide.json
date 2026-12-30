@@ -3,55 +3,55 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Qu'est-ce que l'ingénierie du contexte ?",
+      "label": "Qu'est-ce que l'ingénierie de contexte ?",
       "href": "What-is-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Ingénierie du contexte vs ingénierie de prompt : quelle est la différence ?",
+      "label": "Ingénierie de contexte vs ingénierie de prompt : quelle est la différence ?",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Qu'est-ce qui entre dans la fenêtre de contexte d'un agent ?",
+      "label": "Qu’est-ce qui entre dans la fenêtre de contexte d’un agent ?",
       "href": "What-goes-into-an-agents-context-window",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Pourquoi les contextes longs échouent-ils ?",
+      "label": "Pourquoi les longs contextes échouent-ils ?",
       "href": "Why-do-long-contexts-fail",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Les techniques d'ingénierie du contexte qui fonctionnent",
+      "label": "Techniques d’ingénierie de contexte qui fonctionnent",
       "href": "Context-engineering-techniques-that-work",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Comment budgéter les tokens dans la fenêtre de contexte",
+      "label": "Comment budgétiser les jetons sur l'ensemble de la fenêtre de contexte",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Où se situe la recherche vectorielle dans l'ingénierie du contexte ?",
+      "label": "Où s’insère la recherche vectorielle dans l’ingénierie de contexte ?",
       "href": "Where-does-vector-search-fit-in-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Comment construire l’étape de sélection sur Milvus",
+      "label": "Comment créer l'étape de sélection sur Milvus",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Une liste de contrôle pour l’ingénierie de contexte en production",
+      "label": "Une checklist pour l'ingénierie du contexte en production",
       "href": "A-checklist-for-context-engineering-in-production",
       "type": 2,
       "isActive": false
