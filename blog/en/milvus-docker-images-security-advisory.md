@@ -1,6 +1,6 @@
 ---
 id: milvus-docker-images-security-advisory.md
-title: Check whether you used Milvus Docker images tagged “latest” from December 22 to 31, 2026
+title: Did you use a Milvus Docker image tagged “latest” in the hours before the December 31 rollback?
 author: Milvus
 date: 2026-12-31
 tag: Announcements
@@ -8,15 +8,17 @@ recommend: false
 publishToMedium: false
 tags: Milvus, Docker, security advisory
 meta_keywords: Milvus Docker Hub, latest tag, linux/amd64, image digests, security advisory
-meta_title: Check Milvus Docker images tagged “latest” used Dec 22–31, 2026
+meta_title: Check Milvus “latest” images used before the Dec 31 rollback
 desc: >
-  We confirmed credential-stealing code in a Milvus image. Check the six Docker Hub tags used December 22–31, 2026, and rotate potentially exposed credentials.
+  Check for use of images tagged “latest” in the hours before the December 31 rollback. If you used only official version tags, no action is needed for this incident.
 origin: https://milvus.io/blog/milvus-docker-images-security-advisory.md
 ---
 
 *Security advisory · Updated December 31, 2026 · Investigation in progress*
 
-**Check whether you pulled, mirrored, built from, or ran any of the six Docker Hub images below between December 22 and 31, 2026 (UTC).** Include deployments that omitted both the tag and the digest, since they can default to `latest`.
+**Used only official version tags?** If you used only explicitly versioned releases such as `milvusdb/milvus:v3.0.8`, no action is needed for this incident. We found no signs of this issue in the versioned releases we checked. A private tag created from a copy of `latest` still needs review.
+
+**Used `latest` or left the tag out?** Check whether you pulled, mirrored, built from, or ran any of the six images below in the hours leading up to the rollback on December 31, 2026. All six tags were restored by **02:52:45 UTC (10:52:45 UTC+8)**. If you specified neither a tag nor a digest, your deployment may have used `latest` by default.
 
 We confirmed credential-stealing code in a `linux/amd64` image from `milvusdb/milvus`. **If you ran an affected image or cannot rule out running one, treat credentials available to that workload as potentially exposed.** Involve your security team and promptly revoke or rotate those credentials.
 
@@ -24,11 +26,11 @@ We confirmed credential-stealing code in a `linux/amd64` image from `milvusdb/mi
 
 The code was designed to collect and send credentials outside the container. These can include API keys, database passwords, cloud credentials and Kubernetes service account tokens available to the workload. Depending on its permissions, the impact can extend to other services or data the workload could access. We cannot tell from a pull record alone whether the code ran or whether any data left your environment.
 
-We restored all six `latest` tags by **02:52:45 UTC on December 31**. The dates above are a precautionary review window. The exact start time for each tag is still under investigation. **Check cached, mirrored, digest-pinned and derived images even if you ran them after the rollback.** Updating a tag does not replace existing copies or running containers.
+**The rollback does not replace cached copies or running containers.** The exact start time for each tag is still under investigation. Check the digest of any cached copy, including copies pulled earlier. Check mirrors, images pinned to a reported digest and derived images even if you used them after the rollback.
 
 ## Which images should I check?
 
-The original report identified the following six `linux/amd64` images and digests. We found no indicators of this incident in the versioned release images we sampled. The sample check does not cover every version or downstream build.
+The original report identified the following six `linux/amd64` images and digests.
 
 - `milvusdb/milvus:latest` (index)\
   `sha256:63d506b425879020e606fe6147fb144d5ea854017c05dd63152c751253c42239`
