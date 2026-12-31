@@ -1,0 +1,26 @@
+{
+  "codeList": [
+    "dataCoord:\n  import:\n    enableImportV3: true\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "O que mudou do Import V2 para o Import V3",
+      "href": "What-Changed-from-Import-V2-to-Import-V3",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Benchmarks de Importação em Massa em 10 Configurações",
+      "href": "Bulk-Import-Benchmarks-Across-10-Configurations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ativar e verificar a Importação V3",
+      "href": "Enable-and-Verify-Import-V3",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

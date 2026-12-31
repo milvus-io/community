@@ -1,0 +1,26 @@
+{
+  "codeList": [
+    "dataCoord:\n  import:\n    enableImportV3: true\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Apa yang Berubah dari Import V2 ke Import V3",
+      "href": "What-Changed-from-Import-V2-to-Import-V3",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Benchmark Impor Massal di 10 Konfigurasi",
+      "href": "Bulk-Import-Benchmarks-Across-10-Configurations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Mengaktifkan dan Memverifikasi Import V3",
+      "href": "Enable-and-Verify-Import-V3",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
