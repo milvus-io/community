@@ -24,14 +24,18 @@ We are investigating a report of potentially unauthorized pushes to six `milvusd
 
 The dates above refer to reported pushes. We have not established an exact exposure window. The digests below are identifiers from the report. A match warrants investigation.
 
-| Docker Hub image | Digest type | Reported digest |
-| --- | --- | --- |
-| `milvusdb/milvus:latest` | Index | `sha256:63d506b425879020e606fe6147fb144d5ea854017c05dd63152c751253c42239` |
-| `milvusdb/etcd:latest` | Index | `sha256:1b89f0c454d438a37be652cf29294f7363b86f4712599d4398e8c29bd3b14e2c` |
-| `milvusdb/milvus-operator:latest` | Index | `sha256:b7d7a764fec24a6971c69fcc9fd8846d5f8af89263ad9175ad8c3ba3c4bb5a7c` |
-| `milvusdb/milvus-backup:latest` | Index | `sha256:ce9b3dc073578e859faca42a4bf29eeae4d12857a29d52d5197703ea0e3d8867` |
-| `milvusdb/milvus-config-tool:latest` | Index | `sha256:62b7cd2aaaf96e9629f6e30ce18e2861d13e3c9a933aa198a0eaad1e5313e5b3` |
-| `milvusdb/milvus-dev:latest` | Manifest | `sha256:9fa6b2ac9e1838f9e9f94cdd3ae5d1ab0beb1f09127adf906053d648cf7ab567` |
+- `milvusdb/milvus:latest` (index)\
+  `sha256:63d506b425879020e606fe6147fb144d5ea854017c05dd63152c751253c42239`
+- `milvusdb/etcd:latest` (index)\
+  `sha256:1b89f0c454d438a37be652cf29294f7363b86f4712599d4398e8c29bd3b14e2c`
+- `milvusdb/milvus-operator:latest` (index)\
+  `sha256:b7d7a764fec24a6971c69fcc9fd8846d5f8af89263ad9175ad8c3ba3c4bb5a7c`
+- `milvusdb/milvus-backup:latest` (index)\
+  `sha256:ce9b3dc073578e859faca42a4bf29eeae4d12857a29d52d5197703ea0e3d8867`
+- `milvusdb/milvus-config-tool:latest` (index)\
+  `sha256:62b7cd2aaaf96e9629f6e30ce18e2861d13e3c9a933aa198a0eaad1e5313e5b3`
+- `milvusdb/milvus-dev:latest` (manifest)\
+  `sha256:9fa6b2ac9e1838f9e9f94cdd3ae5d1ab0beb1f09127adf906053d648cf7ab567`
 
 On December 31, we verified that all six `latest` tags on Docker Hub pointed to different digests from those reported above. A fresh pull cannot tell you which image you used earlier. Cached copies and images built from them can persist after a tag changes.
 
