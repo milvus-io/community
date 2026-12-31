@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "docker image ls --all --digests --no-trunc\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Какие образы мне следует проверить?",
+      "href": "Which-images-should-I-check",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Как проверить, не запуская контейнер",
+      "href": "How-to-check-without-starting-a-container",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Что делать, если вы обнаружили совпадение или не можете исключить воздействие",
+      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Контакты",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "docker image ls --all --digests --no-trunc\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Citra mana yang harus saya periksa?",
+      "href": "Which-images-should-I-check",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Cara memeriksa tanpa menjalankan container",
+      "href": "How-to-check-without-starting-a-container",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Apa yang harus dilakukan jika Anda menemukan kecocokan atau tidak dapat mengesampingkan paparan",
+      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Kontak",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

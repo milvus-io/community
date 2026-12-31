@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "docker image ls --all --digests --no-trunc\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Welche Images sollte ich prüfen?",
+      "href": "Which-images-should-I-check",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "So prüfen Sie, ohne einen Container zu starten",
+      "href": "How-to-check-without-starting-a-container",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Was zu tun ist, wenn Sie eine Übereinstimmung finden oder eine Offenlegung nicht ausschließen können",
+      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Kontakt",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

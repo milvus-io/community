@@ -1,0 +1,32 @@
+{
+  "codeList": [
+    "docker image ls --all --digests --no-trunc\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "ما هي الصور التي يجب أن أتحقق منها؟",
+      "href": "Which-images-should-I-check",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "كيف تتحقق دون تشغيل حاوية",
+      "href": "How-to-check-without-starting-a-container",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "ماذا تفعل إذا وجدت تطابقًا أو لم تستطع استبعاد التعرض",
+      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "اتصل بنا",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
