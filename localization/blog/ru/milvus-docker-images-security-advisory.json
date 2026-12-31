@@ -18,13 +18,13 @@
       "isActive": false
     },
     {
-      "label": "Наши действия",
+      "label": "Наш ответ",
       "href": "Our-response",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Технические подробности",
+      "label": "Технические детали",
       "href": "Technical-details",
       "type": 2,
       "isActive": false

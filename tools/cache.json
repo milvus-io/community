@@ -321,5 +321,5 @@
   "blog/en/gpu-vs-cpu-vector-search-dgx-spark.md": "cdad01424c7a914b40ce368f00b29eb7c424c88e4f5e8311bcf205dfc03fe24c",
   "blog/en/deploy-milvus-on-gke-with-milvus-operator-and-gcs.md": "13850c4001988f2f783bec197734cb38bb718c6c36a99644f02693e514d725f6",
   "blog/en/milvus-import-v3.md": "e7156690f9f3f86cd2f648e8da061dcbb0f8daa8dfa42da45ebe3fd719c6da56",
-  "blog/en/milvus-docker-images-security-advisory.md": "9848e7d925a10e3247ada05fe4cdbf52cb814bb9b51f707544c32da57d664da6"
+  "blog/en/milvus-docker-images-security-advisory.md": "bbd83dbf98e4491af969412f78a1d86a06338b394707a238c8331fc18c02395a"
 }
