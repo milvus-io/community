@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "이 트레이드오프가 본질적으로 비용 문제인 이유",
+      "label": "이 트레이드오프가 실제로 비용 문제인 이유",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -25,13 +25,13 @@
       "isActive": false
     },
     {
-      "label": "벤치마크 설정",
+      "label": "테스트 환경",
       "href": "The-Setup",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "전체 Recall–QPS 개요",
+      "label": "전체 재현율–QPS 그림",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
@@ -49,7 +49,7 @@
       "isActive": false
     },
     {
-      "label": "실제로 사용해야 할 인덱스는 무엇일까요?",
+      "label": "실제로 어떤 인덱스를 사용해야 할까요?",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false

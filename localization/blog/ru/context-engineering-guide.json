@@ -9,13 +9,13 @@
       "isActive": false
     },
     {
-      "label": "Контекстная инженерия против промпт-инженерии: в чём разница?",
+      "label": "Контекстная инженерия против инженерии промптов: в чем разница?",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Что входит в контекстное окно агента?",
+      "label": "Что попадает в контекстное окно агента?",
       "href": "What-goes-into-an-agents-context-window",
       "type": 2,
       "isActive": false
@@ -27,37 +27,37 @@
       "isActive": false
     },
     {
-      "label": "Техники контекстной инженерии, которые работают",
+      "label": "Методы контекстной инженерии, которые работают",
       "href": "Context-engineering-techniques-that-work",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Как распределять бюджет токенов по окну контекста",
+      "label": "Как распределять бюджет токенов в контекстном окне",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Какое место в инженерии контекста занимает векторный поиск?",
+      "label": "Какое место векторный поиск занимает в контекстной инженерии?",
       "href": "Where-does-vector-search-fit-in-context-engineering",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Как построить шаг отбора на Milvus",
+      "label": "Как создать шаг select в Milvus",
       "href": "How-to-build-the-select-step-on-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Чек-лист по контекстной инженерии в продакшене",
+      "label": "Чек-лист по контекстному инжинирингу в продакшене",
       "href": "A-checklist-for-context-engineering-in-production",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Часто задаваемые вопросы",
+      "label": "FAQ",
       "href": "FAQ",
       "type": 2,
       "isActive": false

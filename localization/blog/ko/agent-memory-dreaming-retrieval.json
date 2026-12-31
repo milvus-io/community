@@ -3,25 +3,25 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "핵심 요약",
+      "label": "핵심 요점",
       "href": "Key-takeaways",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Anthropic은 실제로 무엇을 발표했을까?",
+      "label": "Anthropic이 실제로 공개한 것은 무엇인가?",
       "href": "What-did-Anthropic-actually-publish",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "에이전트 메모리의 네 가지 레이어는 무엇인가?",
+      "label": "에이전트 메모리의 4계층이란 무엇인가?",
       "href": "What-are-the-four-layers-of-agent-memory",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "큐레이션된 메모리가 검색을 이길까?",
+      "label": "큐레이션된 메모리가 검색을 능가할까?",
       "href": "Does-curated-memory-beat-search",
       "type": 2,
       "isActive": false
@@ -45,13 +45,13 @@
       "isActive": false
     },
     {
-      "label": "직접 사용해 보기",
+      "label": "사용해 보기",
       "href": "Try-it",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "FAQ",
+      "label": "자주 묻는 질문",
       "href": "FAQ",
       "type": 2,
       "isActive": false

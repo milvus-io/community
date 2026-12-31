@@ -9,7 +9,7 @@
       "isActive": false
     },
     {
-      "label": "컨텍스트 엔지니어링과 프롬프트 엔지니어링: 차이점은 무엇인가?",
+      "label": "컨텍스트 엔지니어링 vs 프롬프트 엔지니어링: 차이점은 무엇인가?",
       "href": "Context-engineering-vs-prompt-engineering-what-is-the-difference",
       "type": 2,
       "isActive": false
@@ -33,13 +33,13 @@
       "isActive": false
     },
     {
-      "label": "컨텍스트 창에서 토큰 예산을 책정하는 방법",
+      "label": "컨텍스트 윈도우에 걸쳐 토큰 예산을 책정하는 방법",
       "href": "How-to-budget-tokens-across-the-context-window",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "벡터 검색은 컨텍스트 엔지니어링에서 어떤 역할을 하는가?",
+      "label": "벡터 검색은 컨텍스트 엔지니어링에서 어디에 해당하나요?",
       "href": "Where-does-vector-search-fit-in-context-engineering",
       "type": 2,
       "isActive": false
@@ -51,13 +51,13 @@
       "isActive": false
     },
     {
-      "label": "프로덕션에서의 컨텍스트 엔지니어링 체크리스트",
+      "label": "프로덕션 환경에서의 컨텍스트 엔지니어링 체크리스트",
       "href": "A-checklist-for-context-engineering-in-production",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "자주 묻는 질문",
+      "label": "FAQ",
       "href": "FAQ",
       "type": 2,
       "isActive": false

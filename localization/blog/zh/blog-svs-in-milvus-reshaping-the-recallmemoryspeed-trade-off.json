@@ -37,7 +37,7 @@
       "isActive": false
     },
     {
-      "label": "TCO 全景：每 GiB 的内存与吞吐量",
+      "label": "TCO 概览：每 GiB 的内存与吞吐量",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false
@@ -49,7 +49,7 @@
       "isActive": false
     },
     {
-      "label": "你实际上应该使用哪种索引？",
+      "label": "你到底应该使用哪种索引？",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false

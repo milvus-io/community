@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "なぜこのトレードオフは実際にはコスト問題なのか",
+      "label": "なぜこのトレードオフは実際にはコストの問題なのか",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -19,7 +19,7 @@
       "isActive": false
     },
     {
-      "label": "Milvusで試す",
+      "label": "Milvus で試す",
       "href": "Trying-It-in-Milvus",
       "type": 2,
       "isActive": false
@@ -31,13 +31,13 @@
       "isActive": false
     },
     {
-      "label": "完全な再現率–QPSの全体像",
+      "label": "再現率–QPSの全体像",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "TCOの全体像：メモリと1GiBあたりのスループット",
+      "label": "TCOの全体像: GiBあたりのメモリとスループット",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false

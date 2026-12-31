@@ -7,7 +7,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Почему этот компромисс — на самом деле проблема стоимости",
+      "label": "Почему этот компромисс на самом деле — проблема стоимости",
       "href": "Why-This-Trade-off-Is-Really-a-Cost-Problem",
       "type": 2,
       "isActive": false
@@ -19,25 +19,25 @@
       "isActive": false
     },
     {
-      "label": "Попробовать в Milvus",
+      "label": "Попробуйте в Milvus",
       "href": "Trying-It-in-Milvus",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Условия тестирования",
+      "label": "Стенд",
       "href": "The-Setup",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Полная картина: полнота–QPS",
+      "label": "Полная картина зависимости Recall–QPS",
       "href": "The-Full-Recall–QPS-Picture",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Картина совокупной стоимости владения (TCO): память и пропускная способность на ГиБ",
+      "label": "Общая картина TCO: память и пропускная способность на ГиБ",
       "href": "The-TCO-Picture-Memory-and-Throughput-per-GiB",
       "type": 2,
       "isActive": false
@@ -49,13 +49,13 @@
       "isActive": false
     },
     {
-      "label": "Какой индекс вам действительно стоит использовать?",
+      "label": "Какой индекс вам на самом деле стоит использовать?",
       "href": "Which-Index-Should-You-Actually-Use",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Итоги",
+      "label": "Заключение",
       "href": "Wrapping-Up",
       "type": 2,
       "isActive": false

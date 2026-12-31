@@ -27,7 +27,7 @@
       "isActive": false
     },
     {
-      "label": "Тождественна ли память агента RAG?",
+      "label": "Память агента и RAG — это одно и то же?",
       "href": "Is-agent-memory-the-same-as-RAG",
       "type": 2,
       "isActive": false
@@ -39,7 +39,7 @@
       "isActive": false
     },
     {
-      "label": "Использовать управляемое сновидение Anthropic или строить своё?",
+      "label": "Стоит ли использовать управляемый режим снов Anthropic или создать собственный?",
       "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
       "type": 2,
       "isActive": false
@@ -51,7 +51,7 @@
       "isActive": false
     },
     {
-      "label": "FAQ",
+      "label": "Часто задаваемые вопросы",
       "href": "FAQ",
       "type": 2,
       "isActive": false

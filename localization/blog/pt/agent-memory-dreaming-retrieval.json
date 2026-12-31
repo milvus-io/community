@@ -21,13 +21,13 @@
       "isActive": false
     },
     {
-      "label": "A memória organizada vence a busca?",
+      "label": "A memória curada supera a busca?",
       "href": "Does-curated-memory-beat-search",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "A memória do agente é o mesmo que RAG?",
+      "label": "A memória do agente é a mesma coisa que RAG?",
       "href": "Is-agent-memory-the-same-as-RAG",
       "type": 2,
       "isActive": false
@@ -39,7 +39,7 @@
       "isActive": false
     },
     {
-      "label": "Você deve usar o dreaming gerenciado da Anthropic ou construir o seu próprio?",
+      "label": "Você deve usar o sonho gerenciado da Anthropic ou construir o seu próprio?",
       "href": "Should-you-use-Anthropics-managed-dreaming-or-build-your-own",
       "type": 2,
       "isActive": false
@@ -51,7 +51,7 @@
       "isActive": false
     },
     {
-      "label": "FAQ",
+      "label": "Perguntas frequentes",
       "href": "FAQ",
       "type": 2,
       "isActive": false
