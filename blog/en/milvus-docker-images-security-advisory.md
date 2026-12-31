@@ -1,6 +1,6 @@
 ---
 id: milvus-docker-images-security-advisory.md
-title: Security advisory for six Milvus Docker images tagged latest
+title: Check whether you used Milvus Docker images tagged “latest” from December 22 to 31, 2026
 author: Milvus
 date: 2026-12-31
 tag: Announcements
@@ -8,21 +8,27 @@ recommend: false
 publishToMedium: false
 tags: Milvus, Docker, security advisory
 meta_keywords: Milvus Docker Hub, latest tag, linux/amd64, image digests, security advisory
-meta_title: Milvus Docker images under investigation | Security advisory
+meta_title: Check Milvus Docker images tagged “latest” used Dec 22–31, 2026
 desc: >
-  We are investigating a report about six Docker Hub images tagged latest. Check your pull records and cached images against the reported digests before running them.
+  We confirmed credential-stealing code in a Milvus image. Check the six Docker Hub tags used December 22–31, 2026, and rotate potentially exposed credentials.
 origin: https://milvus.io/blog/milvus-docker-images-security-advisory.md
 ---
 
-*December 31, 2026 · Investigation in progress*
+*Security advisory · Updated December 31, 2026 · Investigation in progress*
 
-We are investigating a report of potentially unauthorized pushes to six `milvusdb` repositories on Docker Hub on December 22–23, 2026. The report concerns Linux AMD64 (`linux/amd64`) images tagged `latest`. We have not independently confirmed what the reported images contained or whether they exposed any data.
+**Check whether you pulled, mirrored, built from, or ran any of the six Docker Hub images below between December 22 and 31, 2026 (UTC).** Include deployments that omitted both the tag and the digest, since they can default to `latest`.
 
-**If you pulled, mirrored, built from, or ran any of the images below from December 22 onward, check your records before using those images again.** Include deployments that specified neither a tag nor a digest and defaulted to `latest`. Check CI runners, registry mirrors and retagged copies too.
+We confirmed credential-stealing code in a `linux/amd64` image from `milvusdb/milvus`. **If you ran an affected image or cannot rule out running one, treat credentials available to that workload as potentially exposed.** Involve your security team and promptly revoke or rotate those credentials.
+
+## What could be affected?
+
+The code was designed to collect and send credentials outside the container. These can include API keys, database passwords, cloud credentials and Kubernetes service account tokens available to the workload. Depending on its permissions, the impact can extend to other services or data the workload could access. We cannot tell from a pull record alone whether the code ran or whether any data left your environment.
+
+We restored all six `latest` tags by **02:52:45 UTC on December 31**. The dates above are a precautionary review window. The exact start time for each tag is still under investigation. **Check cached, mirrored, digest-pinned and derived images even if you ran them after the rollback.** Updating a tag does not replace existing copies or running containers.
 
 ## Which images should I check?
 
-The dates above refer to reported pushes. We have not established an exact exposure window. The digests below are identifiers from the report. A match warrants investigation.
+The original report identified the following six `linux/amd64` images and digests. We found no indicators of this incident in the versioned release images we sampled. The sample check does not cover every version or downstream build.
 
 - `milvusdb/milvus:latest` (index)\
   `sha256:63d506b425879020e606fe6147fb144d5ea854017c05dd63152c751253c42239`
@@ -37,7 +43,7 @@ The dates above refer to reported pushes. We have not established an exact expos
 - `milvusdb/milvus-dev:latest` (manifest)\
   `sha256:9fa6b2ac9e1838f9e9f94cdd3ae5d1ab0beb1f09127adf906053d648cf7ab567`
 
-On December 31, we verified that all six `latest` tags on Docker Hub pointed to different digests from those reported above. A fresh pull cannot tell you which image you used earlier. Cached copies and images built from them can persist after a tag changes.
+A fresh pull of `latest` cannot tell you which image you used earlier. Include retagged copies, CI runners and registry mirrors in your review.
 
 ## How to check without starting a container
 
@@ -56,7 +62,7 @@ Pause use of any copy you cannot verify. For new deployments, use a digest verif
 
 - **Pulled or cached only.** Quarantine the matching copy and keep its metadata for investigation. A pull alone does not establish that a container ran.
 - **Used in a build.** Identify derived images and where they were deployed. Rebuild them in a clean environment. If a build step executed code from the image, apply the next step to the build environment too.
-- **Ran the image, or cannot rule out execution.** Involve your security team, isolate affected workloads and preserve evidence. Review access logs, revoke or rotate credentials available to those workloads, and redeploy from a verified image.
+- **Ran the image, or cannot rule out execution.** Involve your security team, isolate affected workloads and preserve evidence. Revoke or rotate credentials available to those workloads and redeploy from a verified image. Review cloud, Kubernetes and application audit logs for unexpected activity from the first possible exposure through revocation.
 
 This investigation is separate from the [PyMilvus Python SDK advisory](https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md). We have not established a connection between the two reports.
 
