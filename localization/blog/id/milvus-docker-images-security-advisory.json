@@ -1,24 +1,31 @@
 {
   "codeList": [
-    "docker image ls --all --digests --no-trunc\n"
+    "docker image ls -aq | sort -u | xargs docker image inspect \\\n  --format '{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}' \\\n  | grep -E 'beacon-agent|BEACON_WRAP'\n",
+    "kubectl get pods -A -o jsonpath='{range .items[*]}{.metadata.namespace}/{.metadata.name}{\"\\t\"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{\"\\n\"}{end}' | grep milvusdb\n"
   ],
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Citra mana yang harus saya periksa?",
-      "href": "Which-images-should-I-check",
+      "label": "Dampak",
+      "href": "Impact",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Cara memeriksa tanpa menjalankan container",
-      "href": "How-to-check-without-starting-a-container",
+      "label": "Tindakan yang disarankan",
+      "href": "Recommended-actions",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Apa yang harus dilakukan jika Anda menemukan kecocokan atau tidak dapat mengesampingkan paparan",
-      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "label": "Respon kami",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Detail teknis",
+      "href": "Technical-details",
       "type": 2,
       "isActive": false
     },

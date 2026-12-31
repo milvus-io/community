@@ -1,29 +1,36 @@
 {
   "codeList": [
-    "docker image ls --all --digests --no-trunc\n"
+    "docker image ls -aq | sort -u | xargs docker image inspect \\\n  --format '{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}' \\\n  | grep -E 'beacon-agent|BEACON_WRAP'\n",
+    "kubectl get pods -A -o jsonpath='{range .items[*]}{.metadata.namespace}/{.metadata.name}{\"\\t\"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{\"\\n\"}{end}' | grep milvusdb\n"
   ],
   "headingContent": "",
   "anchorList": [
     {
-      "label": "어떤 이미지를 확인해야 하나요?",
-      "href": "Which-images-should-I-check",
+      "label": "영향",
+      "href": "Impact",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "컨테이너를 실행하지 않고 확인하는 방법",
-      "href": "How-to-check-without-starting-a-container",
+      "label": "권장 조치",
+      "href": "Recommended-actions",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "일치하는 항목을 찾았거나 노출을 배제할 수 없는 경우",
-      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "label": "당사의 대응",
+      "href": "Our-response",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "연락처",
+      "label": "기술 세부 사항",
+      "href": "Technical-details",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "문의",
       "href": "Contact",
       "type": 2,
       "isActive": false

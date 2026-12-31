@@ -1,24 +1,31 @@
 {
   "codeList": [
-    "docker image ls --all --digests --no-trunc\n"
+    "docker image ls -aq | sort -u | xargs docker image inspect \\\n  --format '{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}' \\\n  | grep -E 'beacon-agent|BEACON_WRAP'\n",
+    "kubectl get pods -A -o jsonpath='{range .items[*]}{.metadata.namespace}/{.metadata.name}{\"\\t\"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{\"\\n\"}{end}' | grep milvusdb\n"
   ],
   "headingContent": "",
   "anchorList": [
     {
-      "label": "どのイメージを確認すべきですか？",
-      "href": "Which-images-should-I-check",
+      "label": "影響",
+      "href": "Impact",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "コンテナを起動せずに確認する方法",
-      "href": "How-to-check-without-starting-a-container",
+      "label": "推奨される対応",
+      "href": "Recommended-actions",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "一致が見つかった場合、または露出を除外できない場合の対処",
-      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "label": "私たちの対応",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "技術的な詳細",
+      "href": "Technical-details",
       "type": 2,
       "isActive": false
     },

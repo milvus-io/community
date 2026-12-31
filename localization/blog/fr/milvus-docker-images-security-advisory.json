@@ -1,24 +1,31 @@
 {
   "codeList": [
-    "docker image ls --all --digests --no-trunc\n"
+    "docker image ls -aq | sort -u | xargs docker image inspect \\\n  --format '{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}' \\\n  | grep -E 'beacon-agent|BEACON_WRAP'\n",
+    "kubectl get pods -A -o jsonpath='{range .items[*]}{.metadata.namespace}/{.metadata.name}{\"\\t\"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{\"\\n\"}{end}' | grep milvusdb\n"
   ],
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Quelles images dois-je vérifier ?",
-      "href": "Which-images-should-I-check",
+      "label": "Impact",
+      "href": "Impact",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Comment vérifier sans démarrer de conteneur",
-      "href": "How-to-check-without-starting-a-container",
+      "label": "Actions recommandées",
+      "href": "Recommended-actions",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "Que faire si vous trouvez une correspondance ou ne pouvez pas exclure une exposition",
-      "href": "What-to-do-if-you-find-a-match-or-cannot-rule-out-exposure",
+      "label": "Notre réponse",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Détails techniques",
+      "href": "Technical-details",
       "type": 2,
       "isActive": false
     },
