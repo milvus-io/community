@@ -126,4 +126,4 @@ This list may not be complete. A digest that is not listed does not prove that a
 
 To report a match or a suspected compromise, email [security@zilliz.com](mailto:security@zilliz.com) with the image name, digest and approximate time of use. Please do not include credentials or other sensitive data in emails or public GitHub issues.
 
-We sincerely apologize for this incident and for the work it has created for our users. We will update this page as we learn more.
+We sincerely apologize for this incident and for the work it has created for our users. We thank Shiv from Superloom for reporting the malicious Docker images to us. We will update this page as we learn more.
