@@ -1,6 +1,6 @@
 ---
 id: milvus-docker-images-security-advisory.md
-title: Check whether you used a Milvus Docker image tagged “latest” between December 22 and 31, 2026
+title: "Security Advisory: Milvus Docker Images Tagged latest (December 22–31, 2026)"
 author: Milvus
 date: 2026-12-31
 tag: Announcements
@@ -8,7 +8,7 @@ recommend: false
 publishToMedium: false
 tags: Milvus, Docker, security advisory
 meta_keywords: Milvus Docker Hub, latest tag, beacon-agent, linux/amd64, image digests, security advisory
-meta_title: Security advisory for Milvus Docker “latest” images, Dec 22–31, 2026
+meta_title: "Security Advisory: Milvus Docker Images Tagged latest"
 desc: >
   Some Milvus Docker images tagged “latest” contained credential-stealing code between December 22 and 31, 2026. If you used only official version tags, no action is needed.
 origin: https://milvus.io/blog/milvus-docker-images-security-advisory.md
@@ -36,8 +36,6 @@ Between December 22 and 31, 2026, an unauthorized party pushed malicious images 
 | `milvusdb/milvus-dev:latest` | Reported to us, not yet confirmed. Treat as affected |
 
 Restoring the tags does not change images you already have. Cached copies, internal mirrors, private tags created from `latest`, images built on top of it and running containers can still contain the malicious code.
-
-**Google’s Docker Hub cache:** when we last checked on December 31, `mirror.gcr.io` still served a malicious image for `milvusdb/milvus-backup:latest`. Google Kubernetes Engine and Cloud Build check this cache before Docker Hub. Use a version tag instead of `latest`.
 
 **What the code does:** the malicious program starts with the container, collects credentials and sends them to an external server. It repeats this about every six hours. It looks for:
 
