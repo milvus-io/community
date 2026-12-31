@@ -1,0 +1,26 @@
+{
+  "codeList": [
+    "dataCoord:\n  import:\n    enableImportV3: true\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Import V2 から Import V3 への変更点",
+      "href": "What-Changed-from-Import-V2-to-Import-V3",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "10 構成にわたる一括インポートのベンチマーク",
+      "href": "Bulk-Import-Benchmarks-Across-10-Configurations",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Import V3の有効化と確認",
+      "href": "Enable-and-Verify-Import-V3",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

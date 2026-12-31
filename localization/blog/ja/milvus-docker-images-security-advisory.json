@@ -1,0 +1,39 @@
+{
+  "codeList": [
+    "docker image ls -aq | sort -u | xargs docker image inspect \\\n  --format '{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}' \\\n  | grep -E 'beacon-agent|BEACON_WRAP'\n",
+    "kubectl get pods -A -o jsonpath='{range .items[*]}{.metadata.namespace}/{.metadata.name}{\"\\t\"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{\"\\n\"}{end}' | grep milvusdb\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "影響",
+      "href": "Impact",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "推奨される対応",
+      "href": "Recommended-actions",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "当社の対応",
+      "href": "Our-response",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "技術的詳細",
+      "href": "Technical-details",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "連絡先",
+      "href": "Contact",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}

@@ -318,5 +318,8 @@
   "blog/en/milvus-function-chain.md": "016f3a50bd7282ca552c587edf8f7e5f948b1176fe93c7b79ffb4fcefa21fb42",
   "blog/en/pymilvus-3-0-6-security-advisory.md": "69b4a9077cf70670c62e6b0e2e67d1069f6feda8e413cfc7999a250307c24bbe",
   "blog/en/ecommerce-search-with-milvus.md": "101c6db281e2de17eca578dfc7bbb0fd5be9a4c07c9151b6df8432db9b612a68",
-  "blog/en/gpu-vs-cpu-vector-search-dgx-spark.md": "cdad01424c7a914b40ce368f00b29eb7c424c88e4f5e8311bcf205dfc03fe24c"
+  "blog/en/gpu-vs-cpu-vector-search-dgx-spark.md": "cdad01424c7a914b40ce368f00b29eb7c424c88e4f5e8311bcf205dfc03fe24c",
+  "blog/en/deploy-milvus-on-gke-with-milvus-operator-and-gcs.md": "13850c4001988f2f783bec197734cb38bb718c6c36a99644f02693e514d725f6",
+  "blog/en/milvus-import-v3.md": "e7156690f9f3f86cd2f648e8da061dcbb0f8daa8dfa42da45ebe3fd719c6da56",
+  "blog/en/milvus-docker-images-security-advisory.md": "349febdfce8157673a22c708950a0f28671ce373c34c250e5f98c845ab709193"
 }
