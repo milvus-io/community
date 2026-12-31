@@ -1,8 +1,8 @@
 ---
 id: milvus-docker-images-security-advisory.md
 title: >-
-  Avviso di sicurezza: immagini Docker di Milvus taggate "latest" (22–31
-  dicembre 2026)
+  Avviso di Sicurezza: Immagini Docker Milvus etichettate latest (22–31 dicembre
+  2026)
 author: Milvus
 date: 2026-12-31T00:00:00.000Z
 tag: Announcements
@@ -14,22 +14,22 @@ meta_keywords: >-
   security advisory
 meta_title: 'Security Advisory: Milvus Docker Images Tagged latest'
 desc: >-
-  Alcune immagini Docker di Milvus con tag “latest” contenevano codice per il
-  furto di credenziali tra il 22 e il 31 dicembre 2026. Se hai utilizzato solo
-  tag di versione ufficiali, non è necessaria alcuna azione.
+  Alcune immagini Docker di Milvus etichettate "latest" contenevano codice per
+  il furto di credenziali tra il 22 e il 31 dicembre 2026. Se hai utilizzato
+  solo tag di versione ufficiali, non è necessaria alcuna azione.
 origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 ---
-<p><em>Ultimo aggiornamento: 31 dicembre 2026. Le nostre indagini sono in corso.</em></p>
+<p><em>Ultimo aggiornamento: 31 dicembre 2026. La nostra indagine è in corso.</em></p>
 <p>Tra il 22 e il 31 dicembre 2026, un soggetto non autorizzato ha pubblicato immagini dannose nei repository <code translate="no">milvusdb</code> su Docker Hub con il tag <code translate="no">latest</code>. Le immagini contengono codice che ruba le credenziali. Abbiamo ripristinato i tag <code translate="no">latest</code> entro le 02:52:45 UTC del 31 dicembre.</p>
 <p><strong>Se hai utilizzato solo tag di versione ufficiali, come <code translate="no">milvusdb/milvus:v3.0.8</code>, non è necessaria alcuna azione.</strong> Non abbiamo trovato codice dannoso nelle immagini con tag di versione che abbiamo controllato.</p>
 <blockquote>
-<p><strong>Se hai eseguito un'immagine <code translate="no">latest</code> interessata durante questo periodo, o non puoi escluderlo, ferma il container e ruota tutte le credenziali a cui poteva accedere.</strong></p>
+<p><strong>Se durante questo periodo hai eseguito un'immagine <code translate="no">latest</code> interessata, o non puoi escluderlo, ferma il container e ruota ogni credenziale a cui potrebbe avere accesso.</strong></p>
 </blockquote>
 <h2 id="Impact" class="common-anchor-header">Impatto<button data-href="#Impact" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p><strong>Interessate:</strong> le immagini <code translate="no">linux/amd64</code> scaricate con il tag <code translate="no">latest</code>, o senza tag, dal <strong>22 dicembre alle 09:08 UTC al 31 dicembre 2026 alle 02:52:45 UTC</strong>.</p>
+    </button></h2><p><strong>Interessate:</strong> immagini <code translate="no">linux/amd64</code> estratte con il tag <code translate="no">latest</code>, o senza tag, dalle <strong>09:08 UTC del 22 dicembre alle 02:52:45 UTC del 31 dicembre 2026</strong>.</p>
 <table>
 <thead>
 <tr><th>Immagine</th><th>Stato</th></tr>
@@ -43,12 +43,12 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 <tr><td><code translate="no">milvusdb/milvus-dev:latest</code></td><td>Segnalata a noi, non ancora confermata. Trattala come interessata</td></tr>
 </tbody>
 </table>
-<p>Il ripristino dei tag non modifica le immagini che hai già. Le copie nella cache, i mirror interni, i tag privati creati da <code translate="no">latest</code>, le immagini costruite a partire da esso e i container in esecuzione possono ancora contenere il codice dannoso.</p>
+<p>Il ripristino dei tag non modifica le immagini che hai già. Le copie nella cache, i mirror interni, i tag privati creati da <code translate="no">latest</code>, le immagini costruite sopra di esso e i container in esecuzione possono ancora contenere il codice dannoso.</p>
 <p><strong>Cosa fa il codice:</strong> il programma dannoso si avvia con il container, raccoglie le credenziali e le invia a un server esterno. Ripete questa operazione circa ogni sei ore. Cerca:</p>
 <ul>
 <li>Variabili d'ambiente, incluse chiavi API e password</li>
 <li>File di configurazione di Milvus e file <code translate="no">.env</code></li>
-<li>File di credenziali AWS, Google Cloud e Azure, e credenziali temporanee dal servizio di metadati AWS o Google Cloud</li>
+<li>File di credenziali AWS, Google Cloud e Azure, e credenziali temporanee dal servizio di metadata di AWS o Google Cloud</li>
 <li>Token degli account di servizio Kubernetes, file kubeconfig e qualsiasi Secret che l'account di servizio può leggere</li>
 </ul>
 <p>Nell'immagine <code translate="no">milvusdb/milvus</code> che abbiamo analizzato, non abbiamo trovato codice per il controllo remoto o la fuga dal container. Le credenziali rubate potrebbero comunque dare a un attaccante accesso ad altri sistemi.</p>
@@ -56,7 +56,7 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p><strong>1. Controlla le tue immagini senza eseguirle.</strong> Questo comando elenca le immagini Docker locali che contengono le impostazioni del programma dannoso, incluse la maggior parte delle immagini costruite a partire da una interessata.</p>
+    </button></h2><p><strong>1. Controlla le tue immagini senza eseguirle.</strong> Questo comando elenca le immagini Docker locali che contengono le impostazioni del programma dannoso, incluse la maggior parte delle immagini costruite sopra una immagine interessata.</p>
 <pre><code translate="no" class="language-bash">docker image <span class="hljs-built_in">ls</span> -aq | <span class="hljs-built_in">sort</span> -u | xargs docker image inspect \
   --format <span class="hljs-string">'{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}'</span> \
   | grep -E <span class="hljs-string">'beacon-agent|BEACON_WRAP'</span>
@@ -64,15 +64,15 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 <p>Su Kubernetes, elenca le immagini in uso e confrontale con i digest nella sezione <a href="#Technical-details">Dettagli tecnici</a>.</p>
 <pre><code translate="no" class="language-bash">kubectl <span class="hljs-keyword">get</span> pods -A -o jsonpath=<span class="hljs-string">'{range .items[*]}{.metadata.namespace}/{.metadata.name}{"\t"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{"\n"}{end}'</span> | grep milvusdb
 <button class="copy-code-btn"></button></code></pre>
-<p>Un risultato vuoto copre solo ciò che è presente ora. Controlla anche i log di pull, i record CI, i mirror del registro e la cronologia di distribuzione fino al 22 dicembre.</p>
-<p><strong>2. Contieni i workload interessati.</strong> Conserva il digest dell'immagine e i log per le tue indagini, quindi ferma i container interessati. Se hai solo scaricato un'immagine e non l'hai mai eseguita, rimuovila da host, cache e mirror.</p><p><strong>3. Ruota le credenziali.</strong> Ruota tutto ciò a cui il container poteva accedere, incluse chiavi API, password di database e object storage, credenziali cloud e token degli account di servizio Kubernetes. <strong>Se hai eseguito <code translate="no">milvus-operator:latest</code>, considera esposti tutti i Secret che il suo account di servizio poteva leggere, il che può includere l'intero cluster.</strong></p>
+<p>Un risultato vuoto copre solo ciò che è presente adesso. Controlla anche i log di pull, i record CI, i mirror dei registri e la cronologia dei deployment fino al 22 dicembre.</p>
+<p><strong>2. Contieni i workload interessati.</strong> Conserva il digest dell'immagine e i log per la tua indagine, quindi ferma i container interessati. Se hai solo estratto un'immagine e non l'hai mai eseguita, rimuovila da host, cache e mirror.</p><p><strong>3. Ruota le credenziali.</strong> Ruota tutto ciò a cui il container poteva accedere, incluse chiavi API, password di database e object storage, credenziali cloud e token degli account di servizio Kubernetes. <strong>Se hai eseguito <code translate="no">milvus-operator:latest</code>, considera esposto ogni Secret che il suo account di servizio poteva leggere, il che può includere l'intero cluster.</strong></p>
 <p><strong>4. Ridistribuisci da un tag di versione.</strong> Ricostruisci qualsiasi immagine che abbia usato un'immagine compromessa come base. Fissa le immagini a un tag di versione o a un digest verificato ed evita <code translate="no">latest</code>.</p>
-<p><strong>5. Controlla i tuoi log a partire dal 22 dicembre.</strong> Cerca connessioni all'indirizzo di rete qui sotto, utilizzi inattesi di credenziali cloud e richieste che elencano i Secret di Kubernetes.</p>
+<p><strong>5. Controlla i tuoi log dal 22 dicembre in poi.</strong> Cerca connessioni all'indirizzo di rete qui sotto, utilizzi imprevisti di credenziali cloud e richieste che elencano i Secret Kubernetes.</p>
 <h2 id="Our-response" class="common-anchor-header">La nostra risposta<button data-href="#Our-response" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p>Abbiamo ricevuto la segnalazione alle 01:09 UTC del 31 dicembre e abbiamo ripristinato tutti e sei i tag <code translate="no">latest</code> entro le 02:52:45 UTC dello stesso giorno. Abbiamo poi esaminato le immagini con tag di versione e ricostruito quando i file dannosi sono stati caricati.</p>
+    </button></h2><p>Abbiamo ricevuto la segnalazione alle 01:09 UTC del 31 dicembre e abbiamo ripristinato tutti e sei i tag <code translate="no">latest</code> entro le 02:52:45 UTC dello stesso giorno. Abbiamo poi esaminato le immagini con tag di versione e ricostruito quando sono stati caricati i file dannosi.</p>
 <table>
 <thead>
 <tr><th>Ora (UTC)</th><th>Evento</th></tr>
@@ -84,7 +84,7 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 <tr><td>31 dicembre, 02:52</td><td>Tutti e sei i tag <code translate="no">latest</code> ripristinati</td></tr>
 </tbody>
 </table>
-<p>Stiamo ancora indagando su come la parte non autorizzata abbia ottenuto l'accesso. L'<a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">incidente di PyMilvus</a> è iniziato anch'esso il 22 dicembre. Non abbiamo stabilito se i due eventi siano collegati.</p>
+<p>Stiamo ancora indagando su come la parte non autorizzata abbia ottenuto l'accesso. Anche l'<a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">incidente di PyMilvus</a> è iniziato il 22 dicembre. Non abbiamo stabilito se i due eventi siano collegati.</p>
 <h2 id="Technical-details" class="common-anchor-header">Dettagli tecnici<button data-href="#Technical-details" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
@@ -100,7 +100,7 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 </tbody>
 </table>
 <p>Lo SHA-256 del file nell'immagine <code translate="no">milvusdb/milvus</code> che abbiamo analizzato è <code translate="no">fcbcc95f77429daeb76a2ce16e39d5c901dcb975450830da00322ea79e6ccf50</code>. L'hash può differire in altre immagini.</p>
-<p><strong>Digest delle immagini.</strong> I tuoi strumenti potrebbero mostrare il digest dell'indice o il digest <code translate="no">linux/amd64</code>. Non estrarre queste immagini per verificarle.</p><ul>
+<p><strong>Digest delle immagini.</strong> I tuoi strumenti potrebbero mostrare il digest dell'indice o il digest <code translate="no">linux/amd64</code>. Non eseguire il pull di queste immagini per verificarle.</p><ul>
 <li><code translate="no">milvusdb/milvus</code>, prima versione<br>
 Indice: <code translate="no">sha256:501d0c0debf76eaaaa085a65496ba4b7eca698fbf25b421b2f714822ccfddb10</code><br>
 amd64: <code translate="no">sha256:a21fd6547af1e19c3d3aabad749f4bfed4e4600d5b01c55a0716867187278138</code></li>
@@ -124,11 +124,11 @@ Indice: <code translate="no">sha256:1b89f0c454d438a37be652cf29294f7363b86f471259
 <li><code translate="no">milvusdb/milvus-dev</code> (segnalato)<br>
 amd64: <code translate="no">sha256:9fa6b2ac9e1838f9e9f94cdd3ae5d1ab0beb1f09127adf906053d648cf7ab567</code></li>
 </ul>
-<p>Questo elenco potrebbe non essere completo. Un digest non elencato non dimostra che un'immagine sia sicura se proveniva da <code translate="no">latest</code> durante il periodo interessato.</p>
+<p>Questo elenco potrebbe non essere completo. Un digest non elencato non dimostra che un'immagine sia sicura se proviene da <code translate="no">latest</code> durante il periodo interessato.</p>
 <h2 id="Contact" class="common-anchor-header">Contatti<button data-href="#Contact" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
     </button></h2>
-<p>Per segnalare una corrispondenza o un sospetto compromesso, inviare un'email a <a href="mailto:security@zilliz.com">security@zilliz.com</a> con il nome dell'immagine, il digest e l'ora approssimativa di utilizzo. Non includere credenziali o altri dati sensibili nelle email o nelle segnalazioni pubbliche su GitHub.</p>
-<p>Ci scusiamo sinceramente per questo incidente e per il lavoro che ha creato per i nostri utenti. Aggiorneremo questa pagina man mano che sapremo di più.</p>
+<p>Per segnalare una corrispondenza o una compromissione sospetta, invia un'email a <a href="mailto:security@zilliz.com">security@zilliz.com</a> con il nome dell'immagine, il digest e il tempo approssimativo di utilizzo. Non includere credenziali o altri dati sensibili nelle email o nelle issue pubbliche su GitHub.</p>
+<p>Ci scusiamo sinceramente per questo incidente e per il lavoro che ha comportato per i nostri utenti. Ringraziamo Shiv di Superloom per averci segnalato le immagini Docker dannose. Aggiorneremo questa pagina man mano che ne sapremo di più.</p>

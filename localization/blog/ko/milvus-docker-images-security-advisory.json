@@ -18,13 +18,13 @@
       "isActive": false
     },
     {
-      "label": "당사의 대응",
+      "label": "대응 조치",
       "href": "Our-response",
       "type": 2,
       "isActive": false
     },
     {
-      "label": "기술 세부 사항",
+      "label": "기술 세부 정보",
       "href": "Technical-details",
       "type": 2,
       "isActive": false

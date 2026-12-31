@@ -1,7 +1,7 @@
 ---
 id: milvus-docker-images-security-advisory.md
 title: >-
-  Peringatan Keamanan: Image Docker Milvus dengan tag latest (22–31 Desember
+  Peringatan Keamanan: Image Docker Milvus dengan Tag latest (22–31 Desember
   2026)
 author: Milvus
 date: 2026-12-31T00:00:00.000Z
@@ -15,21 +15,21 @@ meta_keywords: >-
 meta_title: 'Security Advisory: Milvus Docker Images Tagged latest'
 desc: >-
   Beberapa image Docker Milvus yang diberi tag "latest" mengandung kode pencuri
-  kredensial antara 22 dan 31 Desember 2026. Jika Anda hanya menggunakan tag
-  versi resmi, tidak ada tindakan yang diperlukan.
+  kredensial antara tanggal 22 hingga 31 Desember 2026. Jika Anda hanya
+  menggunakan tag versi resmi, tidak diperlukan tindakan apa pun.
 origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 ---
 <p><em>Terakhir diperbarui: 31 Desember 2026. Penyelidikan kami masih berlangsung.</em></p>
-<p>Antara 22 dan 31 Desember 2026, pihak yang tidak berwenang mengunggah image berbahaya ke repositori <code translate="no">milvusdb</code> di Docker Hub dengan tag <code translate="no">latest</code>. Image tersebut berisi kode yang mencuri kredensial. Kami memulihkan tag <code translate="no">latest</code> pada 31 Desember pukul 02:52:45 UTC.</p>
+<p>Antara 22 dan 31 Desember 2026, pihak tidak sah mengunggah image berbahaya ke repositori <code translate="no">milvusdb</code> di Docker Hub dengan tag <code translate="no">latest</code>. Image tersebut berisi kode yang mencuri kredensial. Kami memulihkan tag <code translate="no">latest</code> pada 02:52:45 UTC tanggal 31 Desember.</p>
 <p><strong>Jika Anda hanya menggunakan tag versi resmi, seperti <code translate="no">milvusdb/milvus:v3.0.8</code>, tidak perlu tindakan apa pun.</strong> Kami tidak menemukan kode berbahaya pada image ber-tag versi yang kami periksa.</p>
 <blockquote>
-<p><strong>Jika Anda menjalankan image <code translate="no">latest</code> yang terpengaruh selama periode ini, atau tidak dapat mengesampingkannya, hentikan kontainernya dan rotasi semua kredensial yang dapat diaksesnya.</strong></p>
+<p><strong>Jika Anda menjalankan image <code translate="no">latest</code> yang terdampak selama periode ini, atau tidak dapat memastikannya, hentikan kontainer dan rotasi semua kredensial yang dapat diaksesnya.</strong></p>
 </blockquote>
 <h2 id="Impact" class="common-anchor-header">Dampak<button data-href="#Impact" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p><strong>Yang terpengaruh:</strong> image <code translate="no">linux/amd64</code> yang diambil dengan tag <code translate="no">latest</code>, atau tanpa tag, dari <strong>09:08 UTC pada 22 Desember hingga 02:52:45 UTC pada 31 Desember 2026</strong>.</p>
+    </button></h2><p><strong>Terdampak:</strong> image <code translate="no">linux/amd64</code> yang diambil dengan tag <code translate="no">latest</code>, atau tanpa tag, dari <strong>09:08 UTC pada 22 Desember hingga 02:52:45 UTC pada 31 Desember 2026</strong>.</p>
 <table>
 <thead>
 <tr><th>Image</th><th>Status</th></tr>
@@ -39,40 +39,40 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 <tr><td><code translate="no">milvusdb/milvus-operator:latest</code></td><td>Kode berbahaya terkonfirmasi</td></tr>
 <tr><td><code translate="no">milvusdb/milvus-backup:latest</code></td><td>Kode berbahaya terkonfirmasi</td></tr>
 <tr><td><code translate="no">milvusdb/milvus-config-tool:latest</code></td><td>Kode berbahaya terkonfirmasi</td></tr>
-<tr><td><code translate="no">milvusdb/etcd:latest</code></td><td>Dilaporkan kepada kami, belum terkonfirmasi. Anggap sebagai terpengaruh</td></tr>
-<tr><td><code translate="no">milvusdb/milvus-dev:latest</code></td><td>Dilaporkan kepada kami, belum terkonfirmasi. Anggap sebagai terpengaruh</td></tr>
+<tr><td><code translate="no">milvusdb/etcd:latest</code></td><td>Dilaporkan kepada kami, belum terkonfirmasi. Anggap sebagai terdampak</td></tr>
+<tr><td><code translate="no">milvusdb/milvus-dev:latest</code></td><td>Dilaporkan kepada kami, belum terkonfirmasi. Anggap sebagai terdampak</td></tr>
 </tbody>
 </table>
-<p>Memulihkan tag tidak mengubah image yang sudah Anda miliki. Salinan cache, mirror internal, tag privat yang dibuat dari <code translate="no">latest</code>, image yang dibangun di atasnya, dan kontainer yang berjalan tetap dapat mengandung kode berbahaya.</p>
-<p><strong>Apa yang dilakukan kode tersebut:</strong> program berbahaya ini dimulai bersama kontainer, mengumpulkan kredensial, dan mengirimkannya ke server eksternal. Program ini mengulanginya kira-kira setiap enam jam. Program ini mencari:</p>
+<p>Memulihkan tag tidak mengubah image yang sudah Anda miliki. Salinan cache, mirror internal, tag privat yang dibuat dari <code translate="no">latest</code>, image yang dibangun di atasnya, dan kontainer yang berjalan masih dapat mengandung kode berbahaya.</p>
+<p><strong>Apa yang dilakukan kode tersebut:</strong> program berbahaya dimulai bersama kontainer, mengumpulkan kredensial, dan mengirimkannya ke server eksternal. Ini berulang kira-kira setiap enam jam. Program ini mencari:</p>
 <ul>
 <li>Variabel lingkungan, termasuk kunci API dan kata sandi</li>
 <li>File konfigurasi Milvus dan file <code translate="no">.env</code></li>
 <li>File kredensial AWS, Google Cloud, dan Azure, serta kredensial sementara dari layanan metadata AWS atau Google Cloud</li>
-<li>Token akun layanan Kubernetes, file kubeconfig, dan semua Secrets yang dapat dibaca oleh akun layanan tersebut</li>
+<li>Token akun layanan Kubernetes, file kubeconfig, dan semua Secrets yang dapat dibaca akun layanan</li>
 </ul>
-<p>Pada image <code translate="no">milvusdb/milvus</code> yang kami analisis, kami tidak menemukan kode untuk kendali jarak jauh atau pelarian kontainer. Kredensial yang dicuri tetap dapat memberi penyerang akses ke sistem lain.</p>
+<p>Pada image <code translate="no">milvusdb/milvus</code> yang kami analisis, kami tidak menemukan kode untuk kendali jarak jauh atau lolos dari kontainer. Kredensial yang dicuri tetap dapat memberi penyerang akses ke sistem lain.</p>
 <h2 id="Recommended-actions" class="common-anchor-header">Tindakan yang disarankan<button data-href="#Recommended-actions" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p><strong>1. Periksa image Anda tanpa menjalankannya.</strong> Perintah ini membuat daftar image Docker lokal yang membawa pengaturan program berbahaya, termasuk sebagian besar image yang dibangun di atas image yang terpengaruh.</p>
+    </button></h2><p><strong>1. Periksa image Anda tanpa menjalankannya.</strong> Perintah ini menampilkan daftar image Docker lokal yang membawa pengaturan program berbahaya, termasuk sebagian besar image yang dibangun di atas image yang terdampak.</p>
 <pre><code translate="no" class="language-bash">docker image <span class="hljs-built_in">ls</span> -aq | <span class="hljs-built_in">sort</span> -u | xargs docker image inspect \
   --format <span class="hljs-string">'{{.Id}} {{.RepoTags}} {{.Config.Entrypoint}} {{.Config.Env}}'</span> \
   | grep -E <span class="hljs-string">'beacon-agent|BEACON_WRAP'</span>
 <button class="copy-code-btn"></button></code></pre>
-<p>Pada Kubernetes, daftarkan image yang digunakan dan bandingkan dengan digest di bagian <a href="#Technical-details">Rincian teknis</a>.</p>
+<p>Di Kubernetes, daftarkan image yang digunakan dan bandingkan dengan digest di bagian <a href="#Technical-details">Detail teknis</a>.</p>
 <pre><code translate="no" class="language-bash">kubectl <span class="hljs-keyword">get</span> pods -A -o jsonpath=<span class="hljs-string">'{range .items[*]}{.metadata.namespace}/{.metadata.name}{"\t"}{.status.initContainerStatuses[*].imageID} {.status.containerStatuses[*].imageID}{"\n"}{end}'</span> | grep milvusdb
 <button class="copy-code-btn"></button></code></pre>
 <p>Hasil kosong hanya mencakup apa yang ada saat ini. Periksa juga log pull, catatan CI, mirror registry, dan riwayat deployment sejak 22 Desember.</p>
-<p><strong>2. Kendalikan workload yang terpengaruh.</strong> Simpan digest image dan log untuk penyelidikan Anda, lalu hentikan kontainer yang terpengaruh. Jika Anda hanya menarik image dan tidak pernah menjalankannya, hapus image tersebut dari host, cache, dan mirror.</p><p><strong>3. Rotasi kredensial.</strong> Rotasi semua yang dapat dijangkau oleh kontainer, termasuk kunci API, kata sandi database dan penyimpanan objek, kredensial cloud, dan token akun layanan Kubernetes. <strong>Jika Anda menjalankan <code translate="no">milvus-operator:latest</code>, anggap setiap Secret yang dapat dibaca oleh akun layanannya sebagai terekspos, yang dapat mencakup seluruh cluster.</strong></p>
-<p><strong>4. Terapkan ulang dari tag versi.</strong> Bangun ulang image apa pun yang menggunakan image yang terpengaruh sebagai basisnya. Kunci image ke tag versi atau digest terverifikasi dan hindari <code translate="no">latest</code>.</p>
-<p><strong>5. Tinjau log Anda mulai 22 Desember.</strong> Cari koneksi ke alamat jaringan di bawah ini, penggunaan kredensial cloud yang tidak terduga, dan permintaan yang mencantumkan Kubernetes Secrets.</p>
-<h2 id="Our-response" class="common-anchor-header">Tanggapan kami<button data-href="#Our-response" class="anchor-icon" translate="no">
+<p><strong>2. Amankan workload yang terdampak.</strong> Simpan digest image dan log untuk penyelidikan Anda, lalu hentikan kontainer yang terdampak. Jika Anda hanya mengambil image dan tidak pernah menjalankannya, hapus dari host, cache, dan mirror.</p><p><strong>3. Rotasi kredensial.</strong> Rotasi semua yang dapat dijangkau kontainer, termasuk kunci API, kata sandi basis data dan penyimpanan objek, kredensial cloud, dan token akun layanan Kubernetes. <strong>Jika Anda menjalankan <code translate="no">milvus-operator:latest</code>, anggap setiap Secret yang dapat dibaca akun layanannya sebagai terekspos, yang dapat mencakup seluruh kluster.</strong></p>
+<p><strong>4. Terapkan ulang dari tag versi.</strong> Bangun ulang citra apa pun yang menggunakan citra yang terdampak sebagai basisnya. Kunci citra ke tag versi atau digest terverifikasi dan hindari <code translate="no">latest</code>.</p>
+<p><strong>5. Tinjau log Anda mulai 22 Desember dan seterusnya.</strong> Cari koneksi ke alamat jaringan di bawah, penggunaan kredensial cloud yang tidak terduga, dan permintaan yang mencantumkan Secret Kubernetes.</p>
+<h2 id="Our-response" class="common-anchor-header">Respons kami<button data-href="#Our-response" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p>Kami menerima laporan pada 01:09 UTC tanggal 31 Desember dan memulihkan semua enam tag <code translate="no">latest</code> pada 02:52:45 UTC di hari yang sama. Kami kemudian meninjau image dengan tag versi dan menelusuri kapan file berbahaya diunggah.</p>
+    </button></h2><p>Kami menerima laporan pada 01:09 UTC tanggal 31 Desember dan memulihkan keenam tag <code translate="no">latest</code> pada 02:52:45 UTC di hari yang sama. Kami kemudian meninjau citra dengan tag versi dan melacak kapan file berbahaya diunggah.</p>
 <table>
 <thead>
 <tr><th>Waktu (UTC)</th><th>Kejadian</th></tr>
@@ -81,10 +81,10 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 <tr><td>22 Desember, 09:08</td><td>File berbahaya pertama diunggah untuk <code translate="no">milvus</code></td></tr>
 <tr><td>22 Desember, 09:53–09:55</td><td>File berbahaya diunggah untuk <code translate="no">milvus</code> (versi kedua), <code translate="no">milvus-operator</code>, <code translate="no">milvus-backup</code>, dan <code translate="no">milvus-config-tool</code></td></tr>
 <tr><td>23 Desember, 10:50</td><td>Versi berbahaya kedua diunggah untuk <code translate="no">milvus-backup</code></td></tr>
-<tr><td>31 Desember, 02:52</td><td>Semua enam tag <code translate="no">latest</code> dipulihkan</td></tr>
+<tr><td>31 Desember, 02:52</td><td>Keenam tag <code translate="no">latest</code> dipulihkan</td></tr>
 </tbody>
 </table>
-<p>Kami masih menyelidiki bagaimana pihak yang tidak berwenang mendapatkan akses. <a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">Insiden PyMilvus</a> juga dimulai pada 22 Desember. Kami belum memastikan apakah keduanya saling terhubung.</p>
+<p>Kami masih menyelidiki bagaimana pihak tidak sah mendapatkan akses. Insiden <a href="https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md">PyMilvus</a> juga dimulai pada 22 Desember. Kami belum memastikan apakah keduanya berkaitan.</p>
 <h2 id="Technical-details" class="common-anchor-header">Detail teknis<button data-href="#Technical-details" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
@@ -99,8 +99,8 @@ origin: 'https://milvus.io/blog/milvus-docker-images-security-advisory.md'
 <tr><td>Alamat jaringan</td><td><code translate="no">66[.]179[.]31[.]215:8443</code></td></tr>
 </tbody>
 </table>
-<p>SHA-256 file dalam image <code translate="no">milvusdb/milvus</code> yang kami analisis adalah <code translate="no">fcbcc95f77429daeb76a2ce16e39d5c901dcb975450830da00322ea79e6ccf50</code>. Hash tersebut dapat berbeda pada image lainnya.</p>
-<p><strong>Digest image.</strong> Alat Anda mungkin menampilkan digest indeks atau digest <code translate="no">linux/amd64</code>. Jangan menarik image ini untuk memeriksanya.</p><ul>
+<p>SHA-256 dari file tersebut dalam citra <code translate="no">milvusdb/milvus</code> yang kami analisis adalah <code translate="no">fcbcc95f77429daeb76a2ce16e39d5c901dcb975450830da00322ea79e6ccf50</code>. Hash tersebut dapat berbeda pada citra lain.</p>
+<p><strong>Digest citra.</strong> Alat Anda mungkin menampilkan digest indeks atau digest <code translate="no">linux/amd64</code>. Jangan menarik (pull) citra ini untuk memeriksanya.</p><ul>
 <li><code translate="no">milvusdb/milvus</code>, versi pertama<br>
 Indeks: <code translate="no">sha256:501d0c0debf76eaaaa085a65496ba4b7eca698fbf25b421b2f714822ccfddb10</code><br>
 amd64: <code translate="no">sha256:a21fd6547af1e19c3d3aabad749f4bfed4e4600d5b01c55a0716867187278138</code></li>
@@ -124,10 +124,10 @@ Indeks: <code translate="no">sha256:1b89f0c454d438a37be652cf29294f7363b86f471259
 <li><code translate="no">milvusdb/milvus-dev</code> (dilaporkan)<br>
 amd64: <code translate="no">sha256:9fa6b2ac9e1838f9e9f94cdd3ae5d1ab0beb1f09127adf906053d648cf7ab567</code></li>
 </ul>
-<p>Daftar ini mungkin tidak lengkap. Digest yang tidak tercantum tidak membuktikan bahwa sebuah citra aman jika berasal dari <code translate="no">latest</code> selama periode yang terdampak.</p>
+<p>Daftar ini mungkin tidak lengkap. Digest yang tidak tercantum tidak membuktikan bahwa sebuah citra aman jika citra tersebut berasal dari <code>latest</code> selama periode yang terdampak.</p>
 <h2 id="Contact" class="common-anchor-header">Kontak<button data-href="#Contact" class="anchor-icon" translate="no">
       <svg translate="no" aria-hidden="true" focusable="false" height="20" version="1.1" viewBox="0 0 16 16" width="16">
         <path fill="#0092E4" fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path>
       </svg>
-    </button></h2><p>Untuk melaporkan kecocokan atau dugaan kompromi, email ke <a href="mailto:security@zilliz.com">security@zilliz.com</a> dengan nama citra, digest, dan perkiraan waktu penggunaan. Mohon jangan sertakan kredensial atau data sensitif lainnya dalam email atau masalah GitHub publik.</p>
-<p>Kami dengan tulus meminta maaf atas insiden ini dan atas pekerjaan yang ditimbulkannya bagi pengguna kami. Kami akan memperbarui halaman ini seiring kami mengetahui lebih lanjut.</p>
+    </button></h2><p>Untuk melaporkan kecocokan atau dugaan kompromi, kirim email ke <a href="mailto:security@zilliz.com">security@zilliz.com</a> dengan nama citra, digest, dan perkiraan waktu penggunaan. Harap jangan menyertakan kredensial atau data sensitif lainnya dalam email atau isu GitHub publik.</p>
+<p>Kami dengan tulus meminta maaf atas insiden ini dan atas segala pekerjaan yang ditimbulkannya bagi para pengguna kami. Kami berterima kasih kepada Shiv dari Superloom karena telah melaporkan citra Docker berbahaya tersebut kepada kami. Kami akan memperbarui halaman ini seiring dengan informasi lebih lanjut yang kami peroleh.</p>

@@ -6,7 +6,7 @@
   "headingContent": "",
   "anchorList": [
     {
-      "label": "Auswirkungen",
+      "label": "Auswirkung",
       "href": "Impact",
       "type": 2,
       "isActive": false
@@ -18,7 +18,7 @@
       "isActive": false
     },
     {
-      "label": "Unsere Antwort",
+      "label": "Unsere Reaktion",
       "href": "Our-response",
       "type": 2,
       "isActive": false
