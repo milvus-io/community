@@ -1,0 +1,140 @@
+{
+  "codeList": [
+    "apiVersion: milvus.io/v1beta1\nkind: Milvus\nmetadata:\n  name: my-milvus\nspec:\n  mode: cluster\n",
+    "export PROJECT_ID=\"your-project-id\"\nexport CLUSTER_NAME=\"your-gke-cluster\"\nexport LOCATION=\"asia-northeast1\"\nexport REGION=\"asia-northeast1\"\nexport BUCKET_NAME=\"your-unique-milvus-bucket\"\n\nexport NAMESPACE=\"milvus-demo\"\nexport KSA_NAME=\"milvus-runtime\"\nexport GSA_NAME=\"milvus-runtime\"\nexport GSA_EMAIL=\"${GSA_NAME}@${PROJECT_ID}.iam.gserviceaccount.com\"\n",
+    "gcloud container clusters get-credentials \"$CLUSTER_NAME\" \\\n  --location=\"$LOCATION\" \\\n  --project=\"$PROJECT_ID\"\n",
+    "kubectl config current-context\n\nkubectl get nodes \\\n  -L cloud.google.com/gke-nodepool,topology.kubernetes.io/zone\n\nkubectl get storageclass premium-rwo\n",
+    "export OPERATOR_VERSION=\"v1.3.15\"\n\nkubectl apply -f \\\n  \"https://raw.githubusercontent.com/zilliztech/milvus-operator/${OPERATOR_VERSION}/deploy/manifests/deployment.yaml\"\n",
+    "kubectl -n milvus-operator rollout status deployment/milvus-operator --timeout=5m\nkubectl api-resources --api-group=milvus.io\n",
+    "NAME             SHORTNAMES   APIVERSION           NAMESPACED   KIND\nmilvusclusters   mc,mic       milvus.io/v1alpha1   true         MilvusCluster\nmilvuses         mi           milvus.io/v1beta1    true         Milvus\nmilvusupgrades                milvus.io/v1beta1    true         MilvusUpgrade\n",
+    "gcloud storage buckets create \"gs://${BUCKET_NAME}\" \\\n  --project=\"$PROJECT_ID\" \\\n  --location=\"$REGION\" \\\n  --uniform-bucket-level-access \\\n  --public-access-prevention\n",
+    "gs://your-unique-milvus-bucket/milvus-data/\n",
+    "gcloud container clusters describe \"$CLUSTER_NAME\" \\\n  --location=\"$LOCATION\" \\\n  --project=\"$PROJECT_ID\" \\\n  --format=\"value(workloadIdentityConfig.workloadPool)\"\n",
+    "your-project-id.svc.id.goog\n",
+    "kubectl get nodes \\\n  -L iam.gke.io/gke-metadata-server-enabled\n",
+    "gcloud iam service-accounts create \"$GSA_NAME\" \\\n  --project=\"$PROJECT_ID\" \\\n  --display-name=\"Milvus Runtime\"\n",
+    "gcloud storage buckets add-iam-policy-binding \"gs://${BUCKET_NAME}\" \\\n  --project=\"$PROJECT_ID\" \\\n  --member=\"serviceAccount:${GSA_EMAIL}\" \\\n  --role=\"roles/storage.legacyBucketReader\" \\\n  --condition=None\n",
+    "CONDITION=\"title=milvus-data,expression=resource.name.startsWith('projects/_/buckets/${BUCKET_NAME}/objects/milvus-data/')\"\n\ngcloud storage buckets add-iam-policy-binding \"gs://${BUCKET_NAME}\" \\\n  --project=\"$PROJECT_ID\" \\\n  --member=\"serviceAccount:${GSA_EMAIL}\" \\\n  --role=\"roles/storage.objectUser\" \\\n  --condition=\"$CONDITION\"\n",
+    "kubectl create namespace \"$NAMESPACE\"\n\nkubectl create serviceaccount \"$KSA_NAME\" \\\n  --namespace=\"$NAMESPACE\"\n",
+    "gcloud iam service-accounts add-iam-policy-binding \"$GSA_EMAIL\" \\\n  --project=\"$PROJECT_ID\" \\\n  --role=\"roles/iam.workloadIdentityUser\" \\\n  --member=\"serviceAccount:${PROJECT_ID}.svc.id.goog[${NAMESPACE}/${KSA_NAME}]\" \\\n  --condition=None\n",
+    "kubectl annotate serviceaccount \"$KSA_NAME\" \\\n  --namespace=\"$NAMESPACE\" \\\n  \"iam.gke.io/gcp-service-account=${GSA_EMAIL}\"\n",
+    "apiVersion: milvus.io/v1beta1\nkind: Milvus\nmetadata:\n  name: demo\n  namespace: milvus-demo\n\nspec:\n  mode: cluster\n\n  components:\n    image: milvusdb/milvus:v3.0.6\n    serviceAccountName: milvus-runtime\n\n    nodeSelector:\n      cloud.google.com/gke-nodepool: default-pool\n      iam.gke.io/gke-metadata-server-enabled: \"true\"\n\n    proxy:\n      replicas: 1\n      serviceType: ClusterIP\n      resources:\n        requests:\n          cpu: 250m\n          memory: 512Mi\n\n    mixCoord:\n      replicas: 1\n      resources:\n        requests:\n          cpu: 500m\n          memory: 1Gi\n\n    dataNode:\n      replicas: 1\n      resources:\n        requests:\n          cpu: 500m\n          memory: 2Gi\n\n    streamingNode:\n      replicas: 2\n\n      affinity:\n        podAntiAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            - topologyKey: kubernetes.io/hostname\n              labelSelector:\n                matchLabels:\n                  app.kubernetes.io/instance: demo\n                  app.kubernetes.io/component: streamingnode\n\n      rollingUpdate:\n        maxSurge: 0\n        maxUnavailable: 1\n\n      resources:\n        requests:\n          cpu: 500m\n          memory: 2Gi\n\n    queryNode:\n      replicas: 2\n\n      nodeSelector:\n        cloud.google.com/gke-nodepool: milvus-query\n        iam.gke.io/gke-metadata-server-enabled: \"true\"\n\n      affinity:\n        podAntiAffinity:\n          requiredDuringSchedulingIgnoredDuringExecution:\n            - topologyKey: kubernetes.io/hostname\n              labelSelector:\n                matchLabels:\n                  app.kubernetes.io/instance: demo\n                  app.kubernetes.io/component: querynode\n\n      rollingUpdate:\n        maxSurge: 0\n        maxUnavailable: 1\n\n      resources:\n        requests:\n          cpu: \"2\"\n          memory: 6Gi\n        limits:\n          memory: 10Gi\n\n  dependencies:\n    msgStreamType: woodpecker\n\n    woodpecker:\n      external: false\n\n    storage:\n      external: true\n      type: S3\n      endpoint: storage.googleapis.com:443\n\n    etcd:\n      inCluster:\n        chartVersion: etcd-v8\n        deletionPolicy: Retain\n        pvcDeletion: false\n\n        values:\n          replicaCount: 3\n\n          nodeSelector:\n            cloud.google.com/gke-nodepool: default-pool\n\n          podAntiAffinityPreset: hard\n\n          pdb:\n            create: true\n            minAvailable: 2\n\n          persistence:\n            enabled: true\n            storageClass: premium-rwo\n            size: 10Gi\n\n          resources:\n            requests:\n              cpu: 250m\n              memory: 512Mi\n\n  config:\n    minio:\n      bucketName: \"YOUR_BUCKET_NAME\"\n      rootPath: milvus-data\n      cloudProvider: gcp\n      useIAM: true\n      useSSL: true\n\n    woodpecker:\n      storage:\n        type: minio\n",
+    "config:\n  minio:\n    cloudProvider: gcp\n    useIAM: true\n    useSSL: true\n",
+    "storage:\n  external: true\n  type: S3\n  endpoint: storage.googleapis.com:443\n",
+    "dependencies:\n  msgStreamType: woodpecker\n\n  woodpecker:\n    external: false\n",
+    "config:\n  woodpecker:\n    storage:\n      type: minio\n",
+    "replicaCount: 3\npodAntiAffinityPreset: hard\n",
+    "persistence:\n  enabled: true\n  storageClass: premium-rwo\n  size: 10Gi\n",
+    "queryNode:\n  replicas: 2\n  nodeSelector:\n    cloud.google.com/gke-nodepool: milvus-query\n",
+    "streamingNode:\n  replicas: 2\n",
+    "sed \"s/YOUR_BUCKET_NAME/${BUCKET_NAME}/g\" milvus.yaml |\n  kubectl apply --dry-run=server --validate=strict -f -\n",
+    "milvus.milvus.io/demo created (server dry run)\n",
+    "sed \"s/YOUR_BUCKET_NAME/${BUCKET_NAME}/g\" milvus.yaml |\n  kubectl create --save-config --validate=strict -f -\n",
+    "kubectl -n \"$NAMESPACE\" get pods -w\n",
+    "NAME                                  READY   STATUS    RESTARTS\ndemo-etcd-0                           1/1     Running   0\ndemo-etcd-1                           1/1     Running   0\ndemo-etcd-2                           1/1     Running   0\ndemo-milvus-datanode-xxxxx            1/1     Running   0\ndemo-milvus-mixcoord-xxxxx            1/1     Running   0\ndemo-milvus-proxy-xxxxx               1/1     Running   0\ndemo-milvus-querynode-0-xxxxx         1/1     Running   0\ndemo-milvus-querynode-0-yyyyy         1/1     Running   0\ndemo-milvus-streamingnode-xxxxx       1/1     Running   0\ndemo-milvus-streamingnode-yyyyy       1/1     Running   0\n",
+    "kubectl -n \"$NAMESPACE\" get milvuses.milvus.io\n",
+    "kubectl -n \"$NAMESPACE\" get pvc\n",
+    "NAME                STATUS   CAPACITY   ACCESS MODES   STORAGECLASS\ndata-demo-etcd-0    Bound    10Gi       RWO            premium-rwo\ndata-demo-etcd-1    Bound    10Gi       RWO            premium-rwo\ndata-demo-etcd-2    Bound    10Gi       RWO            premium-rwo\n",
+    "kubectl -n \"$NAMESPACE\" get pods -o wide\nkubectl get nodes -L cloud.google.com/gke-nodepool,topology.kubernetes.io/zone\n",
+    "kubectl -n \"$NAMESPACE\" get svc\n",
+    "NAME                 TYPE        EXTERNAL-IP   PORT(S)\ndemo-etcd            ClusterIP   <none>        2379/TCP,2380/TCP\ndemo-etcd-headless   ClusterIP   <none>        2379/TCP,2380/TCP\ndemo-milvus          ClusterIP   <none>        19530/TCP,9091/TCP\n",
+    "kubectl -n \"$NAMESPACE\" port-forward \\\n  --address 127.0.0.1 \\\n  svc/demo-milvus \\\n  19530:19530\n",
+    "curl -sS --max-time 10 \\\n  -X POST \\\n  http://127.0.0.1:19530/v2/vectordb/collections/list \\\n  -H 'Content-Type: application/json' \\\n  -d '{\"dbName\":\"default\"}'\n",
+    "{\n  \"code\": 0,\n  \"data\": []\n}\n",
+    "python -m pip install --no-cache-dir --index-url https://pypi.org/simple \"pymilvus==3.0.7\"\n",
+    "from pymilvus import MilvusClient\n\nclient = MilvusClient(uri=\"http://127.0.0.1:19530\", db_name=\"default\")\ntry:\n    print(client.list_collections(timeout=10))\nfinally:\n    client.close()\n",
+    "kubectl get nodes \\\n  -L iam.gke.io/gke-metadata-server-enabled\n",
+    "exec: \"python3\": executable file not found in $PATH\n",
+    "SSL: CERTIFICATE_VERIFY_FAILED\n",
+    "kubectl -n \"$NAMESPACE\" delete milvus demo\n",
+    "deletionPolicy: Retain\npvcDeletion: false\n",
+    "kubectl -n \"$NAMESPACE\" get statefulset,svc,pvc\n"
+  ],
+  "headingContent": "",
+  "anchorList": [
+    {
+      "label": "Что я собрал",
+      "href": "What-I-Built",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Почему я выбрал такую конфигурацию",
+      "href": "Why-I-Chose-This-Setup",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 0. Проверьте ваш кластер GKE",
+      "href": "Step-0-Check-Your-GKE-Cluster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 1. Установка Milvus Operator",
+      "href": "Step-1-Install-Milvus-Operator",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 2. Создание корзины GCS для Milvus",
+      "href": "Step-2-Create-a-GCS-Bucket-for-Milvus",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 3. Предоставление Milvus доступа к GCS с помощью Workload Identity",
+      "href": "Step-3-Give-Milvus-Access-to-GCS-with-Workload-Identity",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 4. Настройка кластера Milvus",
+      "href": "Step-4-Configure-the-Milvus-Cluster",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 5. Разверните кластер и проверьте его работоспособность",
+      "href": "Step-5-Deploy-the-Cluster-and-Check-Its-Health",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 6. Проверьте размещение подов и доступность сервиса",
+      "href": "Step-6-Check-Pod-Placement-and-Service-Exposure",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Шаг 7. Подключение к Milvus с вашего компьютера",
+      "href": "Step-7-Connect-to-Milvus-from-Your-Computer",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Где я застрял",
+      "href": "Where-I-Got-Stuck",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Очистка",
+      "href": "Cleaning-Up",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Что я узнал",
+      "href": "What-I-Learned",
+      "type": 2,
+      "isActive": false
+    },
+    {
+      "label": "Ссылки",
+      "href": "References",
+      "type": 2,
+      "isActive": false
+    }
+  ]
+}
